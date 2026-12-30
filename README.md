@@ -9,7 +9,7 @@ This repository has the trained probes, the training code, the training data, an
 
 ## 1. Install
 
-Python 3.10. Using the probes works on a CPU. Training and the experiments need a GPU; we used one NVIDIA RTX A6000 (48 GB) per job.
+Python 3.10. Using the probes works on a CPU. Training and the experiments need a GPU; we used one NVIDIA RTX A6000 (48 GB) or A100 per job.
 
 ```bash
 pip install -r requirements.txt
@@ -98,7 +98,7 @@ To run an experiment again, start its group. `python code/jobs.py list` shows ev
 - **Order:** `perlayer` before `joint` (they share the steering baselines), and `report` last.
 - **Overwriting:** the groups overwrite the files in `results/`. `git checkout results` brings ours back.
 - **Your probes in every test:** `PROBES=my_probes python code/jobs.py run stats`. Probes that you have not trained are taken from `probes/`.
-- **Small differences** are normal on another GPU or with other library versions. The numbers in the text of the reports are typed in by hand from `results/numbers/`.
+- **What to expect:** in a clean copy, retraining the joint probe and layer 7 gave exactly our probes, and the experiments we reran agreed with ours to about three digits. The *sampled* sentences of Section 4.5 are different on another GPU type (ours: A100; rerun: RTX A6000). The conclusions stayed the same, but single percentages moved, e.g. modals 29% instead of 41%. The numbers in the text of the reports are typed in by hand from `results/numbers/`.
 
 To rebuild the training pairs from raw web text (optional; spaCy in its own environment, see `requirements-spacy.txt`):
 
