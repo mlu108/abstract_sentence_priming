@@ -1,0 +1,201 @@
+id,act_pas,sentence
+0,ACT,The bird hurts the very bad rabbit.
+0,PAS,The bird is hurt by the rabbit.
+1,ACT,The cat scratches the super good dog.
+1,PAS,The cat is scratched by the dog.
+2,ACT,The child pushes the really nice friend.
+2,PAS,The child is pushed by the friend.
+3,ACT,The farmer kicks the very good cow.
+3,PAS,The farmer is kicked by the cow.
+4,ACT,The student praises the super bad teacher.
+4,PAS,The student is praised by the teacher.
+5,ACT,The knight strikes the really great king.
+5,PAS,The knight is struck by the king.
+6,ACT,The boy hugs the very nice girl.
+6,PAS,The boy is hugged by the girl.
+7,ACT,The soldier saves the really bad medic.
+7,PAS,The soldier is saved by the medic.
+8,ACT,The fisherman splashes the very small dolphin.
+8,PAS,The fisherman is splashed by the dolphin.
+9,ACT,The driver bumps the very great cyclist.
+9,PAS,The driver is bumped by the cyclist.
+10,ACT,The mother kisses the very bad child.
+10,PAS,The mother is kissed by the child.
+11,ACT,The judge thanks the super good lawyer.
+11,PAS,The judge is thanked by the lawyer.
+12,ACT,The singer cheers the really nice crowd.
+12,PAS,The singer is cheered by the crowd.
+13,ACT,The baker pays the very good customer.
+13,PAS,The baker is paid by the customer.
+14,ACT,The chef serves the super bad waiter.
+14,PAS,The chef is served by the waiter.
+15,ACT,The guard warns the really great prisoner.
+15,PAS,The guard is warned by the prisoner.
+16,ACT,The doctor calls the very nice nurse.
+16,PAS,The doctor is called by the nurse.
+17,ACT,The hunter follows the really bad dog.
+17,PAS,The hunter is followed by the dog.
+18,ACT,The guide trusts the very small tourist.
+18,PAS,The guide is trusted by the tourist.
+19,ACT,The painter inspires the very great poet.
+19,PAS,The painter is inspired by the poet.
+20,ACT,The cat chases the bad fox.
+20,PAS,The cat is chased by the fox.
+21,ACT,The wolf bites the very bad bear.
+21,PAS,The wolf is bitten by the bear.
+22,ACT,The boy teases the good sister.
+22,PAS,The boy is teased by the sister.
+23,ACT,The athlete cheers the super good coach.
+23,PAS,The athlete is cheered by the coach.
+24,ACT,The player tackles the really nice rival.
+24,PAS,The player is tackled by the rival.
+25,ACT,The dancer applauds the nice musician.
+25,PAS,The dancer is applauded by the musician.
+26,ACT,The mayor greets the very good citizen.
+26,PAS,The mayor is greeted by the citizen.
+27,ACT,The clerk helps the super bad shopper.
+27,PAS,The clerk is helped by the shopper.
+28,ACT,The runner pushes the really great rival.
+28,PAS,The runner is pushed by the rival.
+29,ACT,The captain blames the very nice crew.
+29,PAS,The captain is blamed by the crew.
+30,ACT,The author quotes the really bad critic.
+30,PAS,The author is quoted by the critic.
+31,ACT,The driver shouts at the very small pedestrian.
+31,PAS,The driver is shouted at by the pedestrian.
+32,ACT,The thief catches the very great police.
+32,PAS,The thief is caught by the police.
+33,ACT,The scientist challenges the very bad student.
+33,PAS,The scientist is challenged by the student.
+34,ACT,The dog barks at the super good fox.
+34,PAS,The dog is barked at by the fox.
+35,ACT,The goat follows the really nice chicken.
+35,PAS,The goat is followed by the chicken.
+36,ACT,The horse bites the very good mule.
+36,PAS,The horse is bitten by the mule.
+37,ACT,The monkey slaps the small keeper.
+37,PAS,The monkey is slapped by the keeper.
+38,ACT,The king honors the super bad knight.
+38,PAS,The king is honored by the knight.
+39,ACT,The queen bows to the really great servant.
+39,PAS,The queen is bowed to by the servant.
+40,ACT,The artist praises the very nice critic.
+40,PAS,The artist is praised by the critic.
+41,ACT,The poet mocks the great rival.
+41,PAS,The poet is mocked by the rival.
+42,ACT,The sailor rescues the bad fisherman.
+42,PAS,The sailor is rescued by the fisherman.
+43,ACT,The builder pays the really bad mayor.
+43,PAS,The builder is paid by the mayor.
+44,ACT,The cat licks the very small dog.
+44,PAS,The cat is licked by the dog.
+45,ACT,The lion chases the good tiger.
+45,PAS,The lion is chased by the tiger.
+46,ACT,The fox tricks the very great crow.
+46,PAS,The fox is tricked by the crow.
+47,ACT,The bear pushes the very bad moose.
+47,PAS,The bear is pushed by the moose.
+48,ACT,The farmer pushes the super good pig.
+48,PAS,The farmer is pushed by the pig.
+49,ACT,The child tickles the really nice uncle.
+49,PAS,The child is tickled by the uncle.
+50,ACT,The mother calls the very good baby.
+50,PAS,The mother is called by the baby.
+51,ACT,The brother hits the super bad sister.
+51,PAS,The brother is hit by the sister.
+52,ACT,The goat chases the nice dog.
+52,PAS,The goat is chased by the dog.
+53,ACT,The owl pecks the very very bad crow.
+53,PAS,The owl is pecked by the crow.
+54,ACT,The crow scares the really great cat.
+54,PAS,The crow is scared by the cat.
+55,ACT,The shepherd follows the very nice sheep.
+55,PAS,The shepherd is followed by the sheep.
+56,ACT,The rider throws the really bad horse.
+56,PAS,The rider is thrown by the horse.
+57,ACT,The fox scratches the very small raccoon.
+57,PAS,The fox is scratched by the raccoon.
+58,ACT,The cow licks the very great calf.
+58,PAS,The cow is licked by the calf.
+59,ACT,The dog pulls the very bad child.
+59,PAS,The dog is pulled by the child.
+60,ACT,The hawk attacks the super good eagle.
+60,PAS,The hawk is attacked by the eagle.
+61,ACT,The duck bites the really nice goose.
+61,PAS,The duck is bitten by the goose.
+62,ACT,The rabbit nudges the very good deer.
+62,PAS,The rabbit is nudged by the deer.
+63,ACT,The boy carries the super bad father.
+63,PAS,The boy is carried by the father.
+64,ACT,The puppy kicks the really great boy.
+64,PAS,The puppy is kicked by the boy.
+65,ACT,The mouse grabs the very nice rat.
+65,PAS,The mouse is grabbed by the rat.
+66,ACT,The turtle nudges the really bad frog.
+66,PAS,The turtle is nudged by the frog.
+67,ACT,The fish chases the small seal.
+67,PAS,The fish is chased by the seal.
+68,ACT,The crab pinches the very small lobster.
+68,PAS,The crab is pinched by the lobster.
+69,ACT,The snake bites the very great lizard.
+69,PAS,The snake is bitten by the lizard.
+70,ACT,The donkey pulls the very bad farmer.
+70,PAS,The donkey is pulled by the farmer.
+71,ACT,The parrot scares the super good child.
+71,PAS,The parrot is scared by the child.
+72,ACT,The deer sniffs the really nice dog.
+72,PAS,The deer is sniffed by the dog.
+73,ACT,The goat licks the very good lamb.
+73,PAS,The goat is licked by the lamb.
+74,ACT,The dog scratches the super bad cat.
+74,PAS,The dog is scratched by the cat.
+75,ACT,The bear pushes the really great tiger.
+75,PAS,The bear is pushed by the tiger.
+76,ACT,The horse kicks the very nice mule.
+76,PAS,The horse is kicked by the mule.
+77,ACT,The lion chases the great leopard.
+77,PAS,The lion is chased by the leopard.
+78,ACT,The person helps the really bad horse.
+78,PAS,The person is helped by the horse.
+79,ACT,The camel spits on the bad llama.
+79,PAS,The camel is spat on by the llama.
+80,ACT,The squirrel chases the good fox.
+80,PAS,The squirrel is chased by the fox.
+81,ACT,The cow nudges the very small goat.
+81,PAS,The cow is nudged by the goat.
+82,ACT,The cat bites the very great kitten.
+82,PAS,The cat is bitten by the kitten.
+83,ACT,The monkey hugs the very bad child.
+83,PAS,The monkey is hugged by the child.
+84,ACT,The owl scares the super good fox.
+84,PAS,The owl is scared by the fox.
+85,ACT,The chicken pecks the very very good duck.
+85,PAS,The chicken is pecked by the duck.
+86,ACT,The rooster fights the really nice hen.
+86,PAS,The rooster is fought by the hen.
+87,ACT,The pig nudges the very good cow.
+87,PAS,The pig is nudged by the cow.
+88,ACT,The sheep pushes the super bad ram.
+88,PAS,The sheep is pushed by the ram.
+89,ACT,The dog tackles the really great wolf.
+89,PAS,The dog is tackled by the wolf.
+90,ACT,The rabbit kicks the very nice fox.
+90,PAS,The rabbit is kicked by the fox.
+91,ACT,The lamb follows the really bad goat.
+91,PAS,The lamb is followed by the goat.
+92,ACT,The horse brushes the very small rider.
+92,PAS,The horse is brushed by the rider.
+93,ACT,The goose bites the very great fox.
+93,PAS,The goose is bitten by the fox.
+94,ACT,The cat frightens the nice dog.
+94,PAS,The cat is frightened by the dog.
+95,ACT,The bull chases the small matador.
+95,PAS,The bull is chased by the matador.
+96,ACT,The farmer kicks the very bad donkey.
+96,PAS,The farmer is kicked by the donkey.
+97,ACT,The hunter tricks the super good fox.
+97,PAS,The hunter is tricked by the fox.
+98,ACT,The bee stings the really nice wasp.
+98,PAS,The bee is stung by the wasp.
+99,ACT,The ant bites the very good beetle.
+99,PAS,The ant is bitten by the beetle.

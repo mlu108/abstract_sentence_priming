@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+external_data/
+data/owt.parquet
+my_probes/
+results/mine/
+slurm_*.out
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+*.synctex.gz

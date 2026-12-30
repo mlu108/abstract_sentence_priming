@@ -1,0 +1,39 @@
+% H1, shared by both reports
+\section{H1: does an abstract representation exist?}
+\subsection{Training: structure comes in, content words stay limited}
+\fig{loss}{Left: the two terms of the loss \ifjoint while all 12 layers are trained together\else for layer 7\fi. We keep the step with the lowest validation loss. Right: each layer swapped \emph{alone}, on validation data.}
+The structural term falls quickly. The content-word term starts low, because a random subspace changes little, and rises at first: bringing in structure brings in some content. The penalty then \ifjoint pushes it slowly down again\else keeps it small (below 0.04 for layer 7)\fi.
+
+\subsection{The structural and the lexical effect on unseen sentences}\label{sec:leak}
+We swap 1024 pairs from documents that were never used in training\ifjoint\else, with all 12 subspaces swapped together\fi.
+\fig{effects}{The two effects of the loss on held-out text; 100\% = as if the model had really read $B$. Black lines: 95\% intervals; for random, the range of 20 subspaces.}
+\begin{itemize}
+\item \textbf{Structural effect: \ifjoint 79\else 76\fi\%.} Random subspaces reach 48\%. For the 46 structures that were never trained, the result is the same (\ifjoint 78\else 76\fi\%).
+\item \textbf{Lexical effect: small, but not zero.} Copying of $B$'s content words is 23\% (random 17\%, whole representation 99\%). The content-word shift is \ifjoint 15.0\else 16.0\fi{} points per word (random 13.4, whole representation 24.7).
+\item \textbf{The words can still be read} from the subspace: a classifier finds the right word in \ifjoint 92\else 90\fi\% of cases. They are present, but the swap passes on few of them.
+\end{itemize}
+\textbf{Which words are passed on?} We look at words of $B$ that are not in $A$, and ask how much of the real $B$'s effect on them the swap produces:
+\begin{center}\small\begin{tabular}{@{}lccc@{}}\toprule
+ & \textbf{Content words} & \textbf{Function words} (\ex{the}, \ex{is}, \ldots) & \textbf{Markers} (\ex{of}, \ex{to}, \ex{by}, \ex{'s})\\\midrule
+\textbf{Trained subspace} & \textbf{23\%} & \textbf{\ifjoint 90\else 86\fi\%} & \textbf{\ifjoint 94\else 93\fi\%}\\
+Random (3 draws) & 17--19\% & 23--26\% & 1--18\%\\\bottomrule
+\end{tabular}\tabnote{Markers have their own POS classes, so the structural term rewards them directly.}\end{center}
+\concl{The swap makes the model expect the \emph{structure} that follows $B$ (\ifjoint 79\else 76\fi\%) and passes on most of its grammatical words (\ifjoint 90--94\else 86--93\fi\%), but few of its content words (23\%). This is what we mean by an abstract representation. It is not perfectly abstract: the lexical effect is a little larger than in random subspaces.}
+
+\subsection{Specificity: does the swap bring in the donor's \emph{own} structure?}
+The swap is applied to contexts of other structures. For each donor structure, we compare the resulting change in POS predictions with the change that \emph{real} sentences of each of the 12 structures cause. The similarity is a correlation $r$ over all POS and word positions: 1 = the same effect, 0 = unrelated.
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lcccc@{}}\toprule
+ & \textbf{Own structure} & \textbf{Other structures} & \textbf{Own is the} & \textbf{Mean rank of own}\\
+ & (mean $r$) & (mean $r$) & \textbf{best match} & (1 = best, chance 6.5)\\\midrule
+Real sentences (ceiling) & 0.42 & $-0.03$ & 6 of 12 & 2.6\\
+\textbf{Trained subspace} & \textbf{\ifjoint 0.30\else 0.31\fi} & $\mathbf{-0.02}$ & \ifjoint 3\else 2\fi{} of 12 & \ifjoint 3.8\else 3.7\fi\\
+Random, mean of 20 (range) & 0.20 (0.15--0.27) & $-0.02$ & 2.4 (0--4) & 3.9 (3.2--4.8)\\
+Whole representation & 0.31 & $-0.02$ & 4 of 12 & 3.3\\\bottomrule
+\end{tabular}\end{center}
+\fig{align}{Left and middle: similarity ($100\,r$). The diagonal (boxed) is the donor's own structure; the best match of each row is in bold. Right: the same per structure. A coloured dot to the right of the grey bar is more specific than all 20 random subspaces.}
+\begin{itemize}
+\item \textbf{The effect is specific on average.} The swap resembles the donor's own structure and not the others. This gap is larger than when the structures are shuffled ($p=0.001$), and the own-structure similarity is above all 20 random subspaces.
+\ifjoint\else\item \textbf{Clear cases:} modal (0.71), command (0.67), \ex{'s} (0.61) and passive (0.46). \textbf{Failures:} active ($-0.19$) and DO ($-0.15$).
+\fi\item \textbf{It is not a sharp code.} The own structure is the \emph{single best} match for only \ifjoint 3\else 2\fi{} of 12, not more often than for random subspaces. Even real sentences reach only 6 of 12, because related structures have similar effects.
+\end{itemize}
+\concl{The subspace carries \emph{which kind} of structure was read, not an exact label. Sentences also do not form clusters by structure inside it (Appendix), so we measure structure by its effect on the next sentence.}

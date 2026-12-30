@@ -1,0 +1,11 @@
+# Python 3.10. These are the versions we used.
+torch==2.6.0
+transformers==5.4.0
+transformer-lens @ git+https://github.com/TransformerLensOrg/TransformerLens.git@535f2d8e1c05f44c5ca53b0258d7e10e473dc96c
+huggingface_hub==1.33.0
+numpy==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.0
+tqdm
+accelerate

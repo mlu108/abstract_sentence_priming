@@ -1,0 +1,5 @@
+# Only for rebuilding the training sentences from raw web text and for counting structures in generated sentences.
+# We used a separate environment. Afterwards: python -m spacy download en_core_web_sm   (3.8.0)
+spacy==3.8.21
+pyarrow==25.0.1
+numpy==2.2.6

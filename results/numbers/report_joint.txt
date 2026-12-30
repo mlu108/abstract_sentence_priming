@@ -1,0 +1,180 @@
+
+### final: leak
+   seen rank 64 ['POS explained 78.8', 'word change 38.2', 'donor words 45.3']
+   seen PCA 64 ['POS explained 89.1', 'word change 83.8', 'donor words 87.4']
+   seen random 64 ['POS explained 46.4', 'word change 26.7', 'donor words 65.3']
+   seen random 64, draw 22 ['POS explained 46.9', 'word change 26.8', 'donor words 65.3']
+   seen random 64, draw 23 ['POS explained 46.4', 'word change 26.0', 'donor words 62.3']
+   seen whole activation ['POS explained 99.5', 'word change 98.7', 'donor words 99.5']
+   unseen rank 64 ['POS explained 78.3', 'word change 35.8', 'donor words 44.1']
+   unseen PCA 64 ['POS explained 88.9', 'word change 82.8', 'donor words 88.1']
+   unseen random 64 ['POS explained 46.9', 'word change 25.9', 'donor words 63.1']
+   unseen random 64, draw 22 ['POS explained 48.2', 'word change 26.3', 'donor words 63.4']
+   unseen random 64, draw 23 ['POS explained 47.3', 'word change 25.4', 'donor words 59.6']
+   unseen whole activation ['POS explained 99.5', 'word change 98.6', 'donor words 99.6']
+   words rank 64 ['word identity 92.0']
+   words PCA 64 ['word identity 84.9']
+   words random 64 ['word identity 93.9']
+   words random 64, draw 22 ['word identity 93.8']
+   words random 64, draw 23 ['word identity 93.9']
+   words whole activation ['word identity 96.7']
+### equal prime: other / same
+   AP rank 64              59 54 65 -15 -28 -4
+   AP PCA 64               111 100 124 -24 -43 -8
+   AP random 64            27 20 32 -11 -22 0
+   AP random 64, draw 22   38 34 42 -12 -24 -1
+   AP random 64, draw 23   37 33 41 -13 -25 -2
+   AP whole activation     108 99 117 -15 -35 3
+   DP rank 64              47 45 48 -18 -23 -13
+   DP PCA 64               108 104 112 -25 -32 -19
+   DP random 64            27 26 29 -13 -18 -9
+   DP random 64, draw 22   42 40 44 -10 -15 -6
+   DP random 64, draw 23   27 25 28 -9 -13 -5
+   DP whole activation     111 108 115 -22 -30 -15
+   GEN rank 64              57 55 59 -33 -41 -26
+   GEN PCA 64               103 99 108 -24 -33 -16
+   GEN random 64            39 37 40 -32 -41 -24
+   GEN random 64, draw 22   36 33 38 -32 -40 -25
+   GEN random 64, draw 23   39 37 41 -31 -38 -24
+   GEN whole activation     105 100 109 -10 -19 -1
+
+### finals: leak
+   seen layer 0 ['POS explained 0.9', 'word change 1.0', 'donor words -1.4']
+   seen layer 1 ['POS explained 7.9', 'word change 2.2', 'donor words 2.7']
+   seen layer 2 ['POS explained 9.0', 'word change 2.0', 'donor words 4.3']
+   seen layer 3 ['POS explained 10.9', 'word change 2.1', 'donor words 5.6']
+   seen layer 4 ['POS explained 12.3', 'word change 2.1', 'donor words 7.1']
+   seen layer 5 ['POS explained 11.6', 'word change 2.2', 'donor words 7.3']
+   seen layer 6 ['POS explained 15.6', 'word change 2.3', 'donor words 7.9']
+   seen layer 7 ['POS explained 13.0', 'word change 1.5', 'donor words 5.5']
+   seen layer 8 ['POS explained 13.7', 'word change 1.4', 'donor words 4.6']
+   seen layer 9 ['POS explained 13.5', 'word change 1.1', 'donor words 3.5']
+   seen layer 10 ['POS explained 17.7', 'word change 1.1', 'donor words 2.6']
+   seen layer 11 ['POS explained 21.0', 'word change 1.3', 'donor words 2.5']
+### equal prime: other / same
+   AP layer 0              -2 -4 -0 0 -3 3
+   AP layer 1              -2 -5 1 -0 -4 4
+   AP layer 2              -8 -11 -4 -3 -7 0
+   AP layer 3              4 0 7 -1 -4 2
+   AP layer 4              6 3 9 -0 -4 4
+   AP layer 5              10 8 13 -2 -6 2
+   AP layer 6              5 3 8 3 1 6
+   AP layer 7              8 6 10 0 -2 3
+   AP layer 8              6 4 8 2 -1 4
+   AP layer 9              1 -0 2 0 -2 3
+   AP layer 10             1 -0 2 1 -0 3
+   AP layer 11             -0 -1 0 1 -0 2
+   DP layer 0              1 0 1 0 -1 1
+   DP layer 1              2 1 2 -1 -2 0
+   DP layer 2              2 1 2 -2 -3 -1
+   DP layer 3              4 3 5 -3 -4 -2
+   DP layer 4              5 4 6 -1 -2 1
+   DP layer 5              3 2 4 -3 -5 -2
+   DP layer 6              2 1 3 -1 -3 -0
+   DP layer 7              2 2 3 -1 -2 0
+   DP layer 8              3 3 4 1 -0 2
+   DP layer 9              0 -0 1 0 -1 1
+   DP layer 10             0 -1 1 1 0 1
+   DP layer 11             0 -0 1 0 -0 1
+   GEN layer 0              -1 -2 -0 -2 -3 -1
+   GEN layer 1              -6 -7 -4 -5 -7 -4
+   GEN layer 2              1 -1 2 -5 -7 -3
+   GEN layer 3              -4 -5 -2 -5 -7 -4
+   GEN layer 4              -1 -2 0 -4 -6 -3
+   GEN layer 5              1 -0 2 -5 -6 -3
+   GEN layer 6              2 1 3 -2 -4 -1
+   GEN layer 7              4 3 6 -2 -3 -1
+   GEN layer 8              5 4 6 -1 -3 -1
+   GEN layer 9              2 2 3 -0 -1 1
+   GEN layer 10             3 2 3 1 0 2
+   GEN layer 11             -0 -1 -0 1 0 1
+
+### final: cluster
+   rank 64 49.31 0.00 0.06 39.12 -0.01 0.04 15.70 30.30
+   PCA 64 46.83 0.00 0.04 29.20 -0.02 0.03 24.79 8.54
+   random 64 52.89 0.01 0.05 34.44 -0.01 0.04 8.54 38.02
+   random 64, draw 22 47.38 0.00 0.06 36.09 -0.01 0.04 9.64 38.02
+   random 64, draw 23 51.52 0.00 0.04 36.09 -0.01 0.04 9.09 38.57
+   whole activation 51.52 0.01 0.05 36.09 -0.01 0.04 31.68 7.99
+### words
+   classic AP is +0.39[+0.34,+0.45] | rank 64 89%[80,100] | random 64 43%[36,50] | random 64, draw 22 38%[31,45] | random 64, draw 23 66%[62,70] | whole activation 101%[92,112]
+   classic AP killed +0.77[+0.52,+1.00] | rank 64 67%[57,80] | random 64 51%[42,60] | random 64, draw 22 50%[44,57] | random 64, draw 23 4%[-11,14] | whole activation 113%[101,130]
+   classic AP by +0.19[+0.12,+0.27] | rank 64 40%[29,53] | random 64 58%[45,74] | random 64, draw 22 38%[26,49] | random 64, draw 23 54%[38,82] | whole activation 124%[104,162]
+   classic DP to +0.69[+0.62,+0.76] | rank 64 51%[48,54] | random 64 29%[27,31] | random 64, draw 22 41%[39,43] | random 64, draw 23 45%[44,46] | whole activation 121%[116,126]
+   classic DP a +0.24[+0.20,+0.28] | rank 64 78%[72,84] | random 64 25%[22,28] | random 64, draw 22 28%[25,31] | random 64, draw 23 25%[22,29] | whole activation 118%[112,124]
+   classic GEN 's +1.24[+1.17,+1.32] | rank 64 97%[94,99] | random 64 24%[22,26] | random 64, draw 22 47%[45,50] | random 64, draw 23 47%[45,49] | whole activation 101%[99,104]
+   classic GEN of +1.64[+1.46,+1.81] | rank 64 53%[50,55] | random 64 41%[39,43] | random 64, draw 22 36%[33,38] | random 64, draw 23 31%[29,34] | whole activation 107%[102,112]
+   real AP is -0.06[-0.22,+0.10] | rank 64 -0.03[-0.12,+0.07] | random 64 -0.02[-0.07,+0.03] | random 64, draw 22 +0.01[-0.04,+0.06] | random 64, draw 23 +0.02[-0.02,+0.07] | whole activation -0.04[-0.14,+0.06]
+   real AP killed -0.07[-0.20,+0.07] | rank 64 +0.10[+0.03,+0.17] | random 64 +0.01[-0.03,+0.05] | random 64, draw 22 +0.03[-0.02,+0.07] | random 64, draw 23 +0.01[-0.03,+0.06] | whole activation -0.02[-0.12,+0.07]
+   real AP by +0.11[+0.06,+0.17] | rank 64 +0.09[+0.06,+0.11] | random 64 +0.03[+0.01,+0.04] | random 64, draw 22 +0.04[+0.02,+0.06] | random 64, draw 23 +0.04[+0.02,+0.06] | whole activation +0.10[+0.06,+0.14]
+   real DP to +0.04[-0.03,+0.11] | rank 64 +0.06[+0.02,+0.09] | random 64 +0.02[-0.00,+0.05] | random 64, draw 22 +0.01[-0.01,+0.03] | random 64, draw 23 +0.03[+0.01,+0.05] | whole activation +0.05[+0.00,+0.10]
+   real DP a +0.17[+0.07,+0.26] | rank 64 +0.10[+0.05,+0.16] | random 64 +0.04[+0.01,+0.07] | random 64, draw 22 +0.04[+0.01,+0.06] | random 64, draw 23 +0.03[+0.00,+0.05] | whole activation +0.15[+0.06,+0.24]
+   real GEN 's -0.02[-0.08,+0.05] | rank 64 -0.01[-0.05,+0.02] | random 64 -0.01[-0.03,+0.01] | random 64, draw 22 -0.01[-0.04,+0.01] | random 64, draw 23 +0.02[-0.01,+0.04] | whole activation -0.00[-0.05,+0.04]
+   real GEN of +0.23[+0.11,+0.35] | rank 64 +0.19[+0.14,+0.25] | random 64 +0.08[+0.05,+0.12] | random 64, draw 22 +0.05[+0.02,+0.09] | random 64, draw 23 +0.12[+0.08,+0.16] | whole activation +0.33[+0.25,+0.41]
+### steer POS sequence x2
+   active     rank 64 +0.01[-0.01,+0.02] | rank 64 shuffled +0.05[+0.03,+0.08] | random 64 -0.01[-0.02,+0.00] | PCA 64 -0.11[-0.14,-0.08] | prime -0.09[-0.32,+0.11]
+   passive    rank 64 +0.22[+0.15,+0.28] | rank 64 shuffled -0.11[-0.15,-0.08] | random 64 +0.14[+0.12,+0.17] | PCA 64 +0.41[+0.34,+0.47] | prime +0.13[-0.10,+0.34]
+   DO         rank 64 +0.19[+0.14,+0.24] | rank 64 shuffled +0.06[+0.03,+0.09] | random 64 +0.11[+0.09,+0.14] | PCA 64 +0.32[+0.26,+0.39] | prime +0.44[+0.28,+0.61]
+   PO         rank 64 +0.09[+0.07,+0.11] | rank 64 shuffled +0.01[-0.01,+0.03] | random 64 +0.01[-0.01,+0.03] | PCA 64 -0.05[-0.08,-0.03] | prime -0.01[-0.22,+0.17]
+   's         rank 64 +0.19[+0.13,+0.25] | rank 64 shuffled +0.19[+0.17,+0.22] | random 64 +0.10[+0.08,+0.13] | PCA 64 -0.01[-0.08,+0.05] | prime +0.08[-0.12,+0.27]
+   of         rank 64 +0.18[+0.15,+0.20] | rank 64 shuffled +0.03[+0.02,+0.05] | random 64 +0.08[+0.07,+0.10] | PCA 64 +0.19[+0.15,+0.22] | prime +0.11[-0.02,+0.24]
+   adjective  rank 64 +0.45[+0.39,+0.51] | rank 64 shuffled +0.01[-0.03,+0.06] | random 64 +0.09[+0.06,+0.12] | PCA 64 +0.55[+0.45,+0.66] | prime +0.53[+0.35,+0.72]
+   V PP       rank 64 +0.05[+0.02,+0.08] | rank 64 shuffled -0.12[-0.14,-0.09] | random 64 +0.02[+0.01,+0.04] | PCA 64 +0.05[+0.02,+0.09] | prime +0.02[-0.18,+0.22]
+   modal      rank 64 +0.28[+0.21,+0.34] | rank 64 shuffled -0.17[-0.19,-0.15] | random 64 +0.14[+0.11,+0.17] | PCA 64 +0.36[+0.27,+0.46] | prime +0.28[+0.09,+0.47]
+   perfect    rank 64 +0.41[+0.35,+0.48] | rank 64 shuffled -0.07[-0.12,-0.01] | random 64 +0.31[+0.27,+0.36] | PCA 64 +0.57[+0.46,+0.68] | prime +0.37[+0.11,+0.62]
+   command    rank 64 +2.75[+2.54,+2.95] | rank 64 shuffled +0.16[+0.11,+0.21] | random 64 +1.39[+1.29,+1.48] | PCA 64 +2.66[+2.41,+2.91] | prime +2.13[+1.79,+2.45]
+   V to V     rank 64 +0.18[+0.12,+0.24] | rank 64 shuffled -0.10[-0.16,-0.03] | random 64 +0.12[+0.08,+0.15] | PCA 64 +0.31[+0.24,+0.38] | prime -0.00[-0.18,+0.16]
+### steer 21 classic
+   prime 5.28 5.09 5.48 100.00 1.00 1.00
+   rank 64 2.50 2.34 2.65 95.24 0.91 0.58
+   PCA 64 4.97 4.78 5.19 100.00 0.96 1.00
+   random 64 1.14 1.04 1.23 100.00 0.83 0.28
+   random 64, draw 22 1.22 1.11 1.33 95.24 0.84 0.31
+   random 64, draw 23 1.06 0.96 1.17 100.00 0.78 0.25
+   whole activation 5.83 5.62 6.06 100.00 0.99 1.11
+   steer: rank 64 1.61 1.48 1.74 76.19 0.80 0.44
+   steer: PCA 64 1.94 1.80 2.07 85.71 0.75 0.47
+   steer: random 64 1.04 0.94 1.14 76.19 0.78 0.29
+   steer: random 64, draw 22 0.95 0.85 1.04 71.43 0.69 0.27
+   steer: random 64, draw 23 0.97 0.87 1.08 85.71 0.67 0.26
+   steer: whole activation 6.38 6.04 6.72 95.24 0.85 1.26
+### steer 21 natural
+   prime 0.25 0.16 0.33 21.05 1.00 1.00
+   rank 64 0.17 0.12 0.23 21.05 0.81 0.63
+   PCA 64 0.28 0.21 0.35 21.05 0.89 0.86
+   random 64 0.10 0.06 0.14 21.05 0.61 0.32
+   random 64, draw 22 0.09 0.05 0.12 15.79 0.48 0.32
+   random 64, draw 23 0.09 0.05 0.12 26.32 0.58 0.29
+   whole activation 0.22 0.13 0.30 21.05 0.94 0.93
+   steer: rank 64 0.13 0.11 0.15 15.79 0.67 0.60
+   steer: PCA 64 0.15 0.12 0.18 26.32 0.64 0.71
+   steer: random 64 0.08 0.06 0.09 31.58 0.52 0.30
+   steer: random 64, draw 22 0.07 0.06 0.09 10.53 0.43 0.28
+   steer: random 64, draw 23 0.05 0.03 0.06 15.79 0.49 0.29
+   steer: whole activation 0.27 0.24 0.31 31.58 0.75 1.16
+
+### frames
+   same frame (classic) {'full': [7.5, 6.98, 8.02], 'rank 64': [4.52, 4.23, 4.82], 'random 64': [2.4, 2.21, 2.58], 'random 64, draw 22': [2.37, 2.18, 2.55], 'random 64, draw 23': [2.48, 2.3, 2.65], 'whole activation': [7.96, 7.44, 8.47]}
+   subject, other verb {'full': [5.25, 4.81, 5.67], 'rank 64': [3.47, 3.21, 3.72], 'random 64': [1.56, 1.4, 1.7], 'random 64, draw 22': [1.74, 1.58, 1.89], 'random 64, draw 23': [1.73, 1.58, 1.88], 'whole activation': [5.53, 5.06, 5.97]}
+   object {'full': [5.04, 4.57, 5.51], 'rank 64': [3.27, 3.02, 3.51], 'random 64': [1.58, 1.44, 1.72], 'random 64, draw 22': [1.78, 1.62, 1.95], 'random 64, draw 23': [1.91, 1.75, 2.07], 'whole activation': [5.46, 4.96, 5.95]}
+   object, longer sentence {'full': [3.13, 2.82, 3.41], 'rank 64': [1.93, 1.74, 2.1], 'random 64': [1.01, 0.89, 1.12], 'random 64, draw 22': [1.1, 0.98, 1.22], 'random 64, draw 23': [1.2, 1.09, 1.3], 'whole activation': [3.47, 3.11, 3.79]}
+
+### specificity: own r | others r | gap | own best (n) | mean rank of own (chance 6.5) | r of the off-diagonal pattern with real contexts | permutation p of the gap
+  real contexts (half against half)  0.419 -0.032 0.451 6.000 2.583 1.000 0.000
+  sep content                        0.313 -0.023 0.336 2.000 3.667 0.288 0.001
+  joint content                      0.301 -0.023 0.323 3.000 3.833 0.294 0.001
+  whole activation                   0.311 -0.024 0.335 4.000 3.250 0.268 0.000
+  PCA 64                             0.319 -0.025 0.344 4.000 3.333 0.280 0.001
+  20 random: mean [ 0.204 -0.017  0.221  2.35   3.929  0.266  0.005] min [ 0.151 -0.023  0.165  0.     3.167  0.184  0.   ] max [ 0.266 -0.013  0.29   4.     4.75   0.364  0.028]
+  active     trained own -0.20 others +0.04 rank 11 best=V PP       | real own +0.47 rank 2 | random own -0.13 (-0.27 to +0.05), draws below 5/20
+  passive    trained own +0.44 others -0.10 rank 2 best=V PP       | real own +0.56 rank 2 | random own +0.22 (+0.03 to +0.38), draws below 20/20
+  DO         trained own -0.16 others +0.03 rank 9 best=perfect    | real own +0.45 rank 1 | random own -0.08 (-0.24 to +0.15), draws below 3/20
+  PO         trained own +0.36 others +0.01 rank 3 best=active     | real own -0.25 rank 10 | random own +0.23 (+0.11 to +0.33), draws below 20/20
+  's         trained own +0.60 others -0.03 rank 2 best=passive    | real own +0.55 rank 1 | random own +0.47 (+0.35 to +0.55), draws below 20/20
+  of         trained own +0.17 others +0.04 rank 6 best=adjective  | real own +0.13 rank 5 | random own +0.19 (+0.10 to +0.26), draws below 7/20
+  adjective  trained own +0.32 others +0.01 rank 2 best='s         | real own +0.53 rank 1 | random own +0.17 (-0.02 to +0.37), draws below 19/20
+  V PP       trained own +0.16 others -0.01 rank 4 best=DO         | real own +0.16 rank 4 | random own +0.18 (-0.03 to +0.28), draws below 8/20
+  modal      trained own +0.67 others -0.11 rank 1 best=modal      | real own +0.68 rank 1 | random own +0.36 (+0.28 to +0.46), draws below 20/20
+  perfect    trained own +0.30 others +0.01 rank 4 best='s         | real own +0.35 rank 1 | random own +0.25 (+0.12 to +0.33), draws below 16/20
+  command    trained own +0.67 others -0.14 rank 1 best=command    | real own +0.88 rank 1 | random own +0.48 (+0.23 to +0.62), draws below 20/20
+  V to V     trained own +0.28 others -0.03 rank 1 best=V to V     | real own +0.52 rank 2 | random own +0.11 (+0.01 to +0.20), draws below 20/20

@@ -1,0 +1,16 @@
+\subsection{Does it replicate? Three training seeds}
+We trained the subspaces twice more with other random starts (seeds 43 and 44) and nothing else changed.
+\begin{center}\footnotesize\begin{tabular}{@{}lcccc@{}}\toprule
+\textbf{Points moved} (random subspaces beaten, of 20) & \textbf{Seed 42} & \textbf{Seed 43} & \textbf{Seed 44} & Random (mean)\\\midrule
+Classic ACT/PAS & 15.9 (20) & 16.6 (20) & 19.1 (20) & 8.7\\
+Classic DO/PO & 19.7 (20) & 24.6 (20) & 21.9 (20) & 14.6\\
+Classic 's/of & 27.0 (20) & 28.2 (20) & 28.5 (20) & 17.8\\
+Natural ACT/PAS & 3.5 (20) & 2.7 (20) & 3.1 (20) & 1.1\\
+Natural DO/PO & 3.0 (20) & 3.8 (20) & 3.4 (20) & 0.8\\
+Natural 's/of & 1.7 (20) & 1.7 (20) & 1.5 (20) & 0.7\\
+\midrule
+Structural effect (\%) & 79 & 79 & 79 & 48\\
+Content-word term (\%) & 31 & 31 & 32 & 26\\
+Copying of content words (\%) & 23 & 23 & 24 & 17\\\bottomrule
+\end{tabular}\end{center}
+\concl{All three trainings give the same picture: every one of the 18 priming tests is significantly above random, and above all 20 random subspaces. Classic priming is even a little stronger with the new seeds. The result does not depend on a lucky start.}

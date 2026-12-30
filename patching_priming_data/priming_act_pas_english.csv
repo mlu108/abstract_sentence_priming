@@ -1,0 +1,201 @@
+id,act_pas,sentence
+0,PAS,The bird is hurt by the rabbit.
+0,ACT,The bird hurts the rabbit.
+1,PAS,The cat is scratched by the dog.
+1,ACT,The cat scratches the dog.
+2,PAS,The child is pushed by the friend.
+2,ACT,The child pushes the friend.
+3,PAS,The farmer is kicked by the cow.
+3,ACT,The farmer kicks the cow.
+4,PAS,The student is praised by the teacher.
+4,ACT,The student praises the teacher.
+5,PAS,The knight is struck by the king.
+5,ACT,The knight strikes the king.
+6,PAS,The boy is hugged by the girl.
+6,ACT,The boy hugs the girl.
+7,PAS,The soldier is saved by the medic.
+7,ACT,The soldier saves the medic.
+8,PAS,The fisherman is splashed by the dolphin.
+8,ACT,The fisherman splashes the dolphin.
+9,PAS,The driver is bumped by the cyclist.
+9,ACT,The driver bumps the cyclist.
+10,PAS,The mother is kissed by the child.
+10,ACT,The mother kisses the child.
+11,PAS,The judge is thanked by the lawyer.
+11,ACT,The judge thanks the lawyer.
+12,PAS,The singer is cheered by the crowd.
+12,ACT,The singer cheers the crowd.
+13,PAS,The baker is paid by the customer.
+13,ACT,The baker pays the customer.
+14,PAS,The chef is served by the waiter.
+14,ACT,The chef serves the waiter.
+15,PAS,The guard is warned by the prisoner.
+15,ACT,The guard warns the prisoner.
+16,PAS,The doctor is called by the nurse.
+16,ACT,The doctor calls the nurse.
+17,PAS,The hunter is followed by the dog.
+17,ACT,The hunter follows the dog.
+18,PAS,The guide is trusted by the tourist.
+18,ACT,The guide trusts the tourist.
+19,PAS,The painter is inspired by the poet.
+19,ACT,The painter inspires the poet.
+20,PAS,The cat is chased by the fox.
+20,ACT,The cat chases the fox.
+21,PAS,The wolf is bitten by the bear.
+21,ACT,The wolf bites the bear.
+22,PAS,The boy is teased by the sister.
+22,ACT,The boy teases the sister.
+23,PAS,The athlete is cheered by the coach.
+23,ACT,The athlete cheers the coach.
+24,PAS,The player is tackled by the rival.
+24,ACT,The player tackles the rival.
+25,PAS,The dancer is applauded by the musician.
+25,ACT,The dancer applauds the musician.
+26,PAS,The mayor is greeted by the citizen.
+26,ACT,The mayor greets the citizen.
+27,PAS,The clerk is helped by the shopper.
+27,ACT,The clerk helps the shopper.
+28,PAS,The runner is pushed by the rival.
+28,ACT,The runner pushes the rival.
+29,PAS,The captain is blamed by the crew.
+29,ACT,The captain blames the crew.
+30,PAS,The author is quoted by the critic.
+30,ACT,The author quotes the critic.
+31,PAS,The driver is shouted at by the pedestrian.
+31,ACT,The driver shouts at the pedestrian.
+32,PAS,The thief is caught by the police.
+32,ACT,The thief catches the police.
+33,PAS,The scientist is challenged by the student.
+33,ACT,The scientist challenges the student.
+34,PAS,The dog is barked at by the fox.
+34,ACT,The dog barks at the fox.
+35,PAS,The goat is followed by the chicken.
+35,ACT,The goat follows the chicken.
+36,PAS,The horse is bitten by the mule.
+36,ACT,The horse bites the mule.
+37,PAS,The monkey is slapped by the keeper.
+37,ACT,The monkey slaps the keeper.
+38,PAS,The king is honored by the knight.
+38,ACT,The king honors the knight.
+39,PAS,The queen is bowed to by the servant.
+39,ACT,The queen bows to the servant.
+40,PAS,The artist is praised by the critic.
+40,ACT,The artist praises the critic.
+41,PAS,The poet is mocked by the rival.
+41,ACT,The poet mocks the rival.
+42,PAS,The sailor is rescued by the fisherman.
+42,ACT,The sailor rescues the fisherman.
+43,PAS,The builder is paid by the mayor.
+43,ACT,The builder pays the mayor.
+44,PAS,The cat is licked by the dog.
+44,ACT,The cat licks the dog.
+45,PAS,The lion is chased by the tiger.
+45,ACT,The lion chases the tiger.
+46,PAS,The fox is tricked by the crow.
+46,ACT,The fox tricks the crow.
+47,PAS,The bear is pushed by the moose.
+47,ACT,The bear pushes the moose.
+48,PAS,The farmer is pushed by the pig.
+48,ACT,The farmer pushes the pig.
+49,PAS,The child is tickled by the uncle.
+49,ACT,The child tickles the uncle.
+50,PAS,The mother is called by the baby.
+50,ACT,The mother calls the baby.
+51,PAS,The brother is hit by the sister.
+51,ACT,The brother hits the sister.
+52,PAS,The goat is chased by the dog.
+52,ACT,The goat chases the dog.
+53,PAS,The owl is pecked by the crow.
+53,ACT,The owl pecks the crow.
+54,PAS,The crow is scared by the cat.
+54,ACT,The crow scares the cat.
+55,PAS,The shepherd is followed by the sheep.
+55,ACT,The shepherd follows the sheep.
+56,PAS,The rider is thrown by the horse.
+56,ACT,The rider throws the horse.
+57,PAS,The fox is scratched by the raccoon.
+57,ACT,The fox scratches the raccoon.
+58,PAS,The cow is licked by the calf.
+58,ACT,The cow licks the calf.
+59,PAS,The dog is pulled by the child.
+59,ACT,The dog pulls the child.
+60,PAS,The hawk is attacked by the eagle.
+60,ACT,The hawk attacks the eagle.
+61,PAS,The duck is bitten by the goose.
+61,ACT,The duck bites the goose.
+62,PAS,The rabbit is nudged by the deer.
+62,ACT,The rabbit nudges the deer.
+63,PAS,The boy is carried by the father.
+63,ACT,The boy carries the father.
+64,PAS,The puppy is kicked by the boy.
+64,ACT,The puppy kicks the boy.
+65,PAS,The mouse is grabbed by the rat.
+65,ACT,The mouse grabs the rat.
+66,PAS,The turtle is nudged by the frog.
+66,ACT,The turtle nudges the frog.
+67,PAS,The fish is chased by the seal.
+67,ACT,The fish chases the seal.
+68,PAS,The crab is pinched by the lobster.
+68,ACT,The crab pinches the lobster.
+69,PAS,The snake is bitten by the lizard.
+69,ACT,The snake bites the lizard.
+70,PAS,The donkey is pulled by the farmer.
+70,ACT,The donkey pulls the farmer.
+71,PAS,The parrot is scared by the child.
+71,ACT,The parrot scares the child.
+72,PAS,The deer is sniffed by the dog.
+72,ACT,The deer sniffs the dog.
+73,PAS,The goat is licked by the lamb.
+73,ACT,The goat licks the lamb.
+74,PAS,The dog is scratched by the cat.
+74,ACT,The dog scratches the cat.
+75,PAS,The bear is pushed by the tiger.
+75,ACT,The bear pushes the tiger.
+76,PAS,The horse is kicked by the mule.
+76,ACT,The horse kicks the mule.
+77,PAS,The lion is chased by the leopard.
+77,ACT,The lion chases the leopard.
+78,PAS,The person is helped by the horse.
+78,ACT,The person helps the horse.
+79,PAS,The camel is spat on by the llama.
+79,ACT,The camel spits on the llama.
+80,PAS,The squirrel is chased by the fox.
+80,ACT,The squirrel chases the fox.
+81,PAS,The cow is nudged by the goat.
+81,ACT,The cow nudges the goat.
+82,PAS,The cat is bitten by the kitten.
+82,ACT,The cat bites the kitten.
+83,PAS,The monkey is hugged by the child.
+83,ACT,The monkey hugs the child.
+84,PAS,The owl is scared by the fox.
+84,ACT,The owl scares the fox.
+85,PAS,The chicken is pecked by the duck.
+85,ACT,The chicken pecks the duck.
+86,PAS,The rooster is fought by the hen.
+86,ACT,The rooster fights the hen.
+87,PAS,The pig is nudged by the cow.
+87,ACT,The pig nudges the cow.
+88,PAS,The sheep is pushed by the ram.
+88,ACT,The sheep pushes the ram.
+89,PAS,The dog is tackled by the wolf.
+89,ACT,The dog tackles the wolf.
+90,PAS,The rabbit is kicked by the fox.
+90,ACT,The rabbit kicks the fox.
+91,PAS,The lamb is followed by the goat.
+91,ACT,The lamb follows the goat.
+92,PAS,The horse is brushed by the rider.
+92,ACT,The horse brushes the rider.
+93,PAS,The goose is bitten by the fox.
+93,ACT,The goose bites the fox.
+94,PAS,The cat is frightened by the dog.
+94,ACT,The cat frightens the dog.
+95,PAS,The bull is chased by the matador.
+95,ACT,The bull chases the matador.
+96,PAS,The farmer is kicked by the donkey.
+96,ACT,The farmer kicks the donkey.
+97,PAS,The hunter is tricked by the fox.
+97,ACT,The hunter tricks the fox.
+98,PAS,The bee is stung by the wasp.
+98,ACT,The bee stings the wasp.
+99,PAS,The ant is bitten by the beetle.
+99,ACT,The ant bites the beetle.

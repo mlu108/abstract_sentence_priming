@@ -1,0 +1,2408 @@
+{
+ "meta": {
+  "created_utc": "2026-12-23T02:14:05Z",
+  "n_sentences": 399,
+  "source": "template",
+  "csv": [
+   "patching_priming_data/priming_act_pas_spanish.csv",
+   "patching_priming_data/priming_act_pas_spanish_with_adjectives.csv",
+   "patching_priming_data/priming_act_pas_spanish_with_adjectives_bgpt-en-es-main.csv"
+  ]
+ },
+ "sentences": {
+  "El alcalde es saludado por el ciudadano.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "saludado"
+   ]
+  },
+  "El alcalde saluda al ciudadano muy bueno.": {
+   "first_verb": "saluda",
+   "main_verbs": [
+    "saluda"
+   ]
+  },
+  "El alcalde saluda al ciudadano pequeño.": {
+   "first_verb": "saluda",
+   "main_verbs": [
+    "saluda"
+   ]
+  },
+  "El alcalde saluda al ciudadano.": {
+   "first_verb": "saluda",
+   "main_verbs": [
+    "saluda"
+   ]
+  },
+  "El artista elogia al crítico muy muy bueno.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El artista elogia al crítico triste.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El artista elogia al crítico.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El artista es elogiado por el crítico.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "elogiado"
+   ]
+  },
+  "El atleta aclama al entrenador bueno.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El atleta aclama al entrenador pequeño.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El atleta aclama al entrenador.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El atleta es aclamado por el entrenador malo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "aclamado"
+   ]
+  },
+  "El atleta es aclamado por el entrenador.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "aclamado"
+   ]
+  },
+  "El autor cita al crítico feliz.": {
+   "first_verb": "cita",
+   "main_verbs": [
+    "cita"
+   ]
+  },
+  "El autor cita al crítico realmente malo.": {
+   "first_verb": "cita",
+   "main_verbs": [
+    "cita"
+   ]
+  },
+  "El autor cita al crítico.": {
+   "first_verb": "cita",
+   "main_verbs": [
+    "cita"
+   ]
+  },
+  "El autor es citado por el crítico.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "citado"
+   ]
+  },
+  "El bailarín aplaude al músico grande.": {
+   "first_verb": "aplaude",
+   "main_verbs": [
+    "aplaude"
+   ]
+  },
+  "El bailarín aplaude al músico realmente malo.": {
+   "first_verb": "aplaude",
+   "main_verbs": [
+    "aplaude"
+   ]
+  },
+  "El bailarín aplaude al músico.": {
+   "first_verb": "aplaude",
+   "main_verbs": [
+    "aplaude"
+   ]
+  },
+  "El bailarín es aplaudido por el músico.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "aplaudido"
+   ]
+  },
+  "El burro arrastra al granjero muy muy bueno.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El burro arrastra al granjero pequeño.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El burro arrastra al granjero.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El burro es arrastrado por el granjero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "arrastrado"
+   ]
+  },
+  "El búho asusta al zorro feliz.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El búho asusta al zorro simpático.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El búho asusta al zorro.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El búho es asustado por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "asustado"
+   ]
+  },
+  "El búho es picoteado por el cuervo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "picoteado"
+   ]
+  },
+  "El búho picotea al cuervo malo.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "El búho picotea al cuervo muy muy malo.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "El búho picotea al cuervo.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "El caballero es golpeado por el rey.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "golpeado"
+   ]
+  },
+  "El caballero golpea al rey genial.": {
+   "first_verb": "golpea",
+   "main_verbs": [
+    "golpea"
+   ]
+  },
+  "El caballero golpea al rey.": {
+   "first_verb": "golpea",
+   "main_verbs": [
+    "golpea"
+   ]
+  },
+  "El caballo cepilla al jinete genial.": {
+   "first_verb": "cepilla",
+   "main_verbs": [
+    "cepilla"
+   ]
+  },
+  "El caballo cepilla al jinete pequeño.": {
+   "first_verb": "cepilla",
+   "main_verbs": [
+    "cepilla"
+   ]
+  },
+  "El caballo cepilla al jinete.": {
+   "first_verb": "cepilla",
+   "main_verbs": [
+    "cepilla"
+   ]
+  },
+  "El caballo es cepillado por el jinete.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "cepillado"
+   ]
+  },
+  "El caballo es mordido por la mula mala.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El caballo es mordido por la mula.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El caballo es pateado por la mula.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pateado"
+   ]
+  },
+  "El caballo muerde a la mula buena.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El caballo muerde a la mula local.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El caballo muerde a la mula.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El caballo patea a la mula famosa.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El caballo patea a la mula local.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El caballo patea a la mula.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El cachorro es pateado por el niño.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pateado"
+   ]
+  },
+  "El cachorro patea al niño alto.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El cachorro patea al niño realmente genial.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El cachorro patea al niño.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El camello es escupido por la llama.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "escupido"
+   ]
+  },
+  "El camello escupe a la llama mala.": {
+   "first_verb": "escupe",
+   "main_verbs": [
+    "escupe"
+   ]
+  },
+  "El camello escupe a la llama.": {
+   "first_verb": "escupe",
+   "main_verbs": [
+    "escupe"
+   ]
+  },
+  "El cangrejo es pellizcado por la langosta.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pellizcado"
+   ]
+  },
+  "El cangrejo pellizca a la langosta famosa.": {
+   "first_verb": "pellizca",
+   "main_verbs": [
+    "pellizca"
+   ]
+  },
+  "El cangrejo pellizca a la langosta triste.": {
+   "first_verb": "pellizca",
+   "main_verbs": [
+    "pellizca"
+   ]
+  },
+  "El cangrejo pellizca a la langosta.": {
+   "first_verb": "pellizca",
+   "main_verbs": [
+    "pellizca"
+   ]
+  },
+  "El cantante aclama a la multitud mala.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El cantante aclama a la multitud triste.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El cantante aclama a la multitud.": {
+   "first_verb": "aclama",
+   "main_verbs": [
+    "aclama"
+   ]
+  },
+  "El cantante es aclamado por la multitud muy mala.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "aclamado"
+   ]
+  },
+  "El cantante es aclamado por la multitud.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "aclamado"
+   ]
+  },
+  "El capitán culpa a la tripulación local.": {
+   "first_verb": "culpa",
+   "main_verbs": [
+    "culpa"
+   ]
+  },
+  "El capitán culpa a la tripulación muy genial.": {
+   "first_verb": "culpa",
+   "main_verbs": [
+    "culpa"
+   ]
+  },
+  "El capitán culpa a la tripulación.": {
+   "first_verb": "culpa",
+   "main_verbs": [
+    "culpa"
+   ]
+  },
+  "El capitán es culpado por la tripulación.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "culpado"
+   ]
+  },
+  "El cazador engaña al zorro pequeño.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El cazador engaña al zorro súper bueno.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El cazador engaña al zorro.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El cazador es engañado por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "engañado"
+   ]
+  },
+  "El cazador es seguido por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "seguido"
+   ]
+  },
+  "El cazador sigue al perro pequeño.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El cazador sigue al perro realmente malo.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El cazador sigue al perro.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El cerdo empuja a la vaca alta.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El cerdo empuja a la vaca muy buena.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El cerdo empuja a la vaca.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El cerdo es empujado por la vaca.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El chef es servido por el camarero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "servido"
+   ]
+  },
+  "El chef sirve al camarero rico.": {
+   "first_verb": "sirve",
+   "main_verbs": [
+    "sirve"
+   ]
+  },
+  "El chef sirve al camarero súper malo.": {
+   "first_verb": "sirve",
+   "main_verbs": [
+    "sirve"
+   ]
+  },
+  "El chef sirve al camarero.": {
+   "first_verb": "sirve",
+   "main_verbs": [
+    "sirve"
+   ]
+  },
+  "El científico desafía al estudiante joven.": {
+   "first_verb": "desafía",
+   "main_verbs": [
+    "desafía"
+   ]
+  },
+  "El científico desafía al estudiante súper súper malo.": {
+   "first_verb": "desafía",
+   "main_verbs": [
+    "desafía"
+   ]
+  },
+  "El científico desafía al estudiante.": {
+   "first_verb": "desafía",
+   "main_verbs": [
+    "desafía"
+   ]
+  },
+  "El científico es desafiado por el estudiante.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "desafiado"
+   ]
+  },
+  "El ciervo es olfateado por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "olfateado"
+   ]
+  },
+  "El ciervo olfatea al perro malo.": {
+   "first_verb": "olfatea",
+   "main_verbs": [
+    "olfatea"
+   ]
+  },
+  "El ciervo olfatea al perro muy joven.": {
+   "first_verb": "olfatea",
+   "main_verbs": [
+    "olfatea"
+   ]
+  },
+  "El ciervo olfatea al perro.": {
+   "first_verb": "olfatea",
+   "main_verbs": [
+    "olfatea"
+   ]
+  },
+  "El conductor choca al ciclista joven.": {
+   "first_verb": "choca",
+   "main_verbs": [
+    "choca"
+   ]
+  },
+  "El conductor choca al ciclista muy muy bueno.": {
+   "first_verb": "choca",
+   "main_verbs": [
+    "choca"
+   ]
+  },
+  "El conductor choca al ciclista.": {
+   "first_verb": "choca",
+   "main_verbs": [
+    "choca"
+   ]
+  },
+  "El conductor es chocado por el ciclista.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "chocado"
+   ]
+  },
+  "El conductor es increpado por el peatón.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "increpado"
+   ]
+  },
+  "El conductor increpa al peatón pequeño.": {
+   "first_verb": "increpa",
+   "main_verbs": [
+    "increpa"
+   ]
+  },
+  "El conductor increpa al peatón.": {
+   "first_verb": "increpa",
+   "main_verbs": [
+    "increpa"
+   ]
+  },
+  "El conejo empuja al ciervo muy muy malo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El conejo empuja al ciervo pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El conejo empuja al ciervo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El conejo es empujado por el ciervo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El conejo es pateado por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pateado"
+   ]
+  },
+  "El conejo patea al zorro famoso.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El conejo patea al zorro muy bueno.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El conejo patea al zorro.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El constructor es pagado por el alcalde.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pagado"
+   ]
+  },
+  "El constructor paga al alcalde famoso.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El constructor paga al alcalde realmente malo.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El constructor paga al alcalde.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El cordero es seguido por la cabra.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "seguido"
+   ]
+  },
+  "El cordero sigue a la cabra buena.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El cordero sigue a la cabra rica.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El cordero sigue a la cabra.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El corredor empuja al rival pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El corredor empuja al rival súper súper bueno.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El corredor empuja al rival.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El corredor es empujado por el rival.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El cuervo asusta al gato bueno.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El cuervo asusta al gato súper súper malo.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El cuervo asusta al gato.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El cuervo es asustado por el gato.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "asustado"
+   ]
+  },
+  "El dependiente ayuda al comprador pequeño.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "El dependiente ayuda al comprador súper malo.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "El dependiente ayuda al comprador.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "El dependiente es ayudado por el comprador.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "ayudado"
+   ]
+  },
+  "El doctor es llamado por el enfermero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "llamado"
+   ]
+  },
+  "El doctor llama al enfermero pequeño.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "El doctor llama al enfermero súper bueno.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "El doctor llama al enfermero.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "El estudiante elogia al profesor bueno.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El estudiante elogia al profesor muy muy malo.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El estudiante elogia al profesor.": {
+   "first_verb": "elogia",
+   "main_verbs": [
+    "elogia"
+   ]
+  },
+  "El estudiante es elogiado por el profesor.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "elogiado"
+   ]
+  },
+  "El gallo enfrenta a la gallina mala.": {
+   "first_verb": "enfrenta",
+   "main_verbs": [
+    "enfrenta"
+   ]
+  },
+  "El gallo enfrenta a la gallina normal.": {
+   "first_verb": "enfrenta",
+   "main_verbs": [
+    "enfrenta"
+   ]
+  },
+  "El gallo enfrenta a la gallina.": {
+   "first_verb": "enfrenta",
+   "main_verbs": [
+    "enfrenta"
+   ]
+  },
+  "El gallo es enfrentado por la gallina.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "enfrentado"
+   ]
+  },
+  "El ganso es mordido por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El ganso muerde al zorro malo.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El ganso muerde al zorro normal.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El ganso muerde al zorro.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El gato araña al perro muy pequeño.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El gato araña al perro pequeño.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El gato araña al perro.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El gato asusta al perro bueno.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El gato asusta al perro simpático.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El gato asusta al perro.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El gato es arañado por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "arañado"
+   ]
+  },
+  "El gato es asustado por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "asustado"
+   ]
+  },
+  "El gato es lamido por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "lamido"
+   ]
+  },
+  "El gato es mordido por el gatito.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El gato es perseguido por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguido"
+   ]
+  },
+  "El gato lame al perro muy pequeño.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "El gato lame al perro pequeño.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "El gato lame al perro.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "El gato muerde al gatito genial.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El gato muerde al gatito rico.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El gato muerde al gatito.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El gato persigue al zorro muy malo.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El gato persigue al zorro súper malo.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El gato persigue al zorro.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El granjero empuja al cerdo pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El granjero empuja al cerdo realmente muy bueno.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El granjero empuja al cerdo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El granjero es empujado por el cerdo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El granjero es pateado por el burro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pateado"
+   ]
+  },
+  "El granjero es pateado por la vaca.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pateado"
+   ]
+  },
+  "El granjero patea a la vaca buena.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El granjero patea a la vaca normal.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El granjero patea a la vaca.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El granjero patea al burro genial.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El granjero patea al burro muy malo.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El granjero patea al burro.": {
+   "first_verb": "patea",
+   "main_verbs": [
+    "patea"
+   ]
+  },
+  "El guardia advierte al prisionero normal.": {
+   "first_verb": "advierte",
+   "main_verbs": [
+    "advierte"
+   ]
+  },
+  "El guardia advierte al prisionero realmente genial.": {
+   "first_verb": "advierte",
+   "main_verbs": [
+    "advierte"
+   ]
+  },
+  "El guardia advierte al prisionero.": {
+   "first_verb": "advierte",
+   "main_verbs": [
+    "advierte"
+   ]
+  },
+  "El guardia es advertido por el prisionero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "advertido"
+   ]
+  },
+  "El guía es respetado por el turista.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "respetado"
+   ]
+  },
+  "El guía respeta al turista muy bueno.": {
+   "first_verb": "respeta",
+   "main_verbs": [
+    "respeta"
+   ]
+  },
+  "El guía respeta al turista pequeño.": {
+   "first_verb": "respeta",
+   "main_verbs": [
+    "respeta"
+   ]
+  },
+  "El guía respeta al turista.": {
+   "first_verb": "respeta",
+   "main_verbs": [
+    "respeta"
+   ]
+  },
+  "El halcón ataca al águila pequeño.": {
+   "first_verb": "ataca",
+   "main_verbs": [
+    "ataca"
+   ]
+  },
+  "El halcón ataca al águila súper bueno.": {
+   "first_verb": "ataca",
+   "main_verbs": [
+    "ataca"
+   ]
+  },
+  "El halcón ataca al águila.": {
+   "first_verb": "ataca",
+   "main_verbs": [
+    "ataca"
+   ]
+  },
+  "El halcón es atacado por el águila.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "atacado"
+   ]
+  },
+  "El hermano es golpeado por la hermana mala.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "golpeado"
+   ]
+  },
+  "El hermano es golpeado por la hermana.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "golpeado"
+   ]
+  },
+  "El hermano golpea a la hermana buena.": {
+   "first_verb": "golpea",
+   "main_verbs": [
+    "golpea"
+   ]
+  },
+  "El hermano golpea a la hermana normal.": {
+   "first_verb": "golpea",
+   "main_verbs": [
+    "golpea"
+   ]
+  },
+  "El hermano golpea a la hermana.": {
+   "first_verb": "golpea",
+   "main_verbs": [
+    "golpea"
+   ]
+  },
+  "El jinete derriba al caballo grande.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jinete derriba al caballo realmente realmente bueno.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jinete derriba al caballo.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jinete es derribado por el caballo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "derribado"
+   ]
+  },
+  "El juez agradece al abogado pequeño.": {
+   "first_verb": "agradece",
+   "main_verbs": [
+    "agradece"
+   ]
+  },
+  "El juez agradece al abogado súper bueno.": {
+   "first_verb": "agradece",
+   "main_verbs": [
+    "agradece"
+   ]
+  },
+  "El juez agradece al abogado.": {
+   "first_verb": "agradece",
+   "main_verbs": [
+    "agradece"
+   ]
+  },
+  "El juez es agradecido por el abogado.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "agradecido"
+   ]
+  },
+  "El jugador derriba al rival genial.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jugador derriba al rival realmente muy bueno.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jugador derriba al rival.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El jugador es derribado por el rival.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "derribado"
+   ]
+  },
+  "El ladrón atrapa a la policía local.": {
+   "first_verb": "atrapa",
+   "main_verbs": [
+    "atrapa"
+   ]
+  },
+  "El ladrón atrapa a la policía normal.": {
+   "first_verb": "atrapa",
+   "main_verbs": [
+    "atrapa"
+   ]
+  },
+  "El ladrón atrapa a la policía.": {
+   "first_verb": "atrapa",
+   "main_verbs": [
+    "atrapa"
+   ]
+  },
+  "El ladrón es atrapado por la policía.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "atrapado"
+   ]
+  },
+  "El león es perseguido por el leopardo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguido"
+   ]
+  },
+  "El león es perseguido por el tigre.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguido"
+   ]
+  },
+  "El león persigue al leopardo muy feliz.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El león persigue al leopardo muy malo.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El león persigue al leopardo.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El león persigue al tigre muy bueno.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El león persigue al tigre muy famoso.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El león persigue al tigre.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El lobo es mordido por el oso.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El lobo muerde al oso bueno.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El lobo muerde al oso normal.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El lobo muerde al oso.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El loro asusta al niño realmente muy malo.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El loro asusta al niño rico.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El loro asusta al niño.": {
+   "first_verb": "asusta",
+   "main_verbs": [
+    "asusta"
+   ]
+  },
+  "El loro es asustado por el niño.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "asustado"
+   ]
+  },
+  "El marinero es rescatado por el pescador.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "rescatado"
+   ]
+  },
+  "El marinero rescata al pescador muy triste.": {
+   "first_verb": "rescata",
+   "main_verbs": [
+    "rescata"
+   ]
+  },
+  "El marinero rescata al pescador pequeño.": {
+   "first_verb": "rescata",
+   "main_verbs": [
+    "rescata"
+   ]
+  },
+  "El marinero rescata al pescador.": {
+   "first_verb": "rescata",
+   "main_verbs": [
+    "rescata"
+   ]
+  },
+  "El mono abofetea al cuidador muy pequeño.": {
+   "first_verb": "abofetea",
+   "main_verbs": [
+    "abofetea"
+   ]
+  },
+  "El mono abofetea al cuidador pequeño.": {
+   "first_verb": "abofetea",
+   "main_verbs": [
+    "abofetea"
+   ]
+  },
+  "El mono abofetea al cuidador.": {
+   "first_verb": "abofetea",
+   "main_verbs": [
+    "abofetea"
+   ]
+  },
+  "El mono abraza al niño grande.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El mono abraza al niño muy pequeño.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El mono abraza al niño.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El mono es abofeteado por el cuidador.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "abofeteado"
+   ]
+  },
+  "El mono es abrazado por el niño.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "abrazado"
+   ]
+  },
+  "El niño abraza a la niña local.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El niño abraza a la niña muy mala.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El niño abraza a la niña.": {
+   "first_verb": "abraza",
+   "main_verbs": [
+    "abraza"
+   ]
+  },
+  "El niño carga al padre joven.": {
+   "first_verb": "carga",
+   "main_verbs": [
+    "carga"
+   ]
+  },
+  "El niño carga al padre súper malo.": {
+   "first_verb": "carga",
+   "main_verbs": [
+    "carga"
+   ]
+  },
+  "El niño carga al padre.": {
+   "first_verb": "carga",
+   "main_verbs": [
+    "carga"
+   ]
+  },
+  "El niño cosquillea al tío rico.": {
+   "first_verb": "cosquillea",
+   "main_verbs": [
+    "cosquillea"
+   ]
+  },
+  "El niño cosquillea al tío súper súper bueno.": {
+   "first_verb": "cosquillea",
+   "main_verbs": [
+    "cosquillea"
+   ]
+  },
+  "El niño cosquillea al tío.": {
+   "first_verb": "cosquillea",
+   "main_verbs": [
+    "cosquillea"
+   ]
+  },
+  "El niño empuja al amigo pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El niño empuja al amigo simpático.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El niño empuja al amigo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El niño es abrazado por la niña.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "abrazado"
+   ]
+  },
+  "El niño es cargado por el padre.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "cargado"
+   ]
+  },
+  "El niño es cosquilleado por el tío.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "cosquilleado"
+   ]
+  },
+  "El niño es empujado por el amigo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El niño es molestado por la hermana.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "molestado"
+   ]
+  },
+  "El niño molesta a la hermana buena.": {
+   "first_verb": "molesta",
+   "main_verbs": [
+    "molesta"
+   ]
+  },
+  "El niño molesta a la hermana realmente genial.": {
+   "first_verb": "molesta",
+   "main_verbs": [
+    "molesta"
+   ]
+  },
+  "El niño molesta a la hermana.": {
+   "first_verb": "molesta",
+   "main_verbs": [
+    "molesta"
+   ]
+  },
+  "El oso empuja al alce pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso empuja al alce realmente muy malo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso empuja al alce.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso empuja al tigre pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso empuja al tigre súper súper malo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso empuja al tigre.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "El oso es empujado por el alce.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El oso es empujado por el tigre.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujado"
+   ]
+  },
+  "El panadero es pagado por el cliente.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "pagado"
+   ]
+  },
+  "El panadero paga al cliente famoso.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El panadero paga al cliente muy bueno.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El panadero paga al cliente.": {
+   "first_verb": "paga",
+   "main_verbs": [
+    "paga"
+   ]
+  },
+  "El pastor es seguido por la oveja.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "seguido"
+   ]
+  },
+  "El pastor sigue a la oveja feliz.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El pastor sigue a la oveja genial.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El pastor sigue a la oveja.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "El pato es mordido por el ganso.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordido"
+   ]
+  },
+  "El pato muerde al ganso feliz.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El pato muerde al ganso joven.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El pato muerde al ganso.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "El perro acosa al zorro pequeño.": {
+   "first_verb": "acosa",
+   "main_verbs": [
+    "acosa"
+   ]
+  },
+  "El perro acosa al zorro realmente realmente bueno.": {
+   "first_verb": "acosa",
+   "main_verbs": [
+    "acosa"
+   ]
+  },
+  "El perro acosa al zorro.": {
+   "first_verb": "acosa",
+   "main_verbs": [
+    "acosa"
+   ]
+  },
+  "El perro araña al gato pequeño.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El perro araña al gato súper súper bueno.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El perro araña al gato.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El perro arrastra al niño pequeño.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El perro arrastra al niño simpático.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El perro arrastra al niño.": {
+   "first_verb": "arrastra",
+   "main_verbs": [
+    "arrastra"
+   ]
+  },
+  "El perro derriba al lobo muy muy bueno.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El perro derriba al lobo triste.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El perro derriba al lobo.": {
+   "first_verb": "derriba",
+   "main_verbs": [
+    "derriba"
+   ]
+  },
+  "El perro es acosado por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "acosado"
+   ]
+  },
+  "El perro es arañado por el gato.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "arañado"
+   ]
+  },
+  "El perro es arrastrado por el niño.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "arrastrado"
+   ]
+  },
+  "El perro es derribado por el lobo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "derribado"
+   ]
+  },
+  "El pescador es salpicado por el delfín.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "salpicado"
+   ]
+  },
+  "El pescador salpica al delfín feliz.": {
+   "first_verb": "salpica",
+   "main_verbs": [
+    "salpica"
+   ]
+  },
+  "El pescador salpica al delfín muy pequeño.": {
+   "first_verb": "salpica",
+   "main_verbs": [
+    "salpica"
+   ]
+  },
+  "El pescador salpica al delfín.": {
+   "first_verb": "salpica",
+   "main_verbs": [
+    "salpica"
+   ]
+  },
+  "El pez es perseguido por la foca.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguido"
+   ]
+  },
+  "El pez persigue a la foca alta.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El pez persigue a la foca pequeña.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El pez persigue a la foca.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El pintor es inspirado por el poeta.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "inspirado"
+   ]
+  },
+  "El pintor inspira al poeta malo.": {
+   "first_verb": "inspira",
+   "main_verbs": [
+    "inspira"
+   ]
+  },
+  "El pintor inspira al poeta muy genial.": {
+   "first_verb": "inspira",
+   "main_verbs": [
+    "inspira"
+   ]
+  },
+  "El pintor inspira al poeta.": {
+   "first_verb": "inspira",
+   "main_verbs": [
+    "inspira"
+   ]
+  },
+  "El poeta es ridiculizado por el rival.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "ridiculizado"
+   ]
+  },
+  "El poeta ridiculiza al rival muy feliz.": {
+   "first_verb": "ridiculiza",
+   "main_verbs": [
+    "ridiculiza"
+   ]
+  },
+  "El poeta ridiculiza al rival pequeño.": {
+   "first_verb": "ridiculiza",
+   "main_verbs": [
+    "ridiculiza"
+   ]
+  },
+  "El poeta ridiculiza al rival.": {
+   "first_verb": "ridiculiza",
+   "main_verbs": [
+    "ridiculiza"
+   ]
+  },
+  "El pájaro es herido por el conejo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "herido"
+   ]
+  },
+  "El pájaro hiere al conejo malo.": {
+   "first_verb": "hiere",
+   "main_verbs": [
+    "hiere"
+   ]
+  },
+  "El pájaro hiere al conejo.": {
+   "first_verb": "hiere",
+   "main_verbs": [
+    "hiere"
+   ]
+  },
+  "El ratón agarra a la rata local.": {
+   "first_verb": "agarra",
+   "main_verbs": [
+    "agarra"
+   ]
+  },
+  "El ratón agarra a la rata muy rica.": {
+   "first_verb": "agarra",
+   "main_verbs": [
+    "agarra"
+   ]
+  },
+  "El ratón agarra a la rata.": {
+   "first_verb": "agarra",
+   "main_verbs": [
+    "agarra"
+   ]
+  },
+  "El ratón es agarrado por la rata.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "agarrado"
+   ]
+  },
+  "El rey es honrado por el caballero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "honrado"
+   ]
+  },
+  "El rey honra al caballero pequeño.": {
+   "first_verb": "honra",
+   "main_verbs": [
+    "honra"
+   ]
+  },
+  "El rey honra al caballero simpático.": {
+   "first_verb": "honra",
+   "main_verbs": [
+    "honra"
+   ]
+  },
+  "El rey honra al caballero.": {
+   "first_verb": "honra",
+   "main_verbs": [
+    "honra"
+   ]
+  },
+  "El soldado es salvado por el médico.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "salvado"
+   ]
+  },
+  "El soldado salva al médico grande.": {
+   "first_verb": "salva",
+   "main_verbs": [
+    "salva"
+   ]
+  },
+  "El soldado salva al médico realmente malo.": {
+   "first_verb": "salva",
+   "main_verbs": [
+    "salva"
+   ]
+  },
+  "El soldado salva al médico.": {
+   "first_verb": "salva",
+   "main_verbs": [
+    "salva"
+   ]
+  },
+  "El toro es perseguido por el torero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguido"
+   ]
+  },
+  "El toro persigue al torero muy famoso.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El toro persigue al torero pequeño.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El toro persigue al torero.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "El zorro araña al mapache muy pequeño.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El zorro araña al mapache pequeño.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El zorro araña al mapache.": {
+   "first_verb": "araña",
+   "main_verbs": [
+    "araña"
+   ]
+  },
+  "El zorro engaña al cuervo muy genial.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El zorro engaña al cuervo pequeño.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El zorro engaña al cuervo.": {
+   "first_verb": "engaña",
+   "main_verbs": [
+    "engaña"
+   ]
+  },
+  "El zorro es arañado por el mapache.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "arañado"
+   ]
+  },
+  "El zorro es engañado por el cuervo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "engañado"
+   ]
+  },
+  "La abeja es picada por la avispa.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "picada"
+   ]
+  },
+  "La abeja pica a la avispa local.": {
+   "first_verb": "pica",
+   "main_verbs": [
+    "pica"
+   ]
+  },
+  "La abeja pica a la avispa.": {
+   "first_verb": "pica",
+   "main_verbs": [
+    "pica"
+   ]
+  },
+  "La ardilla es perseguida por el zorro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguida"
+   ]
+  },
+  "La ardilla persigue al zorro muy triste.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La ardilla persigue al zorro realmente realmente simpático.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La ardilla persigue al zorro.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La cabra es lamida por el cordero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "lamida"
+   ]
+  },
+  "La cabra es perseguida por el perro.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "perseguida"
+   ]
+  },
+  "La cabra es seguida por la gallina.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "seguida"
+   ]
+  },
+  "La cabra lame al cordero pequeño.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "La cabra lame al cordero realmente muy bueno.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "La cabra lame al cordero.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "La cabra persigue al perro muy genial.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La cabra persigue al perro muy muy simpático.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La cabra persigue al perro.": {
+   "first_verb": "persigue",
+   "main_verbs": [
+    "persigue"
+   ]
+  },
+  "La cabra sigue a la gallina alta.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "La cabra sigue a la gallina grande.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "La cabra sigue a la gallina.": {
+   "first_verb": "sigue",
+   "main_verbs": [
+    "sigue"
+   ]
+  },
+  "La gallina es picoteada por el pato.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "picoteada"
+   ]
+  },
+  "La gallina picotea al pato joven.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "La gallina picotea al pato muy muy bueno.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "La gallina picotea al pato.": {
+   "first_verb": "picotea",
+   "main_verbs": [
+    "picotea"
+   ]
+  },
+  "La hormiga es mordida por el escarabajo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordida"
+   ]
+  },
+  "La hormiga muerde al escarabajo grande.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "La hormiga muerde al escarabajo.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "La madre besa al niño alto.": {
+   "first_verb": "besa",
+   "main_verbs": [
+    "besa"
+   ]
+  },
+  "La madre besa al niño realmente muy malo.": {
+   "first_verb": "besa",
+   "main_verbs": [
+    "besa"
+   ]
+  },
+  "La madre besa al niño.": {
+   "first_verb": "besa",
+   "main_verbs": [
+    "besa"
+   ]
+  },
+  "La madre es besada por el niño.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "besada"
+   ]
+  },
+  "La madre es llamada por el bebé.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "llamada"
+   ]
+  },
+  "La madre llama al bebé muy bueno.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "La madre llama al bebé pequeño.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "La madre llama al bebé.": {
+   "first_verb": "llama",
+   "main_verbs": [
+    "llama"
+   ]
+  },
+  "La oveja empuja al carnero muy muy malo.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La oveja empuja al carnero pequeño.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La oveja empuja al carnero.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La oveja es empujada por el carnero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujada"
+   ]
+  },
+  "La persona ayuda al caballo pequeño.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "La persona ayuda al caballo realmente realmente bueno.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "La persona ayuda al caballo.": {
+   "first_verb": "ayuda",
+   "main_verbs": [
+    "ayuda"
+   ]
+  },
+  "La persona es ayudada por el caballo.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "ayudada"
+   ]
+  },
+  "La reina es reverenciada por el sirviente.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "reverenciada"
+   ]
+  },
+  "La reina reverencia al sirviente muy muy malo.": {
+   "first_verb": "reverencia",
+   "main_verbs": [
+    "reverencia"
+   ]
+  },
+  "La reina reverencia al sirviente pequeño.": {
+   "first_verb": "reverencia",
+   "main_verbs": [
+    "reverencia"
+   ]
+  },
+  "La reina reverencia al sirviente.": {
+   "first_verb": "reverencia",
+   "main_verbs": [
+    "reverencia"
+   ]
+  },
+  "La serpiente es mordida por la lagartija mala.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordida"
+   ]
+  },
+  "La serpiente es mordida por la lagartija.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "mordida"
+   ]
+  },
+  "La serpiente muerde a la lagartija buena.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "La serpiente muerde a la lagartija normal.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "La serpiente muerde a la lagartija.": {
+   "first_verb": "muerde",
+   "main_verbs": [
+    "muerde"
+   ]
+  },
+  "La tortuga empuja a la rana realmente mala.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La tortuga empuja a la rana triste.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La tortuga empuja a la rana.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La tortuga es empujada por la rana.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujada"
+   ]
+  },
+  "La vaca empuja a la cabra buena.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La vaca empuja a la cabra súper buena.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La vaca empuja a la cabra.": {
+   "first_verb": "empuja",
+   "main_verbs": [
+    "empuja"
+   ]
+  },
+  "La vaca es empujada por la cabra.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "empujada"
+   ]
+  },
+  "La vaca es lamida por el ternero.": {
+   "first_verb": "es",
+   "main_verbs": [
+    "lamida"
+   ]
+  },
+  "La vaca lame al ternero muy pequeño.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "La vaca lame al ternero pequeño.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  },
+  "La vaca lame al ternero.": {
+   "first_verb": "lame",
+   "main_verbs": [
+    "lame"
+   ]
+  }
+ }
+}

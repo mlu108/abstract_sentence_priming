@@ -1,0 +1,237 @@
+id,do_po,sentence
+0,DO,The farmer gives the dog a ball.
+0,PO,The farmer gives the dog to the sailor.
+1,DO,The swimmer hands the cat the treat.
+1,PO,The swimmer hands the cat to the monk.
+2,DO,The keeper shows the monkey a banana.
+2,PO,The keeper shows the monkey to the visitor.
+3,DO,The editor sends the writer a revision.
+3,PO,The editor sends the writer to the publisher.
+4,DO,The manager recommends her assistant a book.
+4,PO,The manager recommends her assistant to her boss.
+5,DO,The guard lends the prisoner the book.
+5,PO,The guard lends the prisoner to the officer.
+6,DO,The painter brings the apprentice some brushes.
+6,PO,The painter brings the apprentice to the master.
+7,DO,The librarian gives the child a book.
+7,PO,The librarian gives the child to the teacher.
+8,DO,The coach sends the player a ball.
+8,PO,The coach send the player to the referee.
+9,DO,The driver brings the passenger a ticket.
+9,PO,The driver brings the passenger to the inspector.
+10,DO,The scientist brings the assistant a sample.
+10,PO,The scientist brings the assistant to the director.
+11,DO,The magical queen grants the sheep a wish.
+11,PO,The magical queen grants the sheep to the noble.
+12,DO,The clerk brings the customer a bill.
+12,PO,The clerk brings the customer to the cashier.
+13,DO,The pilot sends the mechanic a tool.
+13,PO,The pilot sends the mechanic to the captain.
+14,DO,The landlord sells the goat some grass.
+14,PO,The landlord sells the goat to the trader.
+15,DO,The magician shows the boy a trick.
+15,PO,The magician shows the boy to the crowd.
+16,DO,The hunter feeds the chicken a bone.
+16,PO,The hunter feeds the chicken to the lion.
+17,DO,The king sends the knight a message.
+17,PO,The king sends the knight to the council.
+18,DO,The professor brings the student a book.
+18,PO,The professor brings the student to the dean.
+19,DO,The clown shows the monkey a key.
+19,PO,The clown shows the monkey to the crowd.
+20,DO,The lawyer sends the client some documents.
+20,PO,The lawyer sends the client to the judge.
+21,DO,The sailor brings the captain a compass.
+21,PO,The sailor brings the captain to the navigator.
+22,DO,The actor hands the cat a fish.
+22,PO,The actor hands the cat to the producer.
+23,DO,The director recommends the actor a film.
+23,PO,The director recommends the actor to the producer.
+24,DO,The mother gives the daughter a toy.
+24,PO,The mother gives her daughter to the babysitter.
+25,DO,The farmer gives the donkey a carrot.
+25,PO,The farmer gives the donkey to the tenant.
+26,DO,The doctor recommends the nurse a book.
+26,PO,The doctor recommends the nurse to the manager.
+27,DO,The driver shows the officer a license.
+27,PO,The driver shows the officer to the inspector.
+28,DO,The artist gives the collection a painting.
+28,PO,The artist gives the collection to the curator.
+29,DO,The general sends the soldier a letter.
+29,PO,The general sends the soldier to the barracks.
+30,DO,The farmer gives the dog a bone.
+30,PO,The farmer gives the dog to the vet.
+31,DO,The shepherd brings the sheep a potato.
+31,PO,The shepherd brings the sheep to the farmer.
+32,DO,The rider gives the horse a fruit.
+32,PO,The rider gives the horse to the girl.
+33,DO,The keeper feeds the rabbit some grass.
+33,PO,The keeper feeds the rabbit to the snake.
+34,DO,The zookeeper hands the monkey a banana.
+34,PO,The zookeeper hands the monkey to the visitor.
+35,DO,The farmer feeds the cow some hay.
+35,PO,The farmer feeds the cow to the vet.
+36,DO,The boy offers the cat a fish.
+36,PO,The boy offers the cat to the neighbor.
+37,DO,The trainer shows the parrot a trick.
+37,PO,The trainer shows the parrot to the children.
+38,DO,The girl gives the rabbit a carrot.
+38,PO,The girl gives the rabbit to the teacher.
+39,DO,The handler brings the elephant a bucket.
+39,PO,The handler brings the elephant to the keeper.
+40,DO,The ranger brings the bear some berries.
+40,PO,The ranger brings the bear to the researcher.
+41,DO,The keeper gives the tiger a bone.
+41,PO,The keeper gives the tiger to the vet.
+42,DO,The child brings the goat a piece of bread.
+42,PO,The child brings the goat to the farmer.
+43,DO,The farmer shows the pig a bucket of corn.
+43,PO,The farmer shows the pig to the inspector.
+44,DO,The caretaker gives the duck some seeds.
+44,PO,The caretaker gives the duck to the visitor.
+45,DO,The father shows the dog a lesson.
+45,PO,The father shows the dog to the vet.
+46,DO,The keeper shows the wolf a bone.
+46,PO,The keeper shows the wolf to the kids.
+47,DO,The trainer hands the seal a ball.
+47,PO,The trainer hands the seal to an audience.
+48,DO,The ranger gives the owl a spider.
+48,PO,The ranger gives the owl to the scientist.
+49,DO,The farmer shows the donkey a river.
+49,PO,The farmer shows the donkey to the traveler.
+50,DO,The mayor grants the design a prize.
+50,PO,The mayor grants the design to the council.
+51,DO,The company offers the project a budget.
+51,PO,The company offers the project to the leader..
+52,DO,The gardener brings the visitor a flower.
+52,PO,The gardener brings the visitor to the guide.
+53,DO,The priest bestows the artwork an award.
+53,PO,The priest bestows the artwork to the noble.
+54,DO,The ranger shows the tourist a map.
+54,PO,The ranger shows the tourist to the camp.
+55,DO,The scientist recommends the intern a famous paperbook.
+55,PO,The scientist recommends the intern to the professor.
+56,DO,The director gives the drug a grant.
+56,PO,The director gives the drug to the manager .
+57,DO,The hunter brings the villager a pelt.
+57,PO,The hunter brings the villager to the chief.
+58,DO,The merchant sells the sailor a ring.
+58,PO,The merchant sells the sailor to the captain.
+59,DO,The committee grants the sculpture an award.
+59,PO,The committee grants the sculpture to the hero.
+60,DO,The teacher calls the student a quick learner.
+60,PO,The teacher calls the student to the front.
+61,DO,The teacher recommends the student a book.
+61,PO,The teacher recommends the student to the principal.
+62,DO,The doctor recommends the patient a treatment.
+62,PO,The doctor recommends the patient to specialist.
+63,DO,The manager recommends the assistant a course.
+63,PO,The manager recommends the assistant to the supervisor.
+64,DO,The librarian recommends the reader a novel.
+64,PO,The librarian recommends the reader to the club.
+65,DO,The waiter recommends the chef a dish.
+65,PO,The waiter recommends the chef to the guest.
+66,DO,The coach recommends the player a routine.
+66,PO,The coach recommends the player to the university.
+67,DO,The manager recommends the intern a book.
+67,PO,The mananger recommends the intern to the company.
+68,DO,The librarian recommends the teacher a book.
+68,PO,The librarian recommends the teacher to the academy.
+69,DO,The friend recommends the couple a retreat.
+69,PO,The friend recommends the couple to the counselor.
+70,DO,The teacher assigns the student a project.
+70,PO,The teacher assigns the student to a group.
+71,DO,The manager assigns the intern a task.
+71,PO,The manager assigns the intern to a department.
+72,DO,The captain assigns the sailor a duty.
+72,PO,The captain assigns the sailor to a post.
+73,DO,The director assigns the actor a team.
+73,PO,The director assigns the actor to the group.
+74,DO,The professor assigns the assistant a paper.
+74,PO,The professor assigns the assistant to the seminar.
+75,DO,The officer assigns the soldier a mission.
+75,PO,The officer assigns the soldier to a patrol.
+76,DO,The leader assigns the member a responsibility.
+76,PO,The leader assigns the member to a committee.
+77,DO,The supervisor assigns the worker a schedule.
+77,PO,The supervisor assigns the worker to a shift.
+78,DO,The coach assigns the player a position.
+78,PO,The coach assigns the player to the bench.
+79,DO,The editor assigns the writer a headline.
+79,PO,The editor assigns the writer to the article.
+80,DO,The general calls the soldier a hero.
+80,PO,The general calls the soldier to the office.
+81,DO,The priest calls the monk a saint.
+81,PO,The priest calls the monk to the altar.
+82,DO,The scientist calls the assistant a genius.
+82,PO,The scientist calls the assistant to the lab.
+83,DO,The professor calls the student a genius.
+83,PO,The professor calls the student to the table.
+84,DO,The queen calls the knight a brave soul.
+84,PO,The queen calls the knight to the court.
+85,DO,The trainer calls the dog a good boy.
+85,PO,The trainer calls the dog to the field.
+86,DO,The critic calls the play a masterpiece.
+86,PO,The critic calls the play to the stage again.
+87,DO,The commander calls the recruit a fighter.
+87,PO,The commander calls the recruit to the line.
+88,DO,The parent calls the child a star.
+88,PO,The parent calls the child to dinner.
+89,DO,The announcer calls the singer a legend.
+89,PO,The announcer calls the singer to the microphone.
+90,DO,The board names the professor the chair of the department.
+90,PO,The board names the professor to the committee.
+92,DO,The detective names the man a suspect.
+92,PO,The detective names the man to the witness list.
+93,DO,The supervisor assigns the worker a schedule.
+93,PO,The supervisor assigns the worker to the morning shift.
+94,DO,The director assigns the actor a role.
+94,PO,The director assigns the actor to the rehearsal.
+95,DO,The cook hands the child a treat.
+95,PO,The cook hands the child to the parent.
+96,DO,The guard gives the prisoner a meal.
+96,PO,The guard gives the prisoner to the warden.
+97,DO,The mentor recommends the apprentice some novel strategies.
+97,PO,The mentor recommends the apprentice to the owner.
+98,DO,The farmer gives the horse an apple.
+98,PO,The farmer gives the horse to the rider.
+99,DO,The farmer shows the merchant a cow.
+99,PO,The farmer shows the merchant to the stable.
+100,DO,The queen sends the envoy some lavish gifts.
+100,PO,The queen sends the envoy to the festival.
+101,DO,The shepherd shows the traveler the worn path.
+101,PO,The shepherd shows the traveler to the lodgings.
+102,DO,The officer recommends the soldier a cunning strategy.
+102,PO,The officer recommends the soldier to the commander.
+103,DO,The fisherman gives the net a new lead.
+103,PO,The fisherman hands the net to the captain.
+104,DO,The teacher shows the villager the banner.
+104,PO,The teacher shows the villager to the school.
+105,DO,The teacher shows the boy a green apple.
+105,DO,The teacher shows the boy to his parents.
+106,DO,The smith shows the apprentice a shiny sword.
+106,PO,The smith shows the apprentice to the forge.
+107,DO,The child gives the dog a fresh bone.
+107,PO,The child gives the dog to the neighbor.
+108,DO,The teacher recommends the student an advanced book.
+108,PO,The teacher recommends the student to the academy.
+109,DO,The teacher calls the student a quick learner.
+109,PO,The teacher calls the student to the front.
+110,DO,The teacher calls the child a bright student.
+110,PO,The teacher calls the child to the board.
+111,DO,The mayor calls the citizen a hero.
+111,PO,The mayor calls the citizen to the stage.
+112,DO,The coach calls the player a champion.
+112,PO,The coach calls the player to the bench.
+113,DO,The judge calls the witness a liar.
+113,PO,The judge calls the witness to the stand.
+114,DO,The director calls the actor a star.
+114,PO,The director calls the actor to the set.
+115,DO,The doctor calls the nurse a lifesaver.
+115,PO,The doctor calls the nurse to the room.
+116,DO,The editor calls the writer a genius.
+116,PO,The editor calls the writer to the office.
+117,DO,The manager calls the intern a hard worker.
+117,PO,The manager calls the intern to the meeting.
+118,DO,The leader calls the member a true friend.
+118,PO,The leader calls the member to the council.

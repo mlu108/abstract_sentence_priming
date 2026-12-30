@@ -1,0 +1,65 @@
+id,act_pas,sentence
+0,ACT,The swatter kills the fly.
+0,PAS,The fly is killed by the swatter.
+1,ACT,The arrow hurts the bird.
+1,PAS,The bird is hurt by the arrow.
+2,ACT,The truck transports the elephant.
+2,PAS,The elephant is transported by the truck.
+3,ACT,The avalanche alarms the skiers.
+3,PAS,The skiers are alarmed by the avalanche.
+4,ACT,The bicycle approaches the man.
+4,PAS,The man is approached by the bicycle.
+5,ACT,The baseball hits the boy.
+5,PAS,The boy is hit by the baseball.
+6,ACT,The train runs over the girl.
+6,PAS,The girl is run over by the train.
+7,ACT,The hurricane lifts the girl.
+7,PAS,The girl is lifted by the hurricane.
+8,ACT,The lightning strikes the golfplayer.
+8,PAS,The golfplayer is struck by the lightning.
+9,ACT,The rock hits the boy.
+9,PAS,The boy is hit by the rock.
+10,ACT,The smoke suffocates the man.
+10,PAS,The man is suffocated by the smoke.
+11,ACT,The wave hits the swimmer.
+11,PAS,The swimmer is hit by the wave.
+12,ACT,The ambulance knocks over the man.
+12,PAS,The man is knocked over by the ambulance.
+13,ACT,The water soaks the fireman.
+13,PAS,The fireman is soaked by the water.
+14,ACT,The tank runs over the soldier.
+14,PAS,The soldier is run over by the tank.
+15,ACT,The alarm clock wakes up the boy.
+15,PAS,The boy is woken up by the alarm clock.
+16,ACT,The crane demolishes the building.
+16,PAS,The building is demolished by the crane.
+17,ACT,The tank hits the car.
+17,PAS,The car is hit by the tank.
+18,ACT,The avalanche destroys the house.
+18,PAS,The house is destroyed by the avalanche.
+19,ACT,The torpedo destroys the ship.
+19,PAS,The ship is destroyed by the torpedo.
+20,ACT,The bullet breaks the bottle.
+20,PAS,The bottle is broken by the bullet.
+21,ACT,The train runs over the bus.
+21,PAS,The bus is run over by the train.
+22,ACT,The truck pulls the car.
+22,PAS,The car is pulled by the truck.
+23,ACT,The missile destroys the airplane.
+23,PAS,The airplane is destroyed by the missile.
+24,ACT,The bat hits the ball.
+24,PAS,The ball is hit by the bat.
+25,ACT,The lightning strikes the church.
+25,PAS,The church is struck by the lightning.
+26,ACT,The magnet attracts the coin.
+26,PAS,The coin is attracted by the magnet.
+27,ACT,The tractor tows the car.
+27,PAS,The car is towed by the tractor.
+28,ACT,The hurricane destroys the barn.
+28,PAS,The barn is destroyed by the hurricane.
+29,ACT,The ball knocks over the cans.
+29,PAS,The cans are knocked over by the ball.
+30,ACT,The bicycle pulls the cart.
+30,PAS,The cart is pulled by the bicycle.
+31,ACT,The arrow hits the apple.
+31,PAS,The apple is hit by the arrow.

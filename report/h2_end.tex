@@ -1,0 +1,35 @@
+% Steering and appendix, shared by both reports
+\ifjoint\def\genrow{\textbf{29.7} & \textbf{40.6} & \textbf{13.5} & \textbf{45.8} & \textbf{19.3} & 3.6 & 1.0 & 6.8 & 26.6}\else\def\genrow{\textbf{31.2} & \textbf{44.3} & \textbf{17.7} & \textbf{51.6} & \textbf{19.3} & 1.6 & 1.6 & 8.3 & \textbf{28.6}}\fi
+\newcommand{\steering}{
+\subsection{Steering: do directions in the subspace act like a prime?}
+The direction of a structure is the mean of its sentences minus the mean of all structures, kept inside the subspace. We add it to unrelated contexts and measure 21 structures as next sentences.
+\fig{steer}{Row: the structure of the prime or direction (classic sentences). Column: the next sentence. A blue diagonal means that a structure raises itself. Every panel has its own colour scale.}
+\begin{center}\small\begin{tabular}{@{}lcc@{}}\toprule
+\textbf{Advantage of the own structure} (log odds) & From classic sentences & From natural sentences\\\midrule
+A real prime & 5.28 [5.09, 5.48] & 0.25 [0.16, 0.33]\\
+\textbf{Steering, trained subspace} & \textbf{\ifjoint 1.61 [1.48, 1.74]\else 1.63 [1.52, 1.75]\fi} & \textbf{\ifjoint 0.13 [0.11, 0.15]\else 0.21 [0.19, 0.23]\fi}\\
+Steering, random (3 draws) & 0.95--1.04 & 0.05--0.08\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Does steering also change what the model writes?} The model continues 48 unrelated contexts (192 sentences per direction, strength 4). We count the sentences that have the structure:
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lccccccccc@{}}\toprule
+\textbf{Sentences with the structure (\%)} & Passive & Modal & Perfect & Command & Adjective & DO & PO & 's & of\\\midrule
+No steering & 12.9 & 17.2 & 5.2 & 3.1 & 9.1 & 1.4 & 0.7 & 4.7 & 20.1\\
+\textbf{Steering, trained subspace} & \genrow\\
+Steering, one random subspace & 15.6 & 16.1 & \textbf{9.4} & \textbf{18.2} & 12.5 & 1.0 & 0.5 & 6.8 & 25.5\\\bottomrule
+\end{tabular}\tabnote{Bold: the rise over no steering has a 95\% interval above 0 (not corrected for the number of tests).}\end{center}
+\concl{A single direction per structure already acts like a prime, and more strongly than in random subspaces. It makes the model write many more passives, modals and commands, but not more DO, PO or 's genitives. It has about a third of the strength of a real classic prime, and \ifjoint about half\else most of the strength\fi{} of a natural one. So the mean direction captures part of the representation, not all of it.}
+}
+\newcommand{\clusterappendix}{
+\clearpage\appendix
+\section{Appendix: sentences do not cluster by structure}
+33 held-out sentences for each of 11 structures; the effect of sentence length is removed.
+\begin{center}\footnotesize\begin{tabular}{@{}lccc|cc@{}}\toprule
+ & \multicolumn{3}{c|}{\textbf{The sentence itself}} & \multicolumn{2}{c}{\textbf{After the swap, closest to \ldots}}\\
+ & nearest mean (\%) & silhouette & ARI & donor's structure (\%) & own structure (\%)\\\midrule
+\textbf{Trained subspace} & \ifjoint 49\else 43\fi & 0.00 & 0.06 & \textbf{\ifjoint 16\else 23\fi} & \textbf{\ifjoint 30\else 16\fi}\\
+Random (3 draws) & 47--53 & 0.00--0.01 & 0.04--0.06 & 9--10 & 38--39\\
+Whole representation & 52 & 0.01 & 0.05 & 32 & 8\\\bottomrule
+\end{tabular}\tabnote{Nearest mean: the structure is found by the closest class average; chance is 9\%. Silhouette and ARI (adjusted Rand index): 0 = no clusters, 1 = perfect.}\end{center}
+\fig{cluster}{Map of the subspace (t-SNE). Every panel of a row shows the same sentences, with one structure in colour (after the swap: the donor's).}
+\concl{There are no clusters, and the trained subspace is not better than a random one. After the swap, however, sentences do move towards the donor's structure (\ifjoint 16\else 23\fi\% against 9--10\% with random subspaces). So structure shows in what the subspace \emph{does}, not in how sentences are arranged in it.}
+}

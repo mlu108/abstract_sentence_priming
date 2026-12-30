@@ -1,0 +1,2998 @@
+{
+ "meta": {
+  "created_utc": "2026-12-23T02:14:05Z",
+  "n_sentences": 497,
+  "source": "template",
+  "csv": [
+   "patching_priming_data/priming_act_pas_english.csv",
+   "patching_priming_data/priming_act_pas_english_with_adjectives.csv",
+   "patching_priming_data/priming_act_pas_english_with_adjectives_bgpt-en-es-main.csv",
+   "patching_priming_data/hartsuiker_english_act_pas_stims_with_adjectives.csv",
+   "patching_priming_data/hartsuiker_english_act_pas_stims.csv"
+  ]
+ },
+ "sentences": {
+  "The airplane is destroyed by the missile.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "destroyed"
+   ]
+  },
+  "The alarm clock wakes up the boy.": {
+   "first_verb": "wakes",
+   "main_verbs": [
+    "wakes"
+   ]
+  },
+  "The alarm clock wakes up the very really bad boy.": {
+   "first_verb": "wakes",
+   "main_verbs": [
+    "wakes"
+   ]
+  },
+  "The ambulance knocks over the man.": {
+   "first_verb": "knocks",
+   "main_verbs": [
+    "knocks"
+   ]
+  },
+  "The ambulance knocks over the really nice man.": {
+   "first_verb": "knocks",
+   "main_verbs": [
+    "knocks"
+   ]
+  },
+  "The ant bites the beetle.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The ant bites the very good beetle.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The ant bites the very small beetle.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The ant is bitten by the beetle.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The apple is hit by the arrow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The arrow hits the apple.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The arrow hits the very nice apple.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The arrow hurts the bird.": {
+   "first_verb": "hurts",
+   "main_verbs": [
+    "hurts"
+   ]
+  },
+  "The arrow hurts the very bad bird.": {
+   "first_verb": "hurts",
+   "main_verbs": [
+    "hurts"
+   ]
+  },
+  "The artist is praised by the critic.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "praised"
+   ]
+  },
+  "The artist praises the critic.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The artist praises the sad critic.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The artist praises the very nice critic.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The athlete cheers the coach.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The athlete cheers the super good coach.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The athlete cheers the very bad coach.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The athlete is cheered by the coach.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "cheered"
+   ]
+  },
+  "The author is quoted by the critic.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "quoted"
+   ]
+  },
+  "The author quotes the critic.": {
+   "first_verb": "quotes",
+   "main_verbs": [
+    "quotes"
+   ]
+  },
+  "The author quotes the really bad critic.": {
+   "first_verb": "quotes",
+   "main_verbs": [
+    "quotes"
+   ]
+  },
+  "The author quotes the really great critic.": {
+   "first_verb": "quotes",
+   "main_verbs": [
+    "quotes"
+   ]
+  },
+  "The avalanche alarms the skiers.": {
+   "first_verb": "alarms",
+   "main_verbs": [
+    "alarms"
+   ]
+  },
+  "The avalanche alarms the super bad skiers.": {
+   "first_verb": "alarms",
+   "main_verbs": [
+    "alarms"
+   ]
+  },
+  "The avalanche destroys the house.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The avalanche destroys the very bad house.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The baker is paid by the customer.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "paid"
+   ]
+  },
+  "The baker pays the customer.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The baker pays the very good customer.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The baker pays the very small customer.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The ball is hit by the bat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The ball knocks over the cans.": {
+   "first_verb": "knocks",
+   "main_verbs": [
+    "knocks"
+   ]
+  },
+  "The ball knocks over the really nice cans.": {
+   "first_verb": "knocks",
+   "main_verbs": [
+    "knocks"
+   ]
+  },
+  "The barn is destroyed by the hurricane.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "destroyed"
+   ]
+  },
+  "The baseball hits the boy.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The baseball hits the very nice boy.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The bat hits the ball.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The bat hits the really nice ball.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The bear is pushed by the moose.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The bear is pushed by the tiger.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The bear pushes the moose.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bear pushes the really great tiger.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bear pushes the really nice moose.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bear pushes the tiger.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bear pushes the very bad moose.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bear pushes the very nice tiger.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The bee is stung by the wasp.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "stung"
+   ]
+  },
+  "The bee stings the really bad wasp.": {
+   "first_verb": "stings",
+   "main_verbs": [
+    "stings"
+   ]
+  },
+  "The bee stings the really nice wasp.": {
+   "first_verb": "stings",
+   "main_verbs": [
+    "stings"
+   ]
+  },
+  "The bee stings the wasp.": {
+   "first_verb": "stings",
+   "main_verbs": [
+    "stings"
+   ]
+  },
+  "The bicycle approaches the man.": {
+   "first_verb": "approaches",
+   "main_verbs": [
+    "approaches"
+   ]
+  },
+  "The bicycle approaches the very great man.": {
+   "first_verb": "approaches",
+   "main_verbs": [
+    "approaches"
+   ]
+  },
+  "The bicycle pulls the cart.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The bicycle pulls the really bad cart.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The bird hurts the bad rabbit.": {
+   "first_verb": "hurts",
+   "main_verbs": [
+    "hurts"
+   ]
+  },
+  "The bird hurts the rabbit.": {
+   "first_verb": "hurts",
+   "main_verbs": [
+    "hurts"
+   ]
+  },
+  "The bird hurts the very bad rabbit.": {
+   "first_verb": "hurts",
+   "main_verbs": [
+    "hurts"
+   ]
+  },
+  "The bird is hurt by the arrow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hurt"
+   ]
+  },
+  "The bird is hurt by the rabbit.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hurt"
+   ]
+  },
+  "The bottle is broken by the bullet.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "broken"
+   ]
+  },
+  "The boy carries the father.": {
+   "first_verb": "carries",
+   "main_verbs": [
+    "carries"
+   ]
+  },
+  "The boy carries the super bad father.": {
+   "first_verb": "carries",
+   "main_verbs": [
+    "carries"
+   ]
+  },
+  "The boy carries the very young father.": {
+   "first_verb": "carries",
+   "main_verbs": [
+    "carries"
+   ]
+  },
+  "The boy hugs the girl.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The boy hugs the really nice girl.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The boy hugs the very nice girl.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The boy is carried by the father.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "carried"
+   ]
+  },
+  "The boy is hit by the baseball.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The boy is hit by the rock.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The boy is hugged by the girl.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hugged"
+   ]
+  },
+  "The boy is teased by the sister.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "teased"
+   ]
+  },
+  "The boy is woken up by the alarm clock.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "woken"
+   ]
+  },
+  "The boy teases the good sister.": {
+   "first_verb": "teases",
+   "main_verbs": [
+    "teases"
+   ]
+  },
+  "The boy teases the sister.": {
+   "first_verb": "teases",
+   "main_verbs": [
+    "teases"
+   ]
+  },
+  "The boy teases the very young sister.": {
+   "first_verb": "teases",
+   "main_verbs": [
+    "teases"
+   ]
+  },
+  "The brother hits the sister.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The brother hits the super bad sister.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The brother hits the very nice sister.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The brother is hit by the sister.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The builder is paid by the mayor.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "paid"
+   ]
+  },
+  "The builder pays the mayor.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The builder pays the really bad mayor.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The builder pays the very young mayor.": {
+   "first_verb": "pays",
+   "main_verbs": [
+    "pays"
+   ]
+  },
+  "The building is demolished by the crane.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "demolished"
+   ]
+  },
+  "The bull chases the matador.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The bull chases the small matador.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The bull chases the very nice matador.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The bull is chased by the matador.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The bullet breaks the bottle.": {
+   "first_verb": "breaks",
+   "main_verbs": [
+    "breaks"
+   ]
+  },
+  "The bullet breaks the very nice bottle.": {
+   "first_verb": "breaks",
+   "main_verbs": [
+    "breaks"
+   ]
+  },
+  "The bus is run over by the train.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "run"
+   ]
+  },
+  "The camel is spat on by the llama.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "spat"
+   ]
+  },
+  "The camel spits on the bad llama.": {
+   "first_verb": "spits",
+   "main_verbs": [
+    "spits"
+   ]
+  },
+  "The camel spits on the llama.": {
+   "first_verb": "spits",
+   "main_verbs": [
+    "spits"
+   ]
+  },
+  "The camel spits on the very great llama.": {
+   "first_verb": "spits",
+   "main_verbs": [
+    "spits"
+   ]
+  },
+  "The cans are knocked over by the ball.": {
+   "first_verb": "are",
+   "main_verbs": [
+    "knocked"
+   ]
+  },
+  "The captain blames the crew.": {
+   "first_verb": "blames",
+   "main_verbs": [
+    "blames"
+   ]
+  },
+  "The captain blames the happy crew.": {
+   "first_verb": "blames",
+   "main_verbs": [
+    "blames"
+   ]
+  },
+  "The captain blames the very nice crew.": {
+   "first_verb": "blames",
+   "main_verbs": [
+    "blames"
+   ]
+  },
+  "The captain is blamed by the crew.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "blamed"
+   ]
+  },
+  "The car is hit by the tank.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The car is pulled by the truck.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pulled"
+   ]
+  },
+  "The car is towed by the tractor.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "towed"
+   ]
+  },
+  "The cart is pulled by the bicycle.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pulled"
+   ]
+  },
+  "The cat bites the kitten.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The cat bites the very famous kitten.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The cat bites the very great kitten.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The cat chases the bad fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The cat chases the fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The cat chases the very famous fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The cat frightens the dog.": {
+   "first_verb": "frightens",
+   "main_verbs": [
+    "frightens"
+   ]
+  },
+  "The cat frightens the good dog.": {
+   "first_verb": "frightens",
+   "main_verbs": [
+    "frightens"
+   ]
+  },
+  "The cat frightens the nice dog.": {
+   "first_verb": "frightens",
+   "main_verbs": [
+    "frightens"
+   ]
+  },
+  "The cat is bitten by the kitten.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The cat is chased by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The cat is frightened by the bad dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "frightened"
+   ]
+  },
+  "The cat is frightened by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "frightened"
+   ]
+  },
+  "The cat is licked by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "licked"
+   ]
+  },
+  "The cat is scratched by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scratched"
+   ]
+  },
+  "The cat licks the dog.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cat licks the very bad dog.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cat licks the very small dog.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cat scratches the dog.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The cat scratches the super good dog.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The cat scratches the very very bad dog.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The chef is served by the waiter.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "served"
+   ]
+  },
+  "The chef serves the super bad waiter.": {
+   "first_verb": "serves",
+   "main_verbs": [
+    "serves"
+   ]
+  },
+  "The chef serves the very great waiter.": {
+   "first_verb": "serves",
+   "main_verbs": [
+    "serves"
+   ]
+  },
+  "The chef serves the waiter.": {
+   "first_verb": "serves",
+   "main_verbs": [
+    "serves"
+   ]
+  },
+  "The chicken is pecked by the duck.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pecked"
+   ]
+  },
+  "The chicken pecks the duck.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The chicken pecks the very very good duck.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The chicken pecks the very young duck.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The child is pushed by the friend.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The child is tickled by the uncle.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "tickled"
+   ]
+  },
+  "The child pushes the friend.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The child pushes the really nice friend.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The child pushes the very bad friend.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The child tickles the really nice uncle.": {
+   "first_verb": "tickles",
+   "main_verbs": [
+    "tickles"
+   ]
+  },
+  "The child tickles the super bad uncle.": {
+   "first_verb": "tickles",
+   "main_verbs": [
+    "tickles"
+   ]
+  },
+  "The child tickles the uncle.": {
+   "first_verb": "tickles",
+   "main_verbs": [
+    "tickles"
+   ]
+  },
+  "The church is struck by the lightning.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "struck"
+   ]
+  },
+  "The clerk helps the shopper.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The clerk helps the super bad shopper.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The clerk helps the very good shopper.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The clerk is helped by the shopper.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "helped"
+   ]
+  },
+  "The coin is attracted by the magnet.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "attracted"
+   ]
+  },
+  "The cow is licked by the calf.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "licked"
+   ]
+  },
+  "The cow is nudged by the goat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "nudged"
+   ]
+  },
+  "The cow licks the calf.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cow licks the very great calf.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cow licks the very happy calf.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The cow nudges the goat.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The cow nudges the very sad goat.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The cow nudges the very small goat.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The crab is pinched by the lobster.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pinched"
+   ]
+  },
+  "The crab pinches the lobster.": {
+   "first_verb": "pinches",
+   "main_verbs": [
+    "pinches"
+   ]
+  },
+  "The crab pinches the really nice lobster.": {
+   "first_verb": "pinches",
+   "main_verbs": [
+    "pinches"
+   ]
+  },
+  "The crab pinches the very small lobster.": {
+   "first_verb": "pinches",
+   "main_verbs": [
+    "pinches"
+   ]
+  },
+  "The crane demolishes the building.": {
+   "first_verb": "demolishes",
+   "main_verbs": [
+    "demolishes"
+   ]
+  },
+  "The crane demolishes the good building.": {
+   "first_verb": "demolishes",
+   "main_verbs": [
+    "demolishes"
+   ]
+  },
+  "The crow is scared by the cat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scared"
+   ]
+  },
+  "The crow scares the cat.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The crow scares the really great cat.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The crow scares the rich cat.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The dancer applauds the musician.": {
+   "first_verb": "applauds",
+   "main_verbs": [
+    "applauds"
+   ]
+  },
+  "The dancer applauds the nice musician.": {
+   "first_verb": "applauds",
+   "main_verbs": [
+    "applauds"
+   ]
+  },
+  "The dancer applauds the really nice musician.": {
+   "first_verb": "applauds",
+   "main_verbs": [
+    "applauds"
+   ]
+  },
+  "The dancer is applauded by the musician.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "applauded"
+   ]
+  },
+  "The deer is sniffed by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "sniffed"
+   ]
+  },
+  "The deer sniffs the dog.": {
+   "first_verb": "sniffs",
+   "main_verbs": [
+    "sniffs"
+   ]
+  },
+  "The deer sniffs the really nice dog.": {
+   "first_verb": "sniffs",
+   "main_verbs": [
+    "sniffs"
+   ]
+  },
+  "The deer sniffs the super bad dog.": {
+   "first_verb": "sniffs",
+   "main_verbs": [
+    "sniffs"
+   ]
+  },
+  "The doctor calls the nurse.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The doctor calls the very happy nurse.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The doctor calls the very nice nurse.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The doctor is called by the nurse.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "called"
+   ]
+  },
+  "The dog barks at the fox.": {
+   "first_verb": "barks",
+   "main_verbs": [
+    "barks"
+   ]
+  },
+  "The dog barks at the super good fox.": {
+   "first_verb": "barks",
+   "main_verbs": [
+    "barks"
+   ]
+  },
+  "The dog barks at the very small fox.": {
+   "first_verb": "barks",
+   "main_verbs": [
+    "barks"
+   ]
+  },
+  "The dog is barked at by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "barked"
+   ]
+  },
+  "The dog is pulled by the child.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pulled"
+   ]
+  },
+  "The dog is scratched by the cat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scratched"
+   ]
+  },
+  "The dog is tackled by the wolf.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "tackled"
+   ]
+  },
+  "The dog pulls the child.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The dog pulls the good child.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The dog pulls the very bad child.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The dog scratches the cat.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The dog scratches the really very good cat.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The dog scratches the super bad cat.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The dog tackles the really great wolf.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The dog tackles the really nice wolf.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The dog tackles the wolf.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The donkey is pulled by the farmer.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pulled"
+   ]
+  },
+  "The donkey pulls the farmer.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The donkey pulls the great farmer.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The donkey pulls the very bad farmer.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The driver bumps the cyclist.": {
+   "first_verb": "bumps",
+   "main_verbs": [
+    "bumps"
+   ]
+  },
+  "The driver bumps the really great cyclist.": {
+   "first_verb": "bumps",
+   "main_verbs": [
+    "bumps"
+   ]
+  },
+  "The driver bumps the very great cyclist.": {
+   "first_verb": "bumps",
+   "main_verbs": [
+    "bumps"
+   ]
+  },
+  "The driver is bumped by the cyclist.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bumped"
+   ]
+  },
+  "The driver is shouted at by the pedestrian.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "shouted"
+   ]
+  },
+  "The driver shouts at the pedestrian.": {
+   "first_verb": "shouts",
+   "main_verbs": [
+    "shouts"
+   ]
+  },
+  "The driver shouts at the very small pedestrian.": {
+   "first_verb": "shouts",
+   "main_verbs": [
+    "shouts"
+   ]
+  },
+  "The driver shouts at the young pedestrian.": {
+   "first_verb": "shouts",
+   "main_verbs": [
+    "shouts"
+   ]
+  },
+  "The duck bites the goose.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The duck bites the really nice goose.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The duck bites the very famous goose.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The duck is bitten by the goose.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The elephant is transported by the truck.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "transported"
+   ]
+  },
+  "The farmer is kicked by the cow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kicked"
+   ]
+  },
+  "The farmer is kicked by the donkey.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kicked"
+   ]
+  },
+  "The farmer is pushed by the pig.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The farmer kicks the cow.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer kicks the donkey.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer kicks the good cow.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer kicks the tall donkey.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer kicks the very bad donkey.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer kicks the very good cow.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The farmer pushes the pig.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The farmer pushes the super good pig.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The farmer pushes the very good pig.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The fireman is soaked by the water.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "soaked"
+   ]
+  },
+  "The fish chases the seal.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The fish chases the small seal.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The fish chases the super good seal.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The fish is chased by the seal.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The fisherman is splashed by the dolphin.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "splashed"
+   ]
+  },
+  "The fisherman splashes the dolphin.": {
+   "first_verb": "splashes",
+   "main_verbs": [
+    "splashes"
+   ]
+  },
+  "The fisherman splashes the super bad dolphin.": {
+   "first_verb": "splashes",
+   "main_verbs": [
+    "splashes"
+   ]
+  },
+  "The fisherman splashes the very small dolphin.": {
+   "first_verb": "splashes",
+   "main_verbs": [
+    "splashes"
+   ]
+  },
+  "The fly is killed by the swatter.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "killed"
+   ]
+  },
+  "The fox is scratched by the raccoon.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scratched"
+   ]
+  },
+  "The fox is tricked by the crow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "tricked"
+   ]
+  },
+  "The fox scratches the raccoon.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The fox scratches the really very bad raccoon.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The fox scratches the very small raccoon.": {
+   "first_verb": "scratches",
+   "main_verbs": [
+    "scratches"
+   ]
+  },
+  "The fox tricks the crow.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The fox tricks the very great crow.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The fox tricks the very very good crow.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The girl is lifted by the hurricane.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "lifted"
+   ]
+  },
+  "The girl is run over by the train.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "run"
+   ]
+  },
+  "The goat chases the dog.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The goat chases the nice dog.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The goat chases the really bad dog.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The goat follows the chicken.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The goat follows the really nice chicken.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The goat follows the very great chicken.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The goat is chased by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The goat is followed by the chicken.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "followed"
+   ]
+  },
+  "The goat is licked by the lamb.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "licked"
+   ]
+  },
+  "The goat licks the lamb.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The goat licks the really great lamb.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The goat licks the very good lamb.": {
+   "first_verb": "licks",
+   "main_verbs": [
+    "licks"
+   ]
+  },
+  "The golfplayer is struck by the lightning.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "struck"
+   ]
+  },
+  "The goose bites the fox.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The goose bites the really great fox.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The goose bites the very great fox.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The goose is bitten by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The guard is warned by the prisoner.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "warned"
+   ]
+  },
+  "The guard warns the great prisoner.": {
+   "first_verb": "warns",
+   "main_verbs": [
+    "warns"
+   ]
+  },
+  "The guard warns the prisoner.": {
+   "first_verb": "warns",
+   "main_verbs": [
+    "warns"
+   ]
+  },
+  "The guard warns the really great prisoner.": {
+   "first_verb": "warns",
+   "main_verbs": [
+    "warns"
+   ]
+  },
+  "The guide is trusted by the tourist.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "trusted"
+   ]
+  },
+  "The guide trusts the normal tourist.": {
+   "first_verb": "trusts",
+   "main_verbs": [
+    "trusts"
+   ]
+  },
+  "The guide trusts the tourist.": {
+   "first_verb": "trusts",
+   "main_verbs": [
+    "trusts"
+   ]
+  },
+  "The guide trusts the very small tourist.": {
+   "first_verb": "trusts",
+   "main_verbs": [
+    "trusts"
+   ]
+  },
+  "The hawk attacks the eagle.": {
+   "first_verb": "attacks",
+   "main_verbs": [
+    "attacks"
+   ]
+  },
+  "The hawk attacks the super good eagle.": {
+   "first_verb": "attacks",
+   "main_verbs": [
+    "attacks"
+   ]
+  },
+  "The hawk attacks the very sad eagle.": {
+   "first_verb": "attacks",
+   "main_verbs": [
+    "attacks"
+   ]
+  },
+  "The hawk is attacked by the eagle.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "attacked"
+   ]
+  },
+  "The horse bites the mule.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The horse bites the very good mule.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The horse bites the very happy mule.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The horse brushes the rider.": {
+   "first_verb": "brushes",
+   "main_verbs": [
+    "brushes"
+   ]
+  },
+  "The horse brushes the super bad rider.": {
+   "first_verb": "brushes",
+   "main_verbs": [
+    "brushes"
+   ]
+  },
+  "The horse brushes the very small rider.": {
+   "first_verb": "brushes",
+   "main_verbs": [
+    "brushes"
+   ]
+  },
+  "The horse is bitten by the mule.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The horse is brushed by the rider.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "brushed"
+   ]
+  },
+  "The horse is kicked by the mule.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kicked"
+   ]
+  },
+  "The horse kicks the local mule.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The horse kicks the mule.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The horse kicks the very nice mule.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The house is destroyed by the avalanche.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "destroyed"
+   ]
+  },
+  "The hunter follows the dog.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The hunter follows the really bad dog.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The hunter follows the very sad dog.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The hunter is followed by the dog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "followed"
+   ]
+  },
+  "The hunter is tricked by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "tricked"
+   ]
+  },
+  "The hunter tricks the fox.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The hunter tricks the super good fox.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The hunter tricks the super super good fox.": {
+   "first_verb": "tricks",
+   "main_verbs": [
+    "tricks"
+   ]
+  },
+  "The hurricane destroys the barn.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The hurricane destroys the super bad barn.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The hurricane lifts the girl.": {
+   "first_verb": "lifts",
+   "main_verbs": [
+    "lifts"
+   ]
+  },
+  "The hurricane lifts the very small girl.": {
+   "first_verb": "lifts",
+   "main_verbs": [
+    "lifts"
+   ]
+  },
+  "The judge is thanked by the lawyer.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "thanked"
+   ]
+  },
+  "The judge thanks the lawyer.": {
+   "first_verb": "thanks",
+   "main_verbs": [
+    "thanks"
+   ]
+  },
+  "The judge thanks the super good lawyer.": {
+   "first_verb": "thanks",
+   "main_verbs": [
+    "thanks"
+   ]
+  },
+  "The judge thanks the very nice lawyer.": {
+   "first_verb": "thanks",
+   "main_verbs": [
+    "thanks"
+   ]
+  },
+  "The king honors the knight.": {
+   "first_verb": "honors",
+   "main_verbs": [
+    "honors"
+   ]
+  },
+  "The king honors the super bad knight.": {
+   "first_verb": "honors",
+   "main_verbs": [
+    "honors"
+   ]
+  },
+  "The king honors the tall knight.": {
+   "first_verb": "honors",
+   "main_verbs": [
+    "honors"
+   ]
+  },
+  "The king is honored by the knight.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "honored"
+   ]
+  },
+  "The knight is struck by the king.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "struck"
+   ]
+  },
+  "The knight strikes the king.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The knight strikes the really great king.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The knight strikes the super good king.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The lamb follows the goat.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The lamb follows the really bad goat.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The lamb follows the very good goat.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The lamb is followed by the goat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "followed"
+   ]
+  },
+  "The lightning strikes the church.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The lightning strikes the golfplayer.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The lightning strikes the super bad golfplayer.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The lightning strikes the very nice church.": {
+   "first_verb": "strikes",
+   "main_verbs": [
+    "strikes"
+   ]
+  },
+  "The lion chases the good tiger.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion chases the great leopard.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion chases the leopard.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion chases the really bad leopard.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion chases the super good tiger.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion chases the tiger.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The lion is chased by the leopard.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The lion is chased by the tiger.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The magnet attracts the coin.": {
+   "first_verb": "attracts",
+   "main_verbs": [
+    "attracts"
+   ]
+  },
+  "The magnet attracts the super bad coin.": {
+   "first_verb": "attracts",
+   "main_verbs": [
+    "attracts"
+   ]
+  },
+  "The man is approached by the bicycle.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "approached"
+   ]
+  },
+  "The man is knocked over by the ambulance.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "knocked"
+   ]
+  },
+  "The man is suffocated by the smoke.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "suffocated"
+   ]
+  },
+  "The mayor greets the big citizen.": {
+   "first_verb": "greets",
+   "main_verbs": [
+    "greets"
+   ]
+  },
+  "The mayor greets the citizen.": {
+   "first_verb": "greets",
+   "main_verbs": [
+    "greets"
+   ]
+  },
+  "The mayor greets the very good citizen.": {
+   "first_verb": "greets",
+   "main_verbs": [
+    "greets"
+   ]
+  },
+  "The mayor is greeted by the citizen.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "greeted"
+   ]
+  },
+  "The missile destroys the airplane.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The missile destroys the very good airplane.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The monkey hugs the child.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The monkey hugs the very bad child.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The monkey hugs the very rich child.": {
+   "first_verb": "hugs",
+   "main_verbs": [
+    "hugs"
+   ]
+  },
+  "The monkey is hugged by the child.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hugged"
+   ]
+  },
+  "The monkey is slapped by the keeper.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "slapped"
+   ]
+  },
+  "The monkey slaps the keeper.": {
+   "first_verb": "slaps",
+   "main_verbs": [
+    "slaps"
+   ]
+  },
+  "The monkey slaps the small keeper.": {
+   "first_verb": "slaps",
+   "main_verbs": [
+    "slaps"
+   ]
+  },
+  "The monkey slaps the very sad keeper.": {
+   "first_verb": "slaps",
+   "main_verbs": [
+    "slaps"
+   ]
+  },
+  "The mother calls the baby.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The mother calls the really great baby.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The mother calls the very good baby.": {
+   "first_verb": "calls",
+   "main_verbs": [
+    "calls"
+   ]
+  },
+  "The mother is called by the baby.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "called"
+   ]
+  },
+  "The mother is kissed by the child.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kissed"
+   ]
+  },
+  "The mother kisses the child.": {
+   "first_verb": "kisses",
+   "main_verbs": [
+    "kisses"
+   ]
+  },
+  "The mother kisses the small child.": {
+   "first_verb": "kisses",
+   "main_verbs": [
+    "kisses"
+   ]
+  },
+  "The mother kisses the very bad child.": {
+   "first_verb": "kisses",
+   "main_verbs": [
+    "kisses"
+   ]
+  },
+  "The mouse grabs the rat.": {
+   "first_verb": "grabs",
+   "main_verbs": [
+    "grabs"
+   ]
+  },
+  "The mouse grabs the small rat.": {
+   "first_verb": "grabs",
+   "main_verbs": [
+    "grabs"
+   ]
+  },
+  "The mouse grabs the very nice rat.": {
+   "first_verb": "grabs",
+   "main_verbs": [
+    "grabs"
+   ]
+  },
+  "The mouse is grabbed by the rat.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "grabbed"
+   ]
+  },
+  "The owl is pecked by the crow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pecked"
+   ]
+  },
+  "The owl is scared by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scared"
+   ]
+  },
+  "The owl pecks the crow.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The owl pecks the very small crow.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The owl pecks the very very bad crow.": {
+   "first_verb": "pecks",
+   "main_verbs": [
+    "pecks"
+   ]
+  },
+  "The owl scares the big fox.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The owl scares the fox.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The owl scares the super good fox.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The painter inspires the local poet.": {
+   "first_verb": "inspires",
+   "main_verbs": [
+    "inspires"
+   ]
+  },
+  "The painter inspires the poet.": {
+   "first_verb": "inspires",
+   "main_verbs": [
+    "inspires"
+   ]
+  },
+  "The painter inspires the very great poet.": {
+   "first_verb": "inspires",
+   "main_verbs": [
+    "inspires"
+   ]
+  },
+  "The painter is inspired by the poet.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "inspired"
+   ]
+  },
+  "The parrot is scared by the child.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "scared"
+   ]
+  },
+  "The parrot scares the child.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The parrot scares the normal child.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The parrot scares the super good child.": {
+   "first_verb": "scares",
+   "main_verbs": [
+    "scares"
+   ]
+  },
+  "The person helps the horse.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The person helps the really bad horse.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The person helps the very small horse.": {
+   "first_verb": "helps",
+   "main_verbs": [
+    "helps"
+   ]
+  },
+  "The person is helped by the horse.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "helped"
+   ]
+  },
+  "The pig is nudged by the cow.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "nudged"
+   ]
+  },
+  "The pig nudges the cow.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The pig nudges the very bad cow.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The pig nudges the very good cow.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The player is tackled by the rival.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "tackled"
+   ]
+  },
+  "The player tackles the really nice rival.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The player tackles the rival.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The player tackles the super good rival.": {
+   "first_verb": "tackles",
+   "main_verbs": [
+    "tackles"
+   ]
+  },
+  "The poet is mocked by the rival.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "mocked"
+   ]
+  },
+  "The poet mocks the great rival.": {
+   "first_verb": "mocks",
+   "main_verbs": [
+    "mocks"
+   ]
+  },
+  "The poet mocks the rival.": {
+   "first_verb": "mocks",
+   "main_verbs": [
+    "mocks"
+   ]
+  },
+  "The poet mocks the very rich rival.": {
+   "first_verb": "mocks",
+   "main_verbs": [
+    "mocks"
+   ]
+  },
+  "The puppy is kicked by the boy.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kicked"
+   ]
+  },
+  "The puppy kicks the boy.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The puppy kicks the nice boy.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The puppy kicks the really great boy.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The queen bows to the really great servant.": {
+   "first_verb": "bows",
+   "main_verbs": [
+    "bows"
+   ]
+  },
+  "The queen bows to the servant.": {
+   "first_verb": "bows",
+   "main_verbs": [
+    "bows"
+   ]
+  },
+  "The queen bows to the very famous servant.": {
+   "first_verb": "bows",
+   "main_verbs": [
+    "bows"
+   ]
+  },
+  "The queen is bowed to by the servant.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bowed"
+   ]
+  },
+  "The rabbit is kicked by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "kicked"
+   ]
+  },
+  "The rabbit is nudged by the deer.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "nudged"
+   ]
+  },
+  "The rabbit kicks the fox.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The rabbit kicks the very nice fox.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The rabbit kicks the young fox.": {
+   "first_verb": "kicks",
+   "main_verbs": [
+    "kicks"
+   ]
+  },
+  "The rabbit nudges the deer.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The rabbit nudges the very good deer.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The rabbit nudges the very rich deer.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The rider is thrown by the horse.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "thrown"
+   ]
+  },
+  "The rider throws the bad horse.": {
+   "first_verb": "throws",
+   "main_verbs": [
+    "throws"
+   ]
+  },
+  "The rider throws the horse.": {
+   "first_verb": "throws",
+   "main_verbs": [
+    "throws"
+   ]
+  },
+  "The rider throws the really bad horse.": {
+   "first_verb": "throws",
+   "main_verbs": [
+    "throws"
+   ]
+  },
+  "The rock hits the boy.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The rock hits the very bad boy.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The rooster fights the happy hen.": {
+   "first_verb": "fights",
+   "main_verbs": [
+    "fights"
+   ]
+  },
+  "The rooster fights the hen.": {
+   "first_verb": "fights",
+   "main_verbs": [
+    "fights"
+   ]
+  },
+  "The rooster fights the really nice hen.": {
+   "first_verb": "fights",
+   "main_verbs": [
+    "fights"
+   ]
+  },
+  "The rooster is fought by the hen.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "fought"
+   ]
+  },
+  "The runner is pushed by the rival.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The runner pushes the really great rival.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The runner pushes the rival.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The runner pushes the super bad rival.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The sailor is rescued by the fisherman.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "rescued"
+   ]
+  },
+  "The sailor rescues the bad fisherman.": {
+   "first_verb": "rescues",
+   "main_verbs": [
+    "rescues"
+   ]
+  },
+  "The sailor rescues the famous fisherman.": {
+   "first_verb": "rescues",
+   "main_verbs": [
+    "rescues"
+   ]
+  },
+  "The sailor rescues the fisherman.": {
+   "first_verb": "rescues",
+   "main_verbs": [
+    "rescues"
+   ]
+  },
+  "The scientist challenges the really bad student.": {
+   "first_verb": "challenges",
+   "main_verbs": [
+    "challenges"
+   ]
+  },
+  "The scientist challenges the student.": {
+   "first_verb": "challenges",
+   "main_verbs": [
+    "challenges"
+   ]
+  },
+  "The scientist challenges the very bad student.": {
+   "first_verb": "challenges",
+   "main_verbs": [
+    "challenges"
+   ]
+  },
+  "The scientist is challenged by the student.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "challenged"
+   ]
+  },
+  "The sheep is pushed by the ram.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "pushed"
+   ]
+  },
+  "The sheep pushes the ram.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The sheep pushes the super bad ram.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The sheep pushes the super good ram.": {
+   "first_verb": "pushes",
+   "main_verbs": [
+    "pushes"
+   ]
+  },
+  "The shepherd follows the sheep.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The shepherd follows the very great sheep.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The shepherd follows the very nice sheep.": {
+   "first_verb": "follows",
+   "main_verbs": [
+    "follows"
+   ]
+  },
+  "The shepherd is followed by the sheep.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "followed"
+   ]
+  },
+  "The ship is destroyed by the torpedo.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "destroyed"
+   ]
+  },
+  "The singer cheers the crowd.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The singer cheers the really bad crowd.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The singer cheers the really nice crowd.": {
+   "first_verb": "cheers",
+   "main_verbs": [
+    "cheers"
+   ]
+  },
+  "The singer is cheered by the crowd.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "cheered"
+   ]
+  },
+  "The skiers are alarmed by the avalanche.": {
+   "first_verb": "are",
+   "main_verbs": [
+    "alarmed"
+   ]
+  },
+  "The smoke suffocates the good man.": {
+   "first_verb": "suffocates",
+   "main_verbs": [
+    "suffocates"
+   ]
+  },
+  "The smoke suffocates the man.": {
+   "first_verb": "suffocates",
+   "main_verbs": [
+    "suffocates"
+   ]
+  },
+  "The snake bites the lizard.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The snake bites the very good lizard.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The snake bites the very great lizard.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The snake is bitten by the lizard.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  },
+  "The soldier is run over by the tank.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "run"
+   ]
+  },
+  "The soldier is saved by the medic.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "saved"
+   ]
+  },
+  "The soldier saves the medic.": {
+   "first_verb": "saves",
+   "main_verbs": [
+    "saves"
+   ]
+  },
+  "The soldier saves the really bad medic.": {
+   "first_verb": "saves",
+   "main_verbs": [
+    "saves"
+   ]
+  },
+  "The soldier saves the very good medic.": {
+   "first_verb": "saves",
+   "main_verbs": [
+    "saves"
+   ]
+  },
+  "The squirrel chases the fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The squirrel chases the good fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The squirrel chases the very happy fox.": {
+   "first_verb": "chases",
+   "main_verbs": [
+    "chases"
+   ]
+  },
+  "The squirrel is chased by the fox.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "chased"
+   ]
+  },
+  "The student is praised by the teacher.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "praised"
+   ]
+  },
+  "The student praises the nice teacher.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The student praises the super bad teacher.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The student praises the teacher.": {
+   "first_verb": "praises",
+   "main_verbs": [
+    "praises"
+   ]
+  },
+  "The swatter kills the fly.": {
+   "first_verb": "kills",
+   "main_verbs": [
+    "kills"
+   ]
+  },
+  "The swatter kills the super good fly.": {
+   "first_verb": "kills",
+   "main_verbs": [
+    "kills"
+   ]
+  },
+  "The swimmer is hit by the wave.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "hit"
+   ]
+  },
+  "The tank hits the car.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The tank hits the very good car.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The tank runs over the really great soldier.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The tank runs over the soldier.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The thief catches the police.": {
+   "first_verb": "catches",
+   "main_verbs": [
+    "catches"
+   ]
+  },
+  "The thief catches the very great police.": {
+   "first_verb": "catches",
+   "main_verbs": [
+    "catches"
+   ]
+  },
+  "The thief catches the very nice police.": {
+   "first_verb": "catches",
+   "main_verbs": [
+    "catches"
+   ]
+  },
+  "The thief is caught by the police.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "caught"
+   ]
+  },
+  "The torpedo destroys the ship.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The torpedo destroys the very nice ship.": {
+   "first_verb": "destroys",
+   "main_verbs": [
+    "destroys"
+   ]
+  },
+  "The tractor tows the car.": {
+   "first_verb": "tows",
+   "main_verbs": [
+    "tows"
+   ]
+  },
+  "The tractor tows the good car.": {
+   "first_verb": "tows",
+   "main_verbs": [
+    "tows"
+   ]
+  },
+  "The train runs over the bus.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The train runs over the girl.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The train runs over the really nice bus.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The train runs over the very nice girl.": {
+   "first_verb": "runs",
+   "main_verbs": [
+    "runs"
+   ]
+  },
+  "The truck pulls the car.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The truck pulls the really great car.": {
+   "first_verb": "pulls",
+   "main_verbs": [
+    "pulls"
+   ]
+  },
+  "The truck transports the elephant.": {
+   "first_verb": "transports",
+   "main_verbs": [
+    "transports"
+   ]
+  },
+  "The truck transports the very good elephant.": {
+   "first_verb": "transports",
+   "main_verbs": [
+    "transports"
+   ]
+  },
+  "The turtle is nudged by the frog.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "nudged"
+   ]
+  },
+  "The turtle nudges the frog.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The turtle nudges the really bad frog.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The turtle nudges the very bad frog.": {
+   "first_verb": "nudges",
+   "main_verbs": [
+    "nudges"
+   ]
+  },
+  "The water soaks the bad fireman.": {
+   "first_verb": "soaks",
+   "main_verbs": [
+    "soaks"
+   ]
+  },
+  "The water soaks the fireman.": {
+   "first_verb": "soaks",
+   "main_verbs": [
+    "soaks"
+   ]
+  },
+  "The wave hits the super bad swimmer.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The wave hits the swimmer.": {
+   "first_verb": "hits",
+   "main_verbs": [
+    "hits"
+   ]
+  },
+  "The wolf bites the bear.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The wolf bites the very bad bear.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The wolf bites the very rich bear.": {
+   "first_verb": "bites",
+   "main_verbs": [
+    "bites"
+   ]
+  },
+  "The wolf is bitten by the bear.": {
+   "first_verb": "is",
+   "main_verbs": [
+    "bitten"
+   ]
+  }
+ }
+}

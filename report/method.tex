@@ -1,0 +1,149 @@
+% Shared by both reports: hypothesis, intuition, data, loss, measures
+\section{The hypothesis and the intuition}
+\claim{\textbf{Hypothesis.} From natural text we can find a subspace of GPT-2 small that holds an \emph{abstract} representation of a sentence: its structure, but not its content words. The structure of one sentence primes the next one through this subspace. The same subspace therefore explains standard priming in three constructions: active/passive, DO/PO and \ex{'s}/\ex{of}.}
+
+\textbf{Structural priming.} After \ex{The bird is hurt by the boy}, GPT-2 finds another passive more likely, even with entirely different words. So something about the first sentence, other than its words, reaches the second one.
+
+\textbf{The intuition: read one sentence, continue as if you had read another.} Suppose a subspace holds the structure of a sentence. If we give sentence $A$ the subspace values of sentence $B$, the model should continue as if it had read a sentence \emph{built like} $B$. It should not start to talk \emph{about} what $B$ was about. So a good subspace has to do two things at once:
+\begin{enumerate}
+\item \textbf{Bring in $B$'s structure:} the expected parts of speech (POS) change to those expected after $B$.
+\item \textbf{Leave $B$'s content behind:} which nouns, verbs and adjectives are likely stays as it was.
+\end{enumerate}
+These two demands become the two terms of the loss.
+
+\textbf{The argument has two steps.}
+\begin{enumerate}
+\item[\textbf{H1}] \textbf{The representation exists.} A subspace trained on natural text alone brings in the structure of unseen sentences, with few content words.
+\item[\textbf{H2}] \textbf{It explains priming.} The same subspace, without further training, moves the priming effect in the three constructions, more than random subspaces of the same size.
+\end{enumerate}
+
+\section{How the subspace is trained}
+\subsection{The training data: pairs of sentences with equal token length}
+\begin{center}\begin{tikzpicture}[font=\small,>={Stealth[length=2mm]},b/.style={rounded corners=2pt,align=center,inner sep=5pt,minimum height=9mm}]
+\node[b,fill=pale,text width=5.2cm] (a) {\textbf{Context $A$}\\\ex{Any better solution suggestions are welcome.}\\[2pt]{\footnotesize \texttt{NP BE ADJ}}};
+\node[b,fill=warm!25,text width=5.2cm,below=10mm of a] (d) {\textbf{Donor $B$} (same number of tokens)\\\ex{Owen runs for his life.}\\[2pt]{\footnotesize \texttt{NP V PREP NP}}};
+\node[b,draw=gray!60,text width=4.2cm,right=9mm of a] (y) {\textbf{Next sentence $Y_B$}\\\ex{The museum officially opened on May 21.}\\[2pt]{\footnotesize \texttt{NP V PREP NP}, like $B$}};
+\node[b,draw=gray!60,text width=4.2cm] (q) at (y |- d) {\textbf{Goal}\\GPT-2's own POS prediction on $Y_B$ after the real $B$};
+\draw[->,main,very thick] (d) -- node[right,font=\footnotesize] {only the subspace, token by token} (a); \draw[->] (a) -- (y); \draw[->] (d) -- (q); \draw[<->,main,thick,densely dashed] (y) -- node[right,font=\footnotesize] {match} (q);
+\end{tikzpicture}\end{center}
+\begin{enumerate}
+\item \textbf{Natural sentences only.} There are 8000 training swaps with 262 different structures. No priming stimuli and no sentences written for this purpose are used.
+\item \textbf{$A$ and $B$ have the same number of tokens but different structures.} So token $t$ of $A$ simply receives the value of token $t$ of $B$. Nothing is averaged, repeated, cut or padded.
+\item \textbf{Structure} means the POS sequence with every noun phrase collapsed to \texttt{NP} and adverbs left out. \textit{Be}, \textit{have}, participles, \textit{by}, \textit{to}, \textit{of} and \textit{'s} stay separate.
+\item \textbf{The next sentence $Y_B$ has $B$'s structure and other words.} It comes from another document and shares no word of four or more letters with $A$ or $B$, except very frequent ones. The model reads the correct words of $Y_B$ in every run (teacher forcing), so we can compare predictions word by word.
+\item \textbf{Both directions.} Each pair is also used the other way round. Every structure is the donor equally often (30 or 31 times).
+\item \textbf{Held out:} 10\% of the documents, and 46 structures that never occur as a training structure, among them the plain passive and the plain DO.
+\end{enumerate}
+
+\subsection{The swap}
+At layer $\ell$, the subspace $U_\ell$ has 64 of the 768 dimensions. For every token $t$ of $A$ except the first:
+\[ h'^{\,\ell}_{A,t}=h^{\ell}_{A,t}+U_\ell U_\ell^{\top}\big(h^{\ell}_{B,t}-h^{\ell}_{A,t}\big). \]
+Inside the subspace $A$ now has $B$'s value; everything outside stays $A$'s. $Y_B$ is never changed, and GPT-2 stays frozen.
+
+\subsection{\ifjoint Joint training: all 12 layers learn together\else Per-layer training: every layer learns alone\fi}
+\ifjoint
+All 12 subspaces $U_0,\dots,U_{11}$ are \textbf{swapped at the same time during training} and share one loss.
+\begin{itemize}
+\item \textbf{Layers can divide the work.} A layer does not have to bring in the whole structure by itself.
+\item \textbf{The loss sees the total leakage.} If several layers each pass on a little content, the loss sees the sum and can prevent it.
+\item \textbf{The price:} the subspaces only make sense as a team, so we always test all 12 together.
+\end{itemize}
+The companion report describes per-layer training, where each layer is trained alone.
+\else
+Each subspace $U_\ell$ is trained \textbf{while only layer $\ell$ is swapped}. This gives 12 separate trainings with the same data and loss.
+\begin{itemize}
+\item \textbf{Every layer has to find the structure by itself.} So we can ask \emph{where} in the network structure is represented.
+\item \textbf{The price:} no layer knows about the others. When we swap all 12 together, small leaks at each layer add up.
+\end{itemize}
+We therefore test all 12 layers together \emph{and} the strongest layer alone. The companion report describes joint training, where all layers share one loss.
+\fi
+
+\subsection{The loss: one structural effect, one lexical effect}\label{sec:loss}
+{\small\[
+\mathcal{L}\;=\;\underbrace{\frac{\sum_{k}\mathrm{KL}\big(Q_k(\cdot\mid B)\,\|\,Q_k(\cdot\mid A{\leftarrow}B)\big)}{\sum_{k}\mathrm{KL}\big(Q_k(\cdot\mid B)\,\|\,Q_k(\cdot\mid A)\big)}}_{\substack{\textbf{structural effect}\text{ (make it small)}\\\text{0 = the structure expected after the real }B\\\text{1 = the swap did nothing}}}
+\;+\;\lambda\;\underbrace{\frac{\sum_{k}\sum_{w}c(w)\,P_k(w\mid A{\leftarrow}B)\,\log\dfrac{P_k(w\mid A{\leftarrow}B)}{\tilde P_k^{A\leftarrow B}(w)}}{\sum_{k}\sum_{w}c(w)\,P_k(w\mid B)\,\log\dfrac{P_k(w\mid B)}{\tilde P_k^{B}(w)}}}_{\substack{\textbf{lexical effect}\text{ (make it small)}\\\text{0 = no content word is preferred over another}\\\text{1 = as much as after the real }B}}
+\quad\lambda=\ifjoint 0.5\else 3\fi
+\]}
+\begin{itemize}
+\item $k$ runs over the words of $Y_B$. $P_k(w\mid\cdot)$ is GPT-2's probability of word $w$, and $A{\leftarrow}B$ means ``context $A$ after the swap''.
+\item \textbf{$Q_k$ is the prediction in terms of POS:} $Q(g)=\sum_w P(w)\,P(g\mid w)$, with 22 classes. The tags $P(g\mid w)$ are counted in a hand-tagged treebank.
+\item \textbf{$\tilde P$ is what a purely structural change would look like.} We take the words expected after $A$ and rescale each POS class to its new probability: $\tilde P^{X}_k(w)\propto P_k(w\mid A)\sum_g P(g\mid w)\,Q_k(g\mid X)/Q_k(g\mid A)$, for $X=A{\leftarrow}B$ or $X=B$.
+\item \textbf{$c(w)$ is the share of $w$'s uses as a content word:} noun, verb, adjective, adverb, number or an unclassified word. For function words it is 0.
+\end{itemize}
+
+\textbf{Why two terms?} Each term alone has an easy but useless solution.
+\begin{center}\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.6cm}@{}}\toprule
+\textbf{Only the \ldots} & \textbf{The easy solution} & \textbf{Why this is not enough}\\\midrule
+structural term & Copy everything about $B$, including its words & We would find $B$, not $B$'s \emph{structure}\\
+lexical term & Change nothing at all & No structure is brought in\\
+\textbf{both together} & Bring in $B$'s structure and leave its content behind & This is our definition of \emph{abstract}\\\bottomrule
+\end{tabularx}\end{center}
+
+\textbf{An example of the lexical term.} Suppose the swap raises nouns from 40\% to 60\%. If \ex{dog} stays three times as likely as \ex{cat}, the lexical term is 0: only the structure changed. If \ex{cat} suddenly becomes as likely as \ex{dog}, because $B$ was about cats, the term grows.
+
+\textbf{Why only content words? Why do we not care about function words?}
+\begin{enumerate}
+\item \textbf{Function words are part of the structure.} \ex{The}, \ex{is}, \ex{by}, \ex{to} and \ex{of} say little about the topic; they show how a sentence is built. A passive needs \ex{is} and \ex{by}, a PO needs \ex{to}, and a genitive needs \ex{of} or \ex{'s}.
+\item \textbf{Punishing them would work against the first term.} The subspace would be rewarded for bringing in a passive and punished for the words that make it one.
+\item \textbf{Content words are the real alternative explanation.} If the subspace passed on \ex{monk} or \ex{throw}, an apparent priming effect could be simple word repetition. This is what we have to rule out.
+\end{enumerate}
+Function words are not hidden, though: we report them separately in Section~\ref{sec:leak}.
+
+\subsection{The parameters and how they were tuned}\label{sec:choice}
+\textbf{Every parameter and its value.} We tuned only the first two; the others were fixed before this comparison and are the same for all settings.
+\begin{center}\small\begin{tabularx}{\linewidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule
+Parameter & \textbf{Value} & \textbf{How it was set}\\\midrule
+$\lambda$, weight of the lexical effect & \ifjoint 0.5\else 3\fi & \textbf{Tuned:} \ifjoint 0.5, 1, 2\else 1, 3, 5, 10 (rank 32: 1, 3, 10)\fi\\
+Rank of the subspace & 64 of 768 dimensions per layer & \textbf{Tuned:} 32, 64\\\midrule
+Layers & \ifjoint All 12, one shared loss\else All 12, one training each\fi & Fixed; the companion report has the other version\\
+Optimiser, learning rate & Adam, 0.01 & Fixed\\
+Batch & 32 swaps (16 pairs, both directions) & Fixed\\
+Length of training & At most 2400 steps & \textbf{Early stopping} on validation loss: a check every 40 steps, stop after 6 without improvement, keep the best step\ifjoint{} (here step 1120)\fi\\
+Start & Random orthonormal $U_\ell$ & Seed 42; repeated with seeds 43 and 44\\\bottomrule
+\end{tabularx}\end{center}
+
+\textbf{How we tuned.} We trained every setting in the next table on the same data and scored it on 384 validation swaps, which are not used for training or testing. The training loss itself cannot be compared between settings, because $\lambda$ is part of it. So the \textbf{score} is the plain sum of the structural term and the lexical term, without $\lambda$ (lower is better).
+\begin{center}\footnotesize\setlength{\tabcolsep}{4.2pt}\begin{tabular}{@{}cc|ccc|ccc|ccc@{}}\toprule
+ & & \multicolumn{3}{c|}{\textbf{Validation swaps}} & \multicolumn{3}{c|}{\textbf{Classic priming (points)}} & \multicolumn{3}{c}{\textbf{Natural priming (points)}}\\
+\textbf{Rank} & $\boldsymbol\lambda$ & structural (\%) & lexical (\%) & \textbf{score} & ACT/PAS & DO/PO & 's/of & ACT/PAS & DO/PO & 's/of\\\midrule
+\ifjoint
+\textbf{64} & \textbf{0.5} & \textbf{77} & \textbf{29} & \textbf{0.518} & \textbf{15.9} & \textbf{19.7} & \textbf{27.0} & \textbf{3.5} & \textbf{3.0} & \textbf{1.7}\\
+64 & 1 & 68 & 18 & 0.509 & 10.2 & 13.1 & 22.1 & 3.0 & 2.6 & 1.5\\
+64 & 2 & 58 & 10 & 0.526 & 8.9 & 10.6 & 16.1 & 2.9 & 2.1 & 1.1\\
+32 & 0.5 & 75 & 26 & 0.517 & 9.9 & 10.5 & 15.5 & 2.6 & 1.9 & 1.4\\
+32 & 1 & 65 & 15 & \underline{0.499} & 7.7 & 7.2 & 10.1 & 2.5 & 1.7 & 1.3\\
+32 & 2 & 55 & 8 & 0.525 & 5.7 & 4.8 & 7.1 & 2.4 & 1.4 & 1.0\\
+\else
+64 & 1 & 87 & 71 & 0.835 & 21.5 & 25.8 & 34.0 & 3.8 & 2.9 & 2.4\\
+\textbf{64} & \textbf{3} & \textbf{74} & \textbf{35} & \textbf{0.615} & \textbf{15.2} & \textbf{10.7} & \textbf{12.4} & \textbf{3.8} & \textbf{2.5} & \textbf{1.7}\\
+64 & 5 & 65 & 21 & 0.555 & 10.2 & 8.4 & 4.8 & 3.0 & 2.3 & 1.1\\
+64 & 10 & 55 & 10 & \underline{0.553} & 4.8 & 6.5 & 2.4 & 1.9 & 1.8 & 0.5\\
+32 & 1 & 81 & 61 & 0.803 & 22.4 & 10.7 & 24.6 & 3.7 & 3.2 & 2.7\\
+32 & 3 & 69 & 29 & 0.593 & 9.6 & 2.5 & 0.0 & 3.4 & 2.3 & 1.6\\
+32 & 10 & 52 & 8 & 0.559 & 2.1 & 2.7 & 0.6 & 1.6 & 1.1 & 0.5\\
+\fi\midrule
+\multicolumn{2}{@{}l|}{Random 64} & 45 & 25 & 0.80 & 8.7 & 14.6 & 17.8 & 1.1 & 0.8 & 0.7\\\bottomrule
+\end{tabular}\tabnote{All 12 layers swapped, seed 42. Structural: higher is better. Lexical: the content-word term, in \% of the real $B$; lower is better. Bold: the setting of this report. Underlined: the best score. Random: validation swaps 3 subspaces, priming 20.}\end{center}
+\begin{itemize}
+\item \textbf{$\lambda$ is a dial between the two effects.} A larger $\lambda$ removes content words, but also structure and priming.
+\ifjoint
+\item \textbf{The scores are close} (0.499 to 0.526), so validation data alone hardly separates the settings. The best score belongs to rank 32 with $\lambda=1$.
+\item \textbf{We chose rank 64 with $\lambda=0.5$ after seeing the priming results.} It has the largest structural effect, moves most priming in all six tests, and its lexical effect stays close to that of a random subspace (29\% against 25\%).
+\else
+\item \textbf{The best score belongs to rank 64 with $\lambda=10$,} but this subspace moves hardly any classic priming.
+\item \textbf{We chose rank 64 with $\lambda=3$ after seeing the priming results,} as a compromise. With $\lambda=1$ priming is stronger, but content words change 71\% as much as after the real $B$, so it could be simple word repetition.
+\fi
+\item \textbf{What this means for the claims.} Because the choice used priming results, the $p$-values below are somewhat optimistic. The new seeds test whether the training is stable, not whether the choice was fair; for that, new priming items would be needed.
+\end{itemize}
+\textbf{Baselines:} 20 random subspaces of rank 64, and the whole representation (all 768 dimensions).
+
+\subsection{How we measure success and leakage}
+\begin{itemize}
+\item \textbf{Structure explained (\%):} how much of the change from ``after $A$'' to ``after $B$'' the swap produces, that is, 100\% minus the structural term.
+\item \textbf{Content-word shift (points):} how much probability moves between content words \emph{of the same class}, per word of the next sentence.
+\item \textbf{Copying (\%):} how much more likely $B$'s own words become, compared with really reading $B$.
+\item \textbf{Priming moved (points):} a prime receives the subspace of another prime with the \emph{opposite} structure. We measure how far the choice of the next structure follows. We use points because natural priming is small, and a large percentage can hide a tiny effect.
+\end{itemize}
+\textbf{Two kinds of primes.} \emph{Classic} primes are short experimental sentences (\ex{The monk throws the sailor a hat.}), with both forms equally long. \emph{Natural} primes are real sentences with the structure. The next sentences are the same for both.
+
+\textbf{Statistics.} We compare the trained subspace with the mean of 20 random subspaces on the same items. The 95\% intervals and $p$-values come from a bootstrap over items \emph{and} random subspaces, and are corrected for 32 tests (Holm).

@@ -1,0 +1,11 @@
+"""Table of the three training seeds -> seeds_joint.tex, seeds_perlayer.tex"""
+import csv
+E="../results/"; S={(r["measure"],r["setup"]):r for f in ("st","st2") for r in csv.DictReader(open(E+f+"/stats.csv"))}; X={(r["effect"],r["subspace"]):float(r["mean"]) for r in csv.DictReader(open(E+"spec/effects.csv"))}
+M=(("classic AP","Classic ACT/PAS"),("classic DP","Classic DO/PO"),("classic GEN","Classic 's/of"),("real AP","Natural ACT/PAS"),("real DP","Natural DO/PO"),("real GEN","Natural 's/of"))
+T={"joint":r"All three trainings give the same picture: every one of the 18 priming tests is significantly above random, and above all 20 random subspaces. Classic priming is even a little stronger with the new seeds. The result does not depend on a lucky start.","perlayer":r"All three trainings give the same picture, including the failures: active/passive and all natural tests are above all 20 random subspaces, and classic DO/PO and 's/of are below the random mean every time. Both the success and the failure belong to the method, not to one lucky or unlucky start."}
+for md,st in (("joint","joint content"),("perlayer","sep content")):
+    o=[r"\subsection{Does it replicate? Three training seeds}",r"We trained the subspaces twice more with other random starts (seeds 43 and 44) and nothing else changed.",r"\begin{center}\footnotesize\begin{tabular}{@{}lcccc@{}}\toprule",r"\textbf{Points moved} (random subspaces beaten, of 20) & \textbf{Seed 42} & \textbf{Seed 43} & \textbf{Seed 44} & Random (mean)\\\midrule"]
+    for m,n in M: o.append(n+" & "+" & ".join(f"{float(S[m,k]['mean']):.1f} ({S[m,k]['draws below']})" for k in (st,st+" s43",st+" s44"))+f" & {float(S[m,st]['random mean']):.1f}\\\\")
+    o.append(r"\midrule")
+    o.append("Structural effect (\\%) & "+" & ".join(f"{X['structure',k]:.0f}" for k in (st,st+" s43",st+" s44"))+f" & {X['structure','random']:.0f}\\\\"); o.append("Content-word term (\\%) & "+" & ".join(f"{X['lexical',k]:.0f}" for k in (st,st+" s43",st+" s44"))+f" & {X['lexical','random']:.0f}\\\\"); o.append("Copying of content words (\\%) & "+" & ".join(f"{float(S['copy',k]['mean']):.0f}" for k in (st,st+" s43",st+" s44"))+f" & {float(S['copy',st]['random mean']):.0f}\\\\\\bottomrule")
+    o+=[r"\end{tabular}\end{center}",r"\concl{"+T[md]+"}"]; open(f"seeds_{md}.tex","w").write("\n".join(o)+"\n")

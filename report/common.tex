@@ -1,0 +1,15 @@
+% Preamble of both reports; the main files set \jointtrue or \jointfalse first
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}
+\usepackage{mathpazo,microtype,booktabs,tabularx,enumitem,titlesec,xcolor,amsmath,array,graphicx,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{2E2650}\definecolor{main}{HTML}{5E54A3}\definecolor{warm}{HTML}{E0883A}\definecolor{pale}{HTML}{F1EFF8}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection.}{6pt}{}\titleformat{\subsection}{\large\bfseries\color{main}}{\thesubsection}{6pt}{}
+\titlespacing*{\section}{0pt}{16pt}{5pt}\titlespacing*{\subsection}{0pt}{11pt}{3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlist{itemsep=2pt,topsep=2pt,leftmargin=1.4em}
+\newcommand{\claim}[1]{\par\smallskip\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\smallskip #1\smallskip}}\par}
+\newcommand{\concl}[1]{\claim{\textbf{Conclusion.} #1}}
+\newcommand{\ex}[1]{\textit{#1}}
+\newcommand{\fig}[2]{\begin{center}\includegraphics[width=\linewidth]{#1}\par\smallskip{\small #2}\end{center}}
+\newcommand{\tabnote}[1]{\par\smallskip{\small #1}}

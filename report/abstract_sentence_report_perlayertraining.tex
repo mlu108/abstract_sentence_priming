@@ -1,0 +1,109 @@
+\documentclass[11pt]{article}
+\newif\ifjoint\jointfalse
+\input{common}\input{h2_end}
+\graphicspath{{figs_perlayer/}}
+\begin{document}
+{\LARGE\bfseries\color{ink} An abstract sentence representation\\[2pt] for structural priming: per-layer training\par}
+\smallskip{\color{gray} GPT-2 small, 30 December 2026. Rank 64 in each of the 12 layers, $\lambda=3$, lexical penalty on content words only. Square brackets are 95\% intervals.}
+
+\claim{\textbf{Short answer.} \textbf{Partly.} When every layer is trained alone, the subspaces also carry structure (76\% of the effect of another sentence) and few content words (23\%). They explain \textbf{active/passive priming}, and \textbf{natural priming in all three constructions}, significantly better than random subspaces. But they do \textbf{not} explain classic DO/PO and classic genitive priming, where they are significantly \emph{worse} than random.}
+\begin{center}\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}X l@{}}\toprule
+\textbf{Question} & \textbf{Result} & \textbf{Verdict}\\\midrule
+\multicolumn{3}{@{}l}{\textbf{H1. An abstract sentence representation exists}}\\
+Structural effect & 76\% of the real sentence's effect; random 48\%. The same for unseen structures & Yes\\
+Lexical effect & 23\% copying of content words; random 17\%, whole representation 99\% & Small, not zero\\
+Where in the network? & Layers 6--8 are strongest: layer 7 alone gives 44\%, with only 4\% copying & Middle layers\\
+Specific to the structure & Similar to its own structure ($r=0.31$), not to others ($-0.02$); but rarely the single best match & Partly\\\midrule
+\multicolumn{3}{@{}l}{\textbf{H2. It explains priming}}\\
+Classic primes & ACT/PAS: 57\% moved, above all 20 random subspaces. DO/PO (25\%) and 's/of (26\%): below random & ACT/PAS only\\
+Natural primes & 106\%, 65\% and 67\% moved; above all 20 random subspaces & Yes\\\bottomrule
+\end{tabularx}\end{center}
+
+\input{method}
+\input{h1}
+
+\subsection{Where in the network is structure represented?}
+Because every layer is trained alone, we can compare them directly.
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lcccccccccccc@{}}\toprule
+\textbf{Layer swapped alone} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11\\\midrule
+Structural effect (\%) & 13 & 28 & 32 & 34 & 38 & 41 & \textbf{44} & \textbf{44} & \textbf{43} & 38 & 35 & 31\\
+Classic ACT/PAS moved (\%) & 2 & $-2$ & 3 & 2 & 7 & 7 & 2 & 7 & \textbf{12} & 2 & 3 & 5\\
+Classic DO/PO moved (\%) & 0 & 0 & 1 & 2 & 7 & \textbf{11} & 6 & 6 & 3 & $-4$ & $-1$ & 1\\
+Classic 's/of moved (\%) & 0 & $-5$ & $-7$ & $-1$ & 3 & 2 & $-4$ & 0 & $-1$ & 2 & 1 & 0\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Layer 7 on its own.} It has the lowest sum of the two terms on validation data (0.622; layers 6 and 8 are almost equal). No priming result was used to choose it.
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lccc|ccc|ccc@{}}\toprule
+\textbf{Layer 7 alone} & Structure & Copying & Shift & \multicolumn{3}{c|}{\textbf{Classic priming (points)}} & \multicolumn{3}{c}{\textbf{Natural priming (points)}}\\
+ & (\%) & (\%) & (points) & ACT/PAS & DO/PO & 's/of & ACT/PAS & DO/PO & 's/of\\\midrule
+\textbf{Trained subspace} & \textbf{44} & \textbf{4} & \textbf{5.0} & 1.9 & 2.5 & 0.0 & \textbf{1.0} & \textbf{1.0} & \textbf{0.4}\\
+Random (3 draws) & 5--6 & 1 & 2.9--3.0 & 0.9--1.3 & 1.2--3.4 & 0.4--1.9 & $-0.1$--0.1 & 0.0--0.4 & 0.0--0.2\\
+Whole layer 7 & 65 & 67 & 16.7 & 15.6 & 29.2 & 34.4 & 1.5 & 1.7 & 1.4\\\bottomrule
+\end{tabular}\end{center}
+\concl{Structure is strongest in the middle layers (6--8). Layer 7 alone brings in 44\% of the structure with only 4\% of the content words: this is the cleanest evidence for an abstract representation. It moves over half of the natural ACT/PAS and DO/PO priming that the whole layer moves, but very little classic priming.}
+
+\IfFileExists{sweep_perlayer.tex}{\input{sweep_perlayer}}{}
+
+\section{H2: does the subspace explain priming?}
+\subsection{Priming moved, against lexical leakage}
+\fig{main}{All 12 layers swapped together. A, B: how far the choice of the next structure follows the swap. C, D: how much content the swap passes on. Black lines: 95\% intervals; for random, the range of 20 subspaces.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{2.3pt}\begin{tabular}{@{}llcccccc@{}}\toprule
+ & & \textbf{Full} & \textbf{Trained} & \textbf{Random} & \textbf{Trained $-$ random} & \textbf{$p$} & \textbf{Better than}\\
+ & & priming & (\% of priming) & (mean) & [95\% interval] & (corrected) & \textbf{random}\\\midrule
+\textbf{Classic} & ACT/PAS & 26.8 & \textbf{15.2 (57\%)} & 8.7 & $+6.5$ [4.4, 8.8] & .006 & 20 of 20\\
+(points) & DO/PO & 42.3 & 10.7 (25\%) & 14.6 & $-3.8$ [$-5.1$, $-2.5$] & .006 & 1 of 20\\
+ & 's/of & 47.5 & 12.4 (26\%) & 17.8 & $-5.5$ [$-7.2$, $-3.8$] & .006 & 1 of 20\\\midrule
+\textbf{Natural} & ACT/PAS & 3.6 & \textbf{3.8 (106\%)} & 1.1 & $+2.8$ [2.2, 3.3] & .006 & 20 of 20\\
+(points) & DO/PO & 3.9 & \textbf{2.5 (65\%)} & 0.8 & $+1.7$ [0.9, 2.5] & .006 & 20 of 20\\
+ & 's/of & 2.6 & \textbf{1.7 (67\%)} & 0.7 & $+1.1$ [0.8, 1.4] & .006 & 20 of 20\\\midrule
+\textbf{Leakage} & Content-word shift (points) & 24.9 & 16.0 & 13.4 & $+2.6$ [2.4, 2.8] & .006 & ---\\
+ & Copying (\%) & 100 & 22.6 & 17.4 & $+5.3$ [1.7, 8.9] & .008 & ---\\\bottomrule
+\end{tabular}\tabnote{Full: the priming effect itself; for leakage, the real $B$. .006 is the smallest corrected $p$-value this test can give. Swaps can overshoot, so shares can exceed 100\%. Items: 26, 100, 68 (classic) and 1000, 141, 544 (natural).}\end{center}
+\begin{itemize}
+\item \textbf{Priming: four of six tests are significantly above random.} Classic DO/PO and 's/of are significantly \emph{below}.
+\item \textbf{Leakage: also significantly above random,} so we cannot say that there is none. But it is small: the extra leakage is 23\% (shift) and 6\% (copying) of what the whole representation adds.
+\item \textbf{A control that is not clean.} If the donor has the \emph{same} structure, priming should not change. For classic primes it instead grows by 8\%, 4\% and 24\%; random subspaces do the same or more (11--13\%, 9--13\% and 31--32\%).
+\end{itemize}
+\concl{Per-layer subspaces explain active/passive priming, and natural priming in all three constructions. They fail on classic DO/PO and genitives. The token analysis below shows where: at the marker words \ex{to} and \ex{of}.}
+
+\input{seeds_perlayer}
+
+\subsection{Is genitive priming only a repeated sentence frame?}
+In the classic genitives, prime and next sentence share a whole frame (\ex{The \ldots\ is blue.}). We keep the words and the genitive, and change only the frame of the prime:
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lccc@{}}\toprule
+\textbf{Prime (of-form)} & \textbf{Full priming} & \textbf{Trained} & \textbf{Random (3 draws)}\\\midrule
+\ex{The hat of the monk is blue.} (same frame) & 7.5 & 2.3 (31\%) & 32--33\%\\
+\ex{The hat of the monk fell down.} & 5.3 & 1.9 (36\%) & 30--33\%\\
+\ex{They saw the hat of the monk.} & 5.0 & 1.8 (36\%) & 31--38\%\\
+\ex{After lunch we talked about the hat of the monk for a while.} & 3.1 & 1.0 (31\%) & 32--38\%\\\bottomrule
+\end{tabular}\tabnote{Log odds, 408 prime--target pairs each.}\end{center}
+\concl{The repeated frame helps to explain why classic genitive priming is so large (it falls from 7.5 to 3.1), but not why our subspace fails: it moves about a third in every frame, no more than random subspaces.}
+
+\subsection{Token analysis: which words carry the effect?}
+For each word of the next sentence: $\log P$ after a prime with the same structure minus $\log P$ after a prime with the other structure.
+\begin{center}\footnotesize\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}llccc|cc@{}}\toprule
+ & & \multicolumn{3}{c|}{\textbf{Classic primes}} & \multicolumn{2}{c}{\textbf{Natural primes (nats)}}\\
+\textbf{Next sentence} & \textbf{Word} & priming (nats) & \textbf{trained} & random (3) & priming & \textbf{trained}\\\midrule
+Passive & \ex{is} & $+0.39$ & \textbf{82\%} & 38--66\% & $-0.06$ & $-0.03$\\
+Passive & participle & $+0.77$ & \textbf{95\%} & 4--51\% & $-0.07$ & $+0.10$\\
+Passive & \ex{by} & $+0.19$ & 32\% & 38--58\% & $\mathbf{+0.11}$ & $\mathbf{+0.13}$\\
+PO & \ex{to} & $+0.69$ & 18\% & 29--45\% & $+0.04$ & $+0.03$\\
+DO & second object (\ex{a}) & $+0.24$ & \textbf{66\%} & 25--28\% & $\mathbf{+0.17}$ & $\mathbf{+0.09}$\\
+'s genitive & \ex{'s} & $+1.24$ & \textbf{59\%} & 24--47\% & $-0.02$ & $-0.04$\\
+of genitive & \ex{of} & $+1.64$ & 3\% & 31--41\% & $\mathbf{+0.23}$ & $\mathbf{+0.18}$\\\bottomrule
+\end{tabular}\tabnote{Classic: \% of the priming at that word that the swap moves; bold: above all three random draws. Natural: bold where priming is reliably above 0.}\end{center}
+\fig{words_classic}{Classic primes. The words are from one example item; bars are means over all items.}
+\fig{words_real}{Natural primes (own scale).}
+\concl{The subspace carries the verb form (\ex{is}, participle), the second object of a DO and \ex{'s}. It misses classic \ex{to} (18\%) and \ex{of} (3\%), two of the most strongly primed words. The lexical penalty does not punish these words directly, because it covers content words only. With natural primes, \ex{of} \emph{is} moved ($+0.18$ of $+0.23$).}
+
+\steering
+
+\section{Overall conclusion}
+\begin{enumerate}
+\item \textbf{H1 is supported, with two limits.} Every layer has a subspace that carries some sentence structure and few content words, most clearly in layers 6--8. It is graded rather than one code per construction, and slightly more lexical than a random subspace.
+\item \textbf{H2 is supported only in part.} The subspace explains active/passive priming and natural priming, but not classic DO/PO and genitives.
+\item \textbf{Comparison with joint training.} The jointly trained subspace has about the same leakage (copying 23\% in both) but is above random in all six priming tests. So the missing part of classic priming can be reached without more copying; layers trained alone do not find it.
+\end{enumerate}
+\textbf{Limits.} (1) $\lambda$ and the rank were chosen after seeing priming results (Section~\ref{sec:choice}). (2) Natural primes of the two structures are different sentences, so they may also differ in topic and style. (3) Only one model was tested.
+
+\clusterappendix
+\end{document}
