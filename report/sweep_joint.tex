@@ -1,0 +1,24 @@
+\subsection{The trade-off: when does more structure mean more copying?}\label{sec:sweep}
+$\lambda$ controls how strongly the lexical effect is punished. We trained the model with eight values and swapped all 12 layers on the held-out sentences. For every step to the next weaker penalty we ask for its \textbf{price}: how much copying of content words comes in per extra unit of structure. \textbf{Above 1, the step brings in more copying than structure.}
+\fig{sweep}{A: both effects for every $\lambda$; bands are 95\% intervals. B: the same as a trade-off; circle: this report. C, D: priming moved beyond the mean of 20 random subspaces. Shaded: price above 1. Dotted line: this report.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}cccc|c|ccc|ccc@{}}\toprule
+ & \multicolumn{3}{c|}{\textbf{\% of really reading $B$}} & \textbf{Price of} & \multicolumn{3}{c|}{\textbf{Natural priming (points)}} & \multicolumn{3}{c}{\textbf{Classic priming (points)}}\\
+$\boldsymbol\lambda$ & structure & content term & copying & \textbf{the step} & ACT/PAS & DO/PO & 's/of & ACT/PAS & DO/PO & 's/of\\\midrule
+10 & 43 & 4 & 4 & -- & 1.2 & 0.7 & 0.4 & 5.9 & 7.3 & 10.6\\
+5 & 50 & 6 & 6 & 0.3 & 1.8 & 1.4 & 0.6 & 6.8 & 8.6 & 12.1\\
+2 & 60 & 11 & 12 & 0.5 & 2.9 & 2.1 & 1.1 & 8.9 & 10.6 & 16.1\\
+1 & 69 & 19 & 17 & 0.6 & 3.0 & 2.6 & 1.5 & 10.2 & 13.1 & 22.1\\
+\textbf{0.5} & \textbf{79} & \textbf{31} & \textbf{23} & \textbf{0.7} & \textbf{3.5} & \textbf{3.0} & \textbf{1.7} & \textbf{15.9} & \textbf{19.7} & \textbf{27.0}\\
+0.25 & 86 & 50 & 33 & 1.3 & 3.5 & 3.4 & 2.0 & 22.5 & 28.3 & 35.2\\
+0.1 & 92 & 66 & 47 & 2.3 & 3.9 & 3.9 & 2.4 & 28.5 & 38.9 & 43.2\\
+0 & 95 & 94 & 89 & 14.6 & 3.9 & 3.2 & 2.3 & 27.7 & 42.0 & 46.5\\
+\midrule Random & 48 & 26 & 17 & -- & 1.1 & 0.8 & 0.7 & 8.7 & 14.6 & 17.8\\\bottomrule
+\end{tabular}\tabnote{Rank 64, seed 42. Bold: this report. Random: mean of 20 subspaces.}\end{center}
+\begin{itemize}
+\item \textbf{There is a line, between $\lambda=0.5$ and $0.25$.} Down to $\lambda=0.5$, every step brings in more structure than copying (price 0.3--0.7). From $0.25$ on, it brings in more copying than structure (1.3, then 2.3, then 14.6).
+\item \textbf{Our setting, $\lambda=0.5$, is the last one before the line.}
+\item \textbf{Without the penalty ($\lambda=0$)} the subspace is almost the whole sentence: 95\% of the structure, but also 89\% of the copying.
+\item \textbf{Priming beyond the line:} natural priming gains less than 1 point in every construction. Classic priming keeps growing (ACT/PAS from 15.9 to 27.7 points), but this extra part comes with many content words, so we cannot call it abstract.
+\item \textbf{Two cautions.} We fixed the rule ``price above 1'' before training the new values of $\lambda$, but after seeing the results of \ifjoint 0.5, 1 and 2\else 1, 3, 5 and 10\fi. And structure cannot exceed 100\%, so the price must rise at some point; the rule shows where, not a sudden change in the model.
+\end{itemize}
+\concl{There is a trade-off with a line. Before it, a weaker penalty buys mostly structure; after it, mostly lexical copying. $\lambda=0.5$ lies just before the line.}

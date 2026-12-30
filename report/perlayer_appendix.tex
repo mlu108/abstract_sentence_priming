@@ -1,0 +1,34 @@
+% Appendix of the joint report: per-layer training, and why the report uses joint training
+\section{Appendix: why joint training? A comparison with per-layer training}\label{sec:perlayer}
+\textbf{The difference.} The data, the loss and the rank are the same (per-layer: $\lambda=3$).
+\begin{itemize}
+\item \textbf{Joint training:} all 12 layers are swapped together and share \emph{one} loss. A layer can leave a part of the work to the others.
+\item \textbf{Per-layer training:} 12 separate trainings. In each, only one layer is swapped, so it has to find the structure alone. We combine the 12 subspaces only for the test.
+\end{itemize}
+\fig{perlayer}{Per-layer and joint training, all 12 layers swapped together. Black lines: 95\% intervals; for random, the range of 20 subspaces.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}llcccccc@{}}\toprule
+ & & \textbf{Random} & \textbf{Per-layer} & \textbf{Per-layer} & \textbf{Joint} & \textbf{Joint $-$ per-layer} & \textbf{$p$}\\
+ & & (mean) & & \textbf{against random} & & [95\% interval] & (corrected)\\\midrule
+\textbf{Natural} & ACT/PAS & 1.1 & 3.8 & above & 3.5 & $-0.3$ [$-0.7$, 0.1] & .48\\
+(points) & DO/PO & 0.8 & 2.5 & above & 3.0 & $+0.5$ [$-0.4$, 1.3] & 1\\
+ & 's/of & 0.7 & 1.7 & above & 1.7 & $+0.0$ [$-0.2$, 0.3] & 1\\\midrule
+\textbf{Classic} & ACT/PAS & 8.7 & 15.2 & above & 15.9 & $+0.7$ [$-0.9$, 2.1] & 1\\
+(points) & DO/PO & 14.6 & 10.7 & \textbf{below} & 19.7 & $\mathbf{+9.0}$ [7.9, 10.0] & \textbf{.002}\\
+ & 's/of & 17.8 & 12.4 & \textbf{below} & 27.0 & $\mathbf{+14.7}$ [12.1, 17.3] & \textbf{.002}\\\midrule
+\textbf{Effects} & Structure & 47.6 & 75.7 & above & 78.8 & $\mathbf{+3.0}$ [2.3, 3.8] & \textbf{.002}\\
+(\%) & Content-word term & 26.2 & 36.2 & above & 30.9 & $\mathbf{-5.3}$ [$-6.1$, $-4.5$] & \textbf{.002}\\
+ & Copying & 17.3 & 22.6 & above & 23.4 & $+0.7$ [$-1.2$, 2.8] & 1\\\bottomrule
+\end{tabular}\tabnote{Above, below: significant against 20 random subspaces ($p\leq.008$, corrected). Last two columns: a direct test on the same items. .002 is the smallest corrected $p$-value it can give.}\end{center}
+\begin{itemize}
+\item \textbf{Per-layer training does not beat random on classic DO/PO and 's/of.} It is even significantly below. It does beat random on all natural primes and on classic ACT/PAS. Two more training seeds show the same pattern.
+\item \textbf{Why we use joint training.} It is the only version that is above random in all six priming tests. It brings in more structure, has a smaller content-word term and copies no more. In no measure is it significantly worse.
+\item \textbf{More copying does not explain the gain.} At a similar level of copying (33\% and 32\%), joint training ($\lambda=0.25$) still moves more classic priming than per-layer training ($\lambda=2$): 22.5, 28.3 and 35.2 against 20.1, 17.8 and 23.9 points.
+\item \textbf{A caution.} Joint training is trained in the way it is tested, with all layers swapped; per-layer training is not. We also chose it after seeing the priming results.
+\end{itemize}
+\textbf{What this may mean for the hypothesis}
+\begin{enumerate}
+\item \textbf{Natural priming does not depend on the training method.} Both versions explain it about equally well. This is the more robust part of the evidence.
+\item \textbf{Structure seems to be spread over layers.} One layer alone already carries a part of it: trained alone, layer 7 brings in 44\% of the structure. But classic DO/PO and 's/of are explained only when the layers learn together. So the mechanism is probably not one place in the network, but several layers that work as a team. The caution above is the other possible explanation.
+\item \textbf{The subspace is not unique.} In layers 1--11, the two versions share only 10--16\% of their space, little more than two random subspaces (8\%). Yet both bring in about the same amount of structure. So we can say that \emph{a} subspace with abstract structure exists, not that we found \emph{the} subspace.
+\end{enumerate}
+\concl{Per-layer training is enough to show that a structural representation exists, but not to explain classic priming. We therefore use joint training. The hypothesis is best read as: an abstract representation \emph{distributed over the layers} explains priming, not a single subspace in a single layer.}

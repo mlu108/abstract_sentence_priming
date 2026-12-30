@@ -30,7 +30,7 @@ print("line between", lines, "random", RN)
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#c2c2c2", "axes.labelcolor": "#555555", "xtick.color": "#555555", "ytick.color": "#555555", "text.color": "#191919", "axes.titlesize": 9.5, "axes.titlelocation": "left", "legend.frameon": False})
 for md, folder, col, chosen in (("sep", "figs_perlayer", "#257de0", 3), ("joint", "figs_joint", "#d9591f", .5)):
     F = C / "report" / folder; F.mkdir(parents=True, exist_ok=True); R = [r for r in rows if r[0] == md]; x = range(len(R)); lab = [f"{r[1]:g}" for r in R]; ch = next(i for i, r in enumerate(R) if r[1] == chosen); cut = next((i for i, r in enumerate(R) if lines[md] and r[1] == lines[md][1]), None)
-    fig, ax = plt.subplots(1, 3, figsize=(10.8, 3.3), constrained_layout=True)
+    fig, ax = plt.subplots(2, 2, figsize=(9.2, 6.4), constrained_layout=True); ax = ax.flat
     def deco(a):
         a.set_xticks(x, lab); a.set_xlabel("λ  (weaker penalty →)"); a.grid(axis="y", color="#ececec", lw=.7); a.set_axisbelow(True); a.axvline(ch, color="#c2c2c2", lw=1, ls=":", zorder=0)
         if cut is not None: a.axvspan(cut - .5, len(R) - .5, color="#f4e3da", zorder=0, lw=0)
@@ -40,8 +40,8 @@ for md, folder, col, chosen in (("sep", "figs_perlayer", "#257de0", 3), ("joint"
     a.set_ylim(0, 100); a.set_ylabel("% of really reading B"); a.set_title("A  The two effects"); a.legend(fontsize=7.5, loc="upper left"); deco(a)
     a = ax[1]; a.plot([r[8] for r in R], [r[2] for r in R], color=col, lw=1.5, marker="o", ms=5); a.scatter([RN["copying"]], [RN["structure"]], marker="x", color="#777777", s=35, label="random subspaces"); a.scatter([R[ch][8]], [R[ch][2]], s=110, facecolor="none", edgecolor="#191919", lw=1.2, zorder=4, label="this report")
     [a.annotate(f"{r[1]:g}", (r[8], r[2]), xytext=(5, -9), textcoords="offset points", fontsize=7.5) for r in R]; a.set_xlabel("copying of content words (%)"); a.set_ylabel("structural effect (%)"); a.set_title("B  The trade-off (numbers: λ)"); a.grid(color="#ececec", lw=.7); a.set_axisbelow(True); a.legend(fontsize=7.5, loc="lower right"); a.set_xlim(0); a.set_ylim(0, 100)
-    a = ax[2]
-    for (s, f), c, t in zip(KEYS[:3], (col, "#3a3a38", "#8f8d86"), ("ACT/PAS", "DO/PO", "'s/of")): j = 13 + KEYS.index((s, f)); a.plot(x, [r[j] - ST[f"{s} {f}"] for r in R], color=c, lw=2, marker="o", ms=4, label=t)
-    a.axhline(0, color="#777777", lw=1, ls="--"); a.set_ylabel("points above random"); a.set_title("C  Classic priming moved, minus random"); a.legend(fontsize=7.5, loc="upper left"); deco(a)
+    for a, src, t in ((ax[2], "real", "C  Natural priming moved, minus random"), (ax[3], "classic", "D  Classic priming moved, minus random (own scale)")):
+        for f, c, lb in zip(("AP", "DP", "GEN"), (col, "#3a3a38", "#8f8d86"), ("ACT/PAS", "DO/PO", "'s/of")): j = 13 + KEYS.index((src, f)); a.plot(x, [r[j] - ST[f"{src} {f}"] for r in R], color=c, lw=2, marker="o", ms=4, label=lb)
+        a.axhline(0, color="#777777", lw=1, ls="--"); a.set_ylabel("points above random"); a.set_title(t); a.legend(fontsize=7.5, loc="upper left"); deco(a)
     for e in ("pdf", "png"): fig.savefig(F / f"sweep.{e}", bbox_inches="tight", dpi=90)
     plt.close(fig)

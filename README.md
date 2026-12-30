@@ -2,10 +2,12 @@
 
 After *The bird is hurt by the boy*, GPT-2 finds another passive sentence more likely, even with different words. We look for a subspace that carries the **structure** of a sentence but not its **content words**, and test whether it explains this priming effect.
 
-- **Joint training** (all 12 layers share one loss, rank 64, λ = 0.5): [report](report/abstract_sentence_report_jointtraining.pdf)
-- **Per-layer training** (every layer trained alone, rank 64, λ = 3): [report](report/abstract_sentence_report_perlayertraining.pdf)
+**[Read the report](report/abstract_sentence_report_jointtraining.pdf)**
 
-This repository has the trained probes, the training code, the training data, and every experiment of the two reports.
+- **Joint training** (all 12 layers share one loss, rank 64, λ = 0.5) is the main model.
+- **Per-layer training** (every layer trained alone, rank 64, λ = 3) is the comparison in Appendix B.
+
+This repository has the trained probes, the training code, the training data, and every experiment of the report.
 
 ## 1. Install
 
@@ -69,13 +71,13 @@ H3_END=2 H3_TAGS=2 H3_CONTENT=1 python code/experiments/train_struct.py --data s
 
 `H3_CONTENT=1` penalises content words only. The loss itself is in `Swaps.run` and `Swaps.words_kl` in [`train_struct.py`](code/experiments/train_struct.py).
 
-## 4. Reproduce the reports
+## 4. Reproduce the report
 
 The results of our runs are in `results/`, so all numbers and figures can be made **without a GPU**:
 
 ```bash
 python code/jobs.py run report            # -> results/numbers/*.txt, report/figs_joint/, report/figs_perlayer/
-cd report && bash build.sh                # the PDFs (needs pdflatex)
+cd report && bash build.sh                # the PDF (needs pdflatex)
 ```
 
 To run an experiment again, start its group. `python code/jobs.py list` shows every command. Run `download_data.sh` first.
@@ -90,15 +92,17 @@ To run an experiment again, start its group. `python code/jobs.py list` shows ev
 | 3.4 Single layers | `layer`; also `joint`, `perlayer` | 1 |
 | 4.1 Priming and leakage against 20 random subspaces | `stats` | 20 |
 | 4.2 Three training seeds | `train_seeds`, then `seeds` | 10 + 5 |
-| 4.3–4.5 Frames, tokens, steering; Appendix: clusters | `joint`, `perlayer` | 12 + 28 |
-| Sweep of λ (results follow; until then the last job of `report` fails) | `train_sweep`, then `sweep` | 21 + 16 |
-| Numbers and figures | `report` (then `generated`, which needs spaCy) | 9 + 2 |
+| 4.3–4.5 Frames, tokens, steering; Appendix A: clusters | `joint`, `perlayer` | 12 + 28 |
+| 3.5 Sweep of λ | `train_sweep`, then `sweep` | 21 + 16 |
+| Appendix B: joint against per-layer training | no new jobs (`stats`, `effects`, `report`) | |
+| Appendix C: effect against steering strength | `curve` (30 minutes each), then `generated` | 4 + 4 |
+| Numbers and figures | `report` (`generated` needs spaCy) | 13 + 2 |
 
 - **Time:** most jobs take 1 to 8 minutes, training jobs 5 to 20. `python code/jobs.py run stats` runs a group one by one; `run stats 3` runs only job 3. On a Slurm cluster use [`slurm_example.sh`](slurm_example.sh).
 - **Order:** `perlayer` before `joint` (they share the steering baselines), and `report` last.
 - **Overwriting:** the groups overwrite the files in `results/`. `git checkout results` brings ours back.
 - **Your probes in every test:** `PROBES=my_probes python code/jobs.py run stats`. Probes that you have not trained are taken from `probes/`.
-- **What to expect:** in a clean copy, retraining the joint probe and layer 7 gave exactly our probes, and the experiments we reran agreed with ours to about three digits. The *sampled* sentences of Section 4.5 are different on another GPU type (ours: A100; rerun: RTX A6000). The conclusions stayed the same, but single percentages moved, e.g. modals 29% instead of 41%. The numbers in the text of the reports are typed in by hand from `results/numbers/`.
+- **What to expect:** in a clean copy, retraining the joint probe and layer 7 gave exactly our probes, and the experiments we reran agreed with ours to about three digits. The *sampled* sentences of Section 4.5 are different on another GPU type (ours: A100; rerun: RTX A6000). The conclusions stayed the same, but single percentages moved, e.g. modals 29% instead of 41%. The numbers in the text of the report are typed in by hand from `results/numbers/`.
 
 To rebuild the training pairs from raw web text (optional; spaCy in its own environment, see `requirements-spacy.txt`):
 
@@ -117,7 +121,7 @@ code/jobs.py              every experiment as a list of commands
 code/experiments/         one script per experiment; files marked "Helper module" are only imported
 data/                     pos_pool.jsonl (sentences grouped by structure), struct_equal.pt (the training pairs)
 results/                  results of our runs; results/numbers/ has the readable summaries
-report/                   the two PDFs with their LaTeX files and figures
+report/                   the PDF with its LaTeX files and figures
 patching_priming_data/    the classic priming sentences
 structural_priming/       small package for loading models and priming sentences
 ```

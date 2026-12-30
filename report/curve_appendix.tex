@@ -1,0 +1,15 @@
+% Appendix: effect against steering strength (plot_curve.py)
+\section{Appendix: steering at every strength}\label{sec:curves}
+We add the direction of each structure with strength 0 to 8. Strength 1 is the size of the mean difference between sentences with this structure and the average sentence.
+\subsection{Effect on what the model writes}
+\fig{curve_gen}{Share of written sentences that have the steered structure (768 per point). Every panel has its own scale.}
+\subsection{Effect on the next sentence}
+Written text is a hard test for rare structures. So we also measure the probability of given test sentences with the structure. We compare the structure's own direction with the 11 other directions.
+\fig{curve_pos}{Advantage of the own direction for sentences with this structure ($\log P$ of the POS, per word). 0 = no better than the other directions.}
+\begin{itemize}
+\item \textbf{Every structure is raised by its own direction,} including DO and PO: the advantage is significantly above 0 for all 12 structures at strengths 2 to 8. Up to strength 4, it is also above all three random subspaces everywhere.
+\item \textbf{DO and PO are there, but hard to see in written text.} At strength 4 their advantage is 0.64 and 0.50 (random 0.25 and 0.07). In written text, DO rises reliably only from strength 6, and PO does not.
+\item \textbf{Most effects grow with strength.} For the passive and 's, the advantage stops growing after strength 4--6, and at strength 8 it is no longer above random.
+\item \textbf{The text stays fairly natural.} Without steering, its $\log P$ per token is $-3.23$; it falls to $-3.42$ at strength 4 and $-3.70$ at strength 8 (random $-3.39$ and $-3.63$).
+\end{itemize}
+\concl{The subspace has a working direction for every structure we tested, including DO and PO. For DO and PO it changes the probability of the structure more clearly than it changes what the model writes.}

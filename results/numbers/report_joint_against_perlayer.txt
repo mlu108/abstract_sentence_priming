@@ -1,0 +1,10 @@
+Classic AP           joint  15.9 per-layer  15.2 diff  +0.7 [-0.9, +2.1] Holm 1.0000
+Natural AP           joint   3.5 per-layer   3.8 diff  -0.3 [-0.7, +0.1] Holm 0.4760
+Classic DP           joint  19.7 per-layer  10.7 diff  +9.0 [+7.9, +10.0] Holm 0.0018
+Natural DP           joint   3.0 per-layer   2.5 diff  +0.5 [-0.4, +1.3] Holm 1.0000
+Classic GEN          joint  27.0 per-layer  12.4 diff +14.7 [+12.1, +17.3] Holm 0.0018
+Natural GEN          joint   1.7 per-layer   1.7 diff  +0.0 [-0.2, +0.3] Holm 1.0000
+Structural effect    joint  78.8 per-layer  75.7 diff  +3.0 [+2.3, +3.8] Holm 0.0018
+Content-word term    joint  30.9 per-layer  36.2 diff  -5.3 [-6.1, -4.5] Holm 0.0018
+Copying              joint  23.4 per-layer  22.6 diff  +0.7 [-1.2, +2.8] Holm 1.0000
+overlap % per layer [73, 12, 10, 11, 11, 11, 12, 13, 14, 14, 15, 16]

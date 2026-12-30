@@ -23,21 +23,22 @@ Swapped alone, no layer of this model brings in more than 21\% of the structure 
 \begin{center}\footnotesize\setlength{\tabcolsep}{2.3pt}\begin{tabular}{@{}llcccccc@{}}\toprule
  & & \textbf{Full} & \textbf{Trained} & \textbf{Random} & \textbf{Trained $-$ random} & \textbf{$p$} & \textbf{Better than}\\
  & & priming & (\% of priming) & (mean) & [95\% interval] & (corrected) & \textbf{random}\\\midrule
-\textbf{Classic} & ACT/PAS & 26.8 & \textbf{15.9 (59\%)} & 8.7 & $+7.2$ [5.4, 9.0] & .006 & 20 of 20\\
-(points) & DO/PO & 42.3 & \textbf{19.7 (47\%)} & 14.6 & $+5.2$ [3.8, 6.6] & .006 & 20 of 20\\
- & 's/of & 47.5 & \textbf{27.0 (57\%)} & 17.8 & $+9.2$ [7.3, 11.2] & .006 & 20 of 20\\\midrule
 \textbf{Natural} & ACT/PAS & 3.6 & \textbf{3.5 (96\%)} & 1.1 & $+2.4$ [1.9, 3.0] & .006 & 20 of 20\\
 (points) & DO/PO & 3.9 & \textbf{3.0 (77\%)} & 0.8 & $+2.2$ [1.3, 3.1] & .006 & 20 of 20\\
  & 's/of & 2.6 & \textbf{1.7 (67\%)} & 0.7 & $+1.1$ [0.8, 1.4] & .006 & 20 of 20\\\midrule
+\textbf{Classic} & ACT/PAS & 26.8 & \textbf{15.9 (59\%)} & 8.7 & $+7.2$ [5.4, 9.0] & .006 & 20 of 20\\
+(points) & DO/PO & 42.3 & \textbf{19.7 (47\%)} & 14.6 & $+5.2$ [3.8, 6.6] & .006 & 20 of 20\\
+ & 's/of & 47.5 & \textbf{27.0 (57\%)} & 17.8 & $+9.2$ [7.3, 11.2] & .006 & 20 of 20\\\midrule
 \textbf{Leakage} & Content-word shift (points) & 24.9 & 15.0 & 13.4 & $+1.7$ [1.5, 1.9] & .006 & ---\\
- & Copying (\%) & 100 & 23.4 & 17.4 & $+6.0$ [3.1, 9.1] & .006 & ---\\\bottomrule
-\end{tabular}\tabnote{Full: the priming effect itself; for leakage, the real $B$. .006 is the smallest corrected $p$-value this test can give. Items: 26, 100, 68 (classic) and 1000, 141, 544 (natural).}\end{center}
+ & Copying (\%) & 100 & 23.4 & 17.3 & $+6.0$ [3.1, 9.1] & .006 & ---\\\bottomrule
+\end{tabular}\tabnote{Full: the priming effect itself; for leakage, the real $B$. .006 is the smallest corrected $p$-value this test can give. Items: 1000, 141, 544 (natural) and 26, 100, 68 (classic).}\end{center}
 \begin{itemize}
-\item \textbf{Priming: significantly above random in all six tests.}
-\item \textbf{Leakage: also significantly above random,} so we cannot say that there is none. But it is small: the extra leakage is 15\% (shift) and 7\% (copying) of what the whole representation adds.
+\item \textbf{Structural effect on priming: significantly above random in all six tests} ($p=.006$), for natural and for classic primes.
+\item \textbf{The two datasets differ, so natural and classic priming should not be compared in size.} The two \emph{natural} primes of a pair are different real sentences (within 3 words of the same length); they differ in topic and style, and rarely resemble the next sentence. The two \emph{classic} primes tell the same event in two forms, with equal token length, and look much like the next sentence. So natural priming is 7 to 18 times weaker (2.6--3.9 against 27--48 points), but closer to normal language use; classic priming is stronger, but may contain more than abstract structure.
+\item \textbf{Lexical effect: also significantly above random} (both measures), so we cannot say that it is the same as random. But it is small: the extra leakage is 15\% (shift) and 7\% (copying) of what the whole representation adds.
 \item \textbf{A control that is not clean.} If the donor has the \emph{same} structure, priming should not change. For classic primes it instead grows by 15\%, 18\% and 33\%. Random subspaces do this too (about 9--13\% for ACT/PAS and DO/PO, 31--32\% for 's/of), so much of it is a side effect of mixing two sentences.
 \end{itemize}
-\concl{The subspace explains about half of classic priming and most of natural priming, in all three constructions, while passing on little content. The other half of classic priming lies outside it.}
+\concl{The subspace explains most of natural priming and about half of classic priming, in all three constructions, while passing on little content. The other half of classic priming lies outside it.}
 
 \input{seeds_joint}
 
@@ -54,20 +55,20 @@ In the classic genitives, prime and next sentence share a whole frame (\ex{The \
 
 \subsection{Token analysis: which words carry the effect?}
 For each word of the next sentence: $\log P$ after a prime with the same structure minus $\log P$ after a prime with the other structure.
-\begin{center}\footnotesize\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}llccc|cc@{}}\toprule
- & & \multicolumn{3}{c|}{\textbf{Classic primes}} & \multicolumn{2}{c}{\textbf{Natural primes (nats)}}\\
-\textbf{Next sentence} & \textbf{Word} & priming (nats) & \textbf{trained} & random (3) & priming & \textbf{trained}\\\midrule
-Passive & \ex{is} & $+0.39$ & \textbf{89\%} & 38--66\% & $-0.06$ & $-0.03$\\
-Passive & participle & $+0.77$ & \textbf{67\%} & 4--51\% & $-0.07$ & $+0.10$\\
-Passive & \ex{by} & $+0.19$ & 40\% & 38--58\% & $\mathbf{+0.11}$ & $\mathbf{+0.09}$\\
-PO & \ex{to} & $+0.69$ & \textbf{51\%} & 29--45\% & $+0.04$ & $+0.06$\\
-DO & second object (\ex{a}) & $+0.24$ & \textbf{78\%} & 25--28\% & $\mathbf{+0.17}$ & $\mathbf{+0.10}$\\
-'s genitive & \ex{'s} & $+1.24$ & \textbf{97\%} & 24--47\% & $-0.02$ & $-0.01$\\
-of genitive & \ex{of} & $+1.64$ & \textbf{53\%} & 31--41\% & $\mathbf{+0.23}$ & $\mathbf{+0.19}$\\\bottomrule
-\end{tabular}\tabnote{Classic: \% of the priming at that word that the swap moves; bold: above all three random draws. Natural: bold where priming is reliably above 0.}\end{center}
-\fig{words_classic}{Classic primes. The words are from one example item; bars are means over all items.}
-\fig{words_real}{Natural primes (own scale).}
-\concl{The subspace acts where the structure is decided: at \ex{is} and the participle, at \ex{to}, at the second object of a DO, and at \ex{'s} and \ex{of}. Only \ex{by} is not above random. For natural primes, it moves most of the priming at the three words that are reliably primed.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}llcc|ccc@{}}\toprule
+ & & \multicolumn{2}{c|}{\textbf{Natural primes (nats)}} & \multicolumn{3}{c}{\textbf{Classic primes}}\\
+\textbf{Next sentence} & \textbf{Word} & priming & \textbf{trained} & priming (nats) & \textbf{trained} & random (3)\\\midrule
+Passive & \ex{is} & $-0.06$ & $-0.03$ & $+0.39$ & \textbf{89\%} & 38--66\%\\
+Passive & participle & $-0.07$ & $+0.10$ & $+0.77$ & \textbf{67\%} & 4--51\%\\
+Passive & \ex{by} & $\mathbf{+0.11}$ & $\mathbf{+0.09}$ & $+0.19$ & 40\% & 38--58\%\\
+PO & \ex{to} & $+0.04$ & $+0.06$ & $+0.69$ & \textbf{51\%} & 29--45\%\\
+DO & second object (\ex{a}) & $\mathbf{+0.17}$ & $\mathbf{+0.10}$ & $+0.24$ & \textbf{78\%} & 25--28\%\\
+'s genitive & \ex{'s} & $-0.02$ & $-0.01$ & $+1.24$ & \textbf{97\%} & 24--47\%\\
+of genitive & \ex{of} & $\mathbf{+0.23}$ & $\mathbf{+0.19}$ & $+1.64$ & \textbf{53\%} & 31--41\%\\\bottomrule
+\end{tabular}\tabnote{Natural: bold where priming is reliably above 0. Classic: \% of the priming at that word that the swap moves; bold: above all three random draws.}\end{center}
+\fig{words_real}{Natural primes. The words are from one example item; bars are means over all items.}
+\fig{words_classic}{Classic primes (own scale).}
+\concl{For natural primes, the subspace moves most of the priming at the three words that are reliably primed. For classic primes, it acts where the structure is decided: at \ex{is} and the participle, at \ex{to}, at the second object of a DO, and at \ex{'s} and \ex{of}. Only \ex{by} is not above random.}
 
 \steering
 
@@ -75,9 +76,11 @@ of genitive & \ex{of} & $+1.64$ & \textbf{53\%} & 31--41\% & $\mathbf{+0.23}$ & 
 \begin{enumerate}
 \item \textbf{Step 1 is supported, with two limits.} Natural text is enough to find a subspace that carries the structure of a sentence and few of its content words. It is slightly more lexical than a random subspace.
 \item \textbf{Step 2 is supported for real sentences, partly for the classic ones.} All six tests are above 20 random subspaces, but about half of classic priming lies outside the subspace.
-\item \textbf{Step 3 is supported for the passive, not for DO/PO.} The subspace carries broad syntax, not one code per construction.
+\item \textbf{Step 3 is supported for the passive, only weakly for DO/PO.} Steering raises the probability of DO and PO, but the swap does not bring in DO specifically (Section~\ref{sec:spec}). The subspace carries broad syntax, not one code per construction.
 \end{enumerate}
 \textbf{Limits.} (1) $\lambda$ and the rank were chosen after seeing priming results (Section~\ref{sec:choice}). (2) Natural primes of the two structures are different sentences, so they may also differ in topic and style. (3) Only one model was tested.
 
 \clusterappendix
+\input{perlayer_appendix}
+\IfFileExists{curve_appendix.tex}{\input{curve_appendix}}{}
 \end{document}

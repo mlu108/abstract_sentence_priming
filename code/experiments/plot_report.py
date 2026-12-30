@@ -35,7 +35,7 @@ def bars(a, G, fmt, t, yl):
                 s = [float(r["mean"]) for r in X if r["measure"] == g and r["setup"].startswith(ST)]; top = max([top, *s]); a.scatter([u - .07, u + .07], s, s=13, facecolor="white", edgecolor="#191919", lw=.8, zorder=4, label="Two more training seeds" if i == 0 else None)
             a.annotate(fmt.format(v[0]), (u, top), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=7)
     a.set_title(t); a.set_ylabel(yl); a.grid(axis="y", color="#ececec", lw=.7, zorder=0); a.set_axisbelow(True); a.tick_params(length=0)
-bars(ax[0], ["classic AP", "classic DP", "classic GEN"], "{:.1f}", "A  Classic priming moved", "percentage points"); bars(ax[1], ["real AP", "real DP", "real GEN"], "{:.1f}", "B  Natural priming moved (own scale)", "percentage points"); [a.set_xticks(range(3), ["ACT/PAS", "DO/PO", "'s/of"]) for a in ax[:2]]
+bars(ax[0], ["real AP", "real DP", "real GEN"], "{:.1f}", "A  Natural priming moved", "percentage points"); bars(ax[1], ["classic AP", "classic DP", "classic GEN"], "{:.1f}", "B  Classic priming moved (own scale)", "percentage points"); [a.set_xticks(range(3), ["ACT/PAS", "DO/PO", "'s/of"]) for a in ax[:2]]
 bars(ax[2], ["shift"], "{:.1f}", "C  Content-word shift", "points per word"); bars(ax[3], ["copy"], "{:.0f}", "D  Copying", "% of really reading B"); [(a.set_xticks([]), a.set_xlim(-.55, .55)) for a in ax[2:]]
 fig.legend(*ax[0].get_legend_handles_labels(), loc="outside upper center", ncol=4, fontsize=8.5); done(fig, "main")
 

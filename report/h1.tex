@@ -12,6 +12,18 @@ We swap 1024 pairs from documents that were never used in training\ifjoint\else,
 \item \textbf{Lexical effect: small, but not zero.} Copying of $B$'s content words is 23\% (random 17\%, whole representation 99\%). The content-word shift is \ifjoint 15.0\else 16.0\fi{} points per word (random 13.4, whole representation 24.7).
 \item \textbf{The words can still be read} from the subspace: a classifier finds the right word in \ifjoint 92\else 90\fi\% of cases. They are present, but the swap passes on few of them.
 \end{itemize}
+\textbf{Is this different from random?} We compare the trained subspace with 20 random subspaces:
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}llccccc@{}}\toprule
+ & & \textbf{Trained} & \textbf{Random} & \textbf{Trained $-$ random} & \textbf{$p$} & \textbf{Way from random to}\\
+ & & (\%) & (mean, \%) & [95\% interval] & (corrected) & \textbf{the whole representation}\\\midrule
+\textbf{Structural} & POS expected after $B$ & \ifjoint 78.8\else 75.7\fi & 47.6 & \ifjoint $+31.2$ [30.1, 32.2]\else $+28.1$ [26.9, 29.3]\fi & .001 & \textbf{\ifjoint 60\else 54\fi\%}\\\midrule
+\textbf{Lexical} & Content-word term & \ifjoint 30.9\else 36.2\fi & 26.2 & \ifjoint $+4.7$ [3.9, 5.6]\else $+10.0$ [8.8, 11.2]\fi & .001 & \ifjoint 7\else 14\fi\%\\
+ & Copying & \ifjoint 23.4\else 22.6\fi & 17.3 & \ifjoint $+6.0$ [3.1, 9.1]\else $+5.3$ [1.7, 8.8]\fi & \ifjoint .001\else .003\fi & \ifjoint 7\else 6\fi\%\\\bottomrule
+\end{tabular}\tabnote{Last column: 0\% = like a random subspace, 100\% = like the whole representation. .001 is the smallest corrected $p$-value this test can give.}\end{center}
+\begin{itemize}
+\item \textbf{The structural effect is significantly larger than random,} and the difference is large.
+\item \textbf{The lexical effect is significantly larger than random, too.} So we cannot say that it equals random. But the difference is small: the subspace goes \ifjoint 60\else 54\fi\% of the way to the whole representation in structure, and only \ifjoint 7\else 6--14\fi\% in content words.
+\end{itemize}
 \textbf{Which words are passed on?} We look at words of $B$ that are not in $A$, and ask how much of the real $B$'s effect on them the swap produces:
 \begin{center}\small\begin{tabular}{@{}lccc@{}}\toprule
  & \textbf{Content words} & \textbf{Function words} (\ex{the}, \ex{is}, \ldots) & \textbf{Markers} (\ex{of}, \ex{to}, \ex{by}, \ex{'s})\\\midrule

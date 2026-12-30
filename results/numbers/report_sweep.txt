@@ -1,0 +1,17 @@
+sep    lambda 30.0  structure  40.3 [39, 42]  lexical   3.5  copying   3.8 [3, 5]  price -  priming 0.0 4.4 2.4 0.5 0.8 -0.1
+sep    lambda 10.0  structure  57.2 [56, 59]  lexical  10.8  copying   8.2 [6, 10]  price 0.26 (P>1: 0.00)  priming 4.8 6.5 2.4 1.9 1.8 0.5
+sep    lambda 5.0   structure  67.5 [66, 69]  lexical  21.7  copying  14.3 [11, 17]  price 0.60 (P>1: 0.00)  priming 10.2 8.4 4.8 3.0 2.3 1.1
+sep    lambda 3.0   structure  75.7 [74, 77]  lexical  36.2  copying  22.6 [19, 26]  price 1.01 (P>1: 0.52)  priming 15.2 10.7 12.4 3.8 2.5 1.7
+sep    lambda 2.0   structure  81.2 [80, 82]  lexical  50.3  copying  31.8 [28, 36]  price 1.68 (P>1: 1.00)  priming 20.1 17.8 23.9 4.0 2.5 2.2
+sep    lambda 1.0   structure  86.9 [86, 88]  lexical  70.3  copying  45.9 [42, 50]  price 2.47 (P>1: 1.00)  priming 21.5 25.8 34.0 3.8 2.9 2.4
+sep    lambda 0.3   structure  92.3 [92, 93]  lexical  87.2  copying  63.2 [59, 67]  price 3.17 (P>1: 1.00)  priming 23.0 41.5 48.9 3.7 3.2 2.7
+sep    lambda 0.0   structure  94.1 [94, 95]  lexical  94.4  copying  68.9 [65, 73]  price 3.30 (P>1: 1.00)  priming 23.1 44.4 49.6 3.6 3.0 2.5
+joint  lambda 10.0  structure  42.7 [41, 44]  lexical   4.0  copying   4.0 [3, 5]  price -  priming 5.9 7.3 10.6 1.2 0.7 0.4
+joint  lambda 5.0   structure  49.9 [48, 51]  lexical   5.9  copying   6.3 [5, 8]  price 0.32 (P>1: 0.00)  priming 6.8 8.6 12.1 1.8 1.4 0.6
+joint  lambda 2.0   structure  60.1 [59, 62]  lexical  10.9  copying  11.7 [9, 14]  price 0.53 (P>1: 0.00)  priming 8.9 10.6 16.1 2.9 2.1 1.1
+joint  lambda 1.0   structure  69.2 [68, 71]  lexical  19.0  copying  16.8 [14, 19]  price 0.56 (P>1: 0.00)  priming 10.2 13.1 22.1 3.0 2.6 1.5
+joint  lambda 0.5   structure  78.8 [78, 80]  lexical  30.9  copying  23.4 [20, 26]  price 0.68 (P>1: 0.00)  priming 15.9 19.7 27.0 3.5 3.0 1.7
+joint  lambda 0.25  structure  86.4 [85, 87]  lexical  49.9  copying  33.1 [30, 37]  price 1.28 (P>1: 1.00)  priming 22.5 28.3 35.2 3.5 3.4 2.0
+joint  lambda 0.1   structure  92.3 [92, 93]  lexical  66.3  copying  46.8 [43, 50]  price 2.32 (P>1: 1.00)  priming 28.5 38.9 43.2 3.9 3.9 2.4
+joint  lambda 0.0   structure  95.2 [95, 96]  lexical  93.5  copying  89.3 [86, 92]  price 14.62 (P>1: 1.00)  priming 27.7 42.0 46.5 3.9 3.2 2.3
+line between {'sep': (5.0, 3.0), 'joint': (0.5, 0.25)} random {'structure': 47.58894820672926, 'lexical': 26.193808175465325, 'copying': 17.34831379126498}
