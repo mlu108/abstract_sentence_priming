@@ -1,0 +1,857 @@
+construction,table,condition,subspace,percent,lo,hi
+ACT/PAS,"donor effect, part",all,trained s42,66.6,57.6,77.0
+ACT/PAS,"donor effect, part",all,random 21,32.3,24.3,40.3
+ACT/PAS,"donor effect, part",all,random 22,44.1,38.4,51.3
+ACT/PAS,"donor effect, part",all,random 23,43.9,37.0,51.4
+ACT/PAS,"donor effect, part",all,whole,115.2,97.5,134.0
+ACT/PAS,"donor effect, part",only_marker,trained s42,17.6,12.7,23.2
+ACT/PAS,"donor effect, part",only_marker,random 21,3.3,-1.9,8.1
+ACT/PAS,"donor effect, part",only_marker,random 22,17.7,14.5,21.4
+ACT/PAS,"donor effect, part",only_marker,random 23,8.1,5.3,11.3
+ACT/PAS,"donor effect, part",only_marker,whole,72.9,63.8,82.0
+ACT/PAS,"donor effect, part",only_verb,trained s42,20.8,14.5,27.4
+ACT/PAS,"donor effect, part",only_verb,random 21,8.4,3.7,13.1
+ACT/PAS,"donor effect, part",only_verb,random 22,9.7,6.0,13.7
+ACT/PAS,"donor effect, part",only_verb,random 23,11.9,7.6,16.8
+ACT/PAS,"donor effect, part",only_verb,whole,45.1,33.6,58.2
+ACT/PAS,"donor effect, part",only_rest,trained s42,0.7,-4.8,5.3
+ACT/PAS,"donor effect, part",only_rest,random 21,0.5,-4.7,5.1
+ACT/PAS,"donor effect, part",only_rest,random 22,3.0,-1.4,7.5
+ACT/PAS,"donor effect, part",only_rest,random 23,7.4,3.6,11.1
+ACT/PAS,"donor effect, part",only_rest,whole,21.6,14.6,28.7
+ACT/PAS,"donor effect, part",only_period,trained s42,8.1,5.5,10.3
+ACT/PAS,"donor effect, part",only_period,random 21,2.2,0.9,3.5
+ACT/PAS,"donor effect, part",only_period,random 22,1.4,-0.1,3.0
+ACT/PAS,"donor effect, part",only_period,random 23,3.8,2.3,5.2
+ACT/PAS,"donor effect, part",only_period,whole,17.7,13.0,22.3
+ACT/PAS,"donor effect, part",drop_marker,trained s42,31.2,24.8,38.7
+ACT/PAS,"donor effect, part",drop_marker,random 21,12.8,6.7,18.7
+ACT/PAS,"donor effect, part",drop_marker,random 22,15.7,10.7,21.3
+ACT/PAS,"donor effect, part",drop_marker,random 23,22.6,17.8,28.1
+ACT/PAS,"donor effect, part",drop_marker,whole,73.6,62.8,85.7
+ACT/PAS,"donor effect, part",no_marker_verb,trained s42,10.2,4.2,15.2
+ACT/PAS,"donor effect, part",no_marker_verb,random 21,3.2,-2.2,7.5
+ACT/PAS,"donor effect, part",no_marker_verb,random 22,4.4,0.3,8.7
+ACT/PAS,"donor effect, part",no_marker_verb,random 23,10.8,6.7,14.7
+ACT/PAS,"donor effect, part",no_marker_verb,whole,35.2,26.6,43.1
+ACT/PAS,"donor effect, part",shuffle,trained s42,52.5,43.3,62.4
+ACT/PAS,"donor effect, part",shuffle,random 21,15.9,9.4,22.6
+ACT/PAS,"donor effect, part",shuffle,random 22,28.6,23.6,34.6
+ACT/PAS,"donor effect, part",shuffle,random 23,28.5,23.3,34.3
+ACT/PAS,"donor effect, part",shuffle,whole,115.2,97.5,134.0
+ACT/PAS,"donor effect, part",mean,trained s42,28.2,22.5,34.7
+ACT/PAS,"donor effect, part",mean,random 21,-1.0,-6.5,4.4
+ACT/PAS,"donor effect, part",mean,random 22,19.6,15.4,24.7
+ACT/PAS,"donor effect, part",mean,random 23,11.6,7.0,16.0
+ACT/PAS,"donor effect, part",mean,whole,24.9,12.2,37.3
+ACT/PAS,"donor effect, part",shift+1,trained s42,58.3,48.0,71.3
+ACT/PAS,"donor effect, part",shift+1,random 21,16.2,8.6,23.7
+ACT/PAS,"donor effect, part",shift+1,random 22,30.8,24.0,39.0
+ACT/PAS,"donor effect, part",shift+1,random 23,30.2,22.1,37.9
+ACT/PAS,"donor effect, part",shift+1,whole,93.9,78.5,110.4
+ACT/PAS,"donor effect, part",shift-1,trained s42,74.9,60.6,92.6
+ACT/PAS,"donor effect, part",shift-1,random 21,23.2,13.0,33.9
+ACT/PAS,"donor effect, part",shift-1,random 22,48.5,39.2,60.0
+ACT/PAS,"donor effect, part",shift-1,random 23,30.2,24.2,37.4
+ACT/PAS,"donor effect, part",shift-1,whole,92.8,74.9,111.0
+ACT/PAS,part,all,trained s42,59.2,53.9,64.9
+ACT/PAS,part,all,random 21,26.7,20.6,32.2
+ACT/PAS,part,all,random 22,38.2,34.4,42.2
+ACT/PAS,part,all,random 23,37.3,33.1,41.4
+ACT/PAS,part,all,whole,107.6,98.8,117.0
+ACT/PAS,part,only_marker,trained s42,19.9,15.3,25.1
+ACT/PAS,part,only_marker,random 21,4.6,-0.3,9.0
+ACT/PAS,part,only_marker,random 22,18.5,15.3,21.8
+ACT/PAS,part,only_marker,random 23,9.8,7.3,12.8
+ACT/PAS,part,only_marker,whole,71.4,63.0,79.8
+ACT/PAS,part,only_verb,trained s42,14.9,9.4,20.2
+ACT/PAS,part,only_verb,random 21,3.0,-0.4,6.5
+ACT/PAS,part,only_verb,random 22,3.0,-0.5,6.1
+ACT/PAS,part,only_verb,random 23,3.1,-0.7,6.5
+ACT/PAS,part,only_verb,whole,41.8,33.9,50.1
+ACT/PAS,part,only_rest,trained s42,1.4,-4.5,6.6
+ACT/PAS,part,only_rest,random 21,0.4,-5.3,6.0
+ACT/PAS,part,only_rest,random 22,3.9,-1.5,9.5
+ACT/PAS,part,only_rest,random 23,7.3,3.0,11.8
+ACT/PAS,part,only_rest,whole,19.6,12.8,25.7
+ACT/PAS,part,only_period,trained s42,7.5,5.9,9.1
+ACT/PAS,part,only_period,random 21,1.3,0.0,2.7
+ACT/PAS,part,only_period,random 22,0.4,-0.9,1.8
+ACT/PAS,part,only_period,random 23,3.4,2.2,4.6
+ACT/PAS,part,only_period,whole,13.3,9.5,17.3
+ACT/PAS,part,drop_marker,trained s42,23.1,16.5,29.4
+ACT/PAS,part,drop_marker,random 21,6.3,0.7,11.8
+ACT/PAS,part,drop_marker,random 22,8.7,2.7,14.7
+ACT/PAS,part,drop_marker,random 23,14.4,8.7,19.8
+ACT/PAS,part,drop_marker,whole,67.6,61.5,73.3
+ACT/PAS,part,no_marker_verb,trained s42,9.6,4.2,14.7
+ACT/PAS,part,no_marker_verb,random 21,2.3,-3.3,7.6
+ACT/PAS,part,no_marker_verb,random 22,4.8,-0.6,10.1
+ACT/PAS,part,no_marker_verb,random 23,10.8,6.4,15.0
+ACT/PAS,part,no_marker_verb,whole,32.5,26.2,38.1
+ACT/PAS,part,shuffle,trained s42,59.3,54.6,64.0
+ACT/PAS,part,shuffle,random 21,26.7,20.3,32.2
+ACT/PAS,part,shuffle,random 22,38.3,33.9,42.7
+ACT/PAS,part,shuffle,random 23,38.8,35.2,42.3
+ACT/PAS,part,shuffle,whole,107.6,98.8,117.0
+ACT/PAS,part,mean,trained s42,33.1,29.1,37.5
+ACT/PAS,part,mean,random 21,8.9,4.3,13.5
+ACT/PAS,part,mean,random 22,24.8,20.4,29.5
+ACT/PAS,part,mean,random 23,20.3,16.1,24.6
+ACT/PAS,part,mean,whole,62.5,56.1,68.7
+ACT/PAS,part,shift+1,trained s42,61.9,57.1,67.2
+ACT/PAS,part,shift+1,random 21,23.0,16.7,28.5
+ACT/PAS,part,shift+1,random 22,43.5,40.2,46.5
+ACT/PAS,part,shift+1,random 23,36.1,31.3,40.6
+ACT/PAS,part,shift+1,whole,96.9,89.3,105.2
+ACT/PAS,part,shift-1,trained s42,67.2,58.2,77.4
+ACT/PAS,part,shift-1,random 21,23.0,17.0,29.0
+ACT/PAS,part,shift-1,random 22,40.9,35.8,46.1
+ACT/PAS,part,shift-1,random 23,31.4,26.4,36.0
+ACT/PAS,part,shift-1,whole,96.4,87.4,105.5
+ACT/PAS,same-structure control,all,trained s42,14.8,3.9,26.9
+ACT/PAS,same-structure control,all,random 21,11.1,0.6,22.1
+ACT/PAS,same-structure control,all,random 22,11.8,1.5,23.2
+ACT/PAS,same-structure control,all,random 23,13.1,2.5,24.9
+ACT/PAS,same-structure control,all,whole,15.2,-2.5,34.0
+ACT/PAS,same-structure control,only_marker,trained s42,-4.5,-8.0,-1.3
+ACT/PAS,same-structure control,only_marker,random 21,-2.6,-5.9,0.7
+ACT/PAS,same-structure control,only_marker,random 22,-1.4,-4.0,1.6
+ACT/PAS,same-structure control,only_marker,random 23,-3.4,-6.1,-1.1
+ACT/PAS,same-structure control,only_marker,whole,3.1,-4.8,12.5
+ACT/PAS,same-structure control,only_verb,trained s42,11.7,5.4,20.1
+ACT/PAS,same-structure control,only_verb,random 21,10.8,4.1,18.7
+ACT/PAS,same-structure control,only_verb,random 22,13.4,6.9,21.2
+ACT/PAS,same-structure control,only_verb,random 23,17.6,10.7,27.0
+ACT/PAS,same-structure control,only_verb,whole,6.6,-10.4,26.3
+ACT/PAS,same-structure control,only_rest,trained s42,-1.4,-9.0,5.9
+ACT/PAS,same-structure control,only_rest,random 21,0.3,-8.2,8.4
+ACT/PAS,same-structure control,only_rest,random 22,-1.8,-8.1,4.4
+ACT/PAS,same-structure control,only_rest,random 23,0.1,-7.1,7.8
+ACT/PAS,same-structure control,only_rest,whole,4.1,-6.9,15.8
+ACT/PAS,same-structure control,only_period,trained s42,1.2,-2.0,4.1
+ACT/PAS,same-structure control,only_period,random 21,1.7,0.4,2.9
+ACT/PAS,same-structure control,only_period,random 22,2.0,0.6,3.4
+ACT/PAS,same-structure control,only_period,random 23,0.8,-0.5,2.1
+ACT/PAS,same-structure control,only_period,whole,8.7,3.7,13.7
+ACT/PAS,same-structure control,drop_marker,trained s42,16.1,5.8,28.0
+ACT/PAS,same-structure control,drop_marker,random 21,13.1,3.0,23.4
+ACT/PAS,same-structure control,drop_marker,random 22,13.9,5.0,23.8
+ACT/PAS,same-structure control,drop_marker,random 23,16.4,5.4,29.0
+ACT/PAS,same-structure control,drop_marker,whole,12.0,-3.5,29.0
+ACT/PAS,same-structure control,no_marker_verb,trained s42,1.1,-8.2,9.9
+ACT/PAS,same-structure control,no_marker_verb,random 21,1.8,-6.7,9.9
+ACT/PAS,same-structure control,no_marker_verb,random 22,-0.8,-6.9,5.6
+ACT/PAS,same-structure control,no_marker_verb,random 23,-0.0,-7.5,7.8
+ACT/PAS,same-structure control,no_marker_verb,whole,5.4,-5.3,16.9
+ACT/PAS,same-structure control,shuffle,trained s42,-13.6,-27.4,2.1
+ACT/PAS,same-structure control,shuffle,random 21,-21.5,-34.4,-9.7
+ACT/PAS,same-structure control,shuffle,random 22,-19.5,-31.5,-6.0
+ACT/PAS,same-structure control,shuffle,random 23,-20.6,-31.7,-9.1
+ACT/PAS,same-structure control,shuffle,whole,15.2,-2.5,34.0
+ACT/PAS,same-structure control,mean,trained s42,-9.7,-18.7,0.7
+ACT/PAS,same-structure control,mean,random 21,-19.9,-29.6,-10.8
+ACT/PAS,same-structure control,mean,random 22,-10.4,-21.3,0.8
+ACT/PAS,same-structure control,mean,random 23,-17.4,-27.2,-7.4
+ACT/PAS,same-structure control,mean,whole,-75.1,-87.8,-62.7
+ACT/PAS,same-structure control,shift+1,trained s42,-7.2,-22.3,12.1
+ACT/PAS,same-structure control,shift+1,random 21,-13.6,-23.9,-2.5
+ACT/PAS,same-structure control,shift+1,random 22,-25.4,-37.6,-10.9
+ACT/PAS,same-structure control,shift+1,random 23,-11.8,-24.5,0.7
+ACT/PAS,same-structure control,shift+1,whole,-6.1,-21.5,10.4
+ACT/PAS,same-structure control,shift-1,trained s42,15.5,-0.7,35.8
+ACT/PAS,same-structure control,shift-1,random 21,0.4,-14.0,16.3
+ACT/PAS,same-structure control,shift-1,random 22,15.3,-0.8,32.5
+ACT/PAS,same-structure control,shift-1,random 23,-2.2,-12.5,9.3
+ACT/PAS,same-structure control,shift-1,whole,-7.2,-25.1,11.0
+ACT/PAS,"donor effect, one token from end",0,trained s42,8.1,5.5,10.3
+ACT/PAS,"donor effect, one token from end",0,random 21,2.2,0.9,3.5
+ACT/PAS,"donor effect, one token from end",0,random 22,1.4,-0.1,3.0
+ACT/PAS,"donor effect, one token from end",0,random 23,3.8,2.3,5.2
+ACT/PAS,"donor effect, one token from end",0,whole,17.7,13.0,22.3
+ACT/PAS,"donor effect, one token from end",1,trained s42,0.4,-3.9,4.3
+ACT/PAS,"donor effect, one token from end",1,random 21,0.2,-4.2,4.0
+ACT/PAS,"donor effect, one token from end",1,random 22,-4.6,-9.9,0.3
+ACT/PAS,"donor effect, one token from end",1,random 23,4.1,-0.5,7.9
+ACT/PAS,"donor effect, one token from end",1,whole,9.8,1.2,17.8
+ACT/PAS,"donor effect, one token from end",2,trained s42,0.6,-1.2,2.5
+ACT/PAS,"donor effect, one token from end",2,random 21,-1.8,-3.8,0.1
+ACT/PAS,"donor effect, one token from end",2,random 22,4.8,2.8,6.8
+ACT/PAS,"donor effect, one token from end",2,random 23,1.2,-0.3,2.6
+ACT/PAS,"donor effect, one token from end",2,whole,15.0,11.1,19.3
+ACT/PAS,"donor effect, one token from end",3,trained s42,2.0,-0.3,4.6
+ACT/PAS,"donor effect, one token from end",3,random 21,-1.8,-4.5,0.8
+ACT/PAS,"donor effect, one token from end",3,random 22,9.4,7.1,11.7
+ACT/PAS,"donor effect, one token from end",3,random 23,-0.3,-2.0,1.3
+ACT/PAS,"donor effect, one token from end",3,whole,25.5,17.9,33.4
+ACT/PAS,"donor effect, one token from end",4,trained s42,15.5,9.6,21.8
+ACT/PAS,"donor effect, one token from end",4,random 21,5.2,1.0,9.8
+ACT/PAS,"donor effect, one token from end",4,random 22,6.8,3.1,11.1
+ACT/PAS,"donor effect, one token from end",4,random 23,7.6,3.9,12.1
+ACT/PAS,"donor effect, one token from end",4,whole,38.0,28.4,49.9
+ACT/PAS,"donor effect, one token from end",5,trained s42,18.5,13.5,25.3
+ACT/PAS,"donor effect, one token from end",5,random 21,6.4,2.0,11.0
+ACT/PAS,"donor effect, one token from end",5,random 22,10.4,6.9,14.3
+ACT/PAS,"donor effect, one token from end",5,random 23,10.8,7.6,14.6
+ACT/PAS,"donor effect, one token from end",5,whole,51.3,39.6,65.1
+ACT/PAS,"donor effect, one token from end",6,trained s42,0.9,-2.6,4.3
+ACT/PAS,"donor effect, one token from end",6,random 21,3.8,0.3,7.2
+ACT/PAS,"donor effect, one token from end",6,random 22,5.4,2.0,8.9
+ACT/PAS,"donor effect, one token from end",6,random 23,5.2,2.5,8.3
+ACT/PAS,"donor effect, one token from end",6,whole,13.1,4.8,20.9
+ACT/PAS,"one token, from end",0,trained s42,7.5,5.9,9.1
+ACT/PAS,"one token, from end",0,random 21,1.3,0.0,2.7
+ACT/PAS,"one token, from end",0,random 22,0.4,-0.9,1.8
+ACT/PAS,"one token, from end",0,random 23,3.4,2.2,4.6
+ACT/PAS,"one token, from end",0,whole,13.3,9.5,17.3
+ACT/PAS,"one token, from end",1,trained s42,-3.6,-7.9,0.5
+ACT/PAS,"one token, from end",1,random 21,-2.9,-7.2,1.0
+ACT/PAS,"one token, from end",1,random 22,-7.7,-12.7,-2.5
+ACT/PAS,"one token, from end",1,random 23,-0.5,-6.0,4.1
+ACT/PAS,"one token, from end",1,whole,3.4,-4.6,10.6
+ACT/PAS,"one token, from end",2,trained s42,-0.4,-2.5,1.6
+ACT/PAS,"one token, from end",2,random 21,-1.9,-3.9,-0.0
+ACT/PAS,"one token, from end",2,random 22,3.7,1.7,5.7
+ACT/PAS,"one token, from end",2,random 23,0.9,-0.9,2.6
+ACT/PAS,"one token, from end",2,whole,15.3,11.6,19.1
+ACT/PAS,"one token, from end",3,trained s42,2.3,0.4,4.4
+ACT/PAS,"one token, from end",3,random 21,-2.2,-4.8,0.2
+ACT/PAS,"one token, from end",3,random 22,8.4,6.7,10.2
+ACT/PAS,"one token, from end",3,random 23,-0.5,-1.9,0.8
+ACT/PAS,"one token, from end",3,whole,22.3,16.3,28.1
+ACT/PAS,"one token, from end",4,trained s42,12.5,7.9,17.2
+ACT/PAS,"one token, from end",4,random 21,2.3,-1.1,5.7
+ACT/PAS,"one token, from end",4,random 22,2.2,-1.6,6.1
+ACT/PAS,"one token, from end",4,random 23,1.7,-1.7,4.7
+ACT/PAS,"one token, from end",4,whole,36.0,27.8,44.8
+ACT/PAS,"one token, from end",5,trained s42,17.2,12.3,24.0
+ACT/PAS,"one token, from end",5,random 21,5.9,1.5,10.3
+ACT/PAS,"one token, from end",5,random 22,9.4,6.4,12.7
+ACT/PAS,"one token, from end",5,random 23,8.9,6.0,12.3
+ACT/PAS,"one token, from end",5,whole,50.3,40.8,61.9
+ACT/PAS,"one token, from end",6,trained s42,4.0,1.0,6.9
+ACT/PAS,"one token, from end",6,random 21,4.0,0.6,7.4
+ACT/PAS,"one token, from end",6,random 22,6.5,3.0,9.8
+ACT/PAS,"one token, from end",6,random 23,7.0,3.9,10.4
+ACT/PAS,"one token, from end",6,whole,16.3,9.0,23.3
+ACT/PAS,last tokens,1,trained s42,7.5,5.9,9.1
+ACT/PAS,last tokens,1,random 21,1.3,0.0,2.7
+ACT/PAS,last tokens,1,whole,13.3,9.5,17.3
+ACT/PAS,last tokens,2,trained s42,4.6,0.1,9.0
+ACT/PAS,last tokens,2,random 21,-1.1,-5.4,2.6
+ACT/PAS,last tokens,2,whole,16.7,8.7,23.8
+ACT/PAS,last tokens,3,trained s42,4.5,-1.3,9.5
+ACT/PAS,last tokens,3,random 21,-2.1,-7.1,2.3
+ACT/PAS,last tokens,3,whole,22.8,14.0,30.5
+ACT/PAS,last tokens,4,trained s42,7.5,0.9,13.2
+ACT/PAS,last tokens,4,random 21,-2.8,-8.8,2.4
+ACT/PAS,last tokens,4,whole,34.3,25.3,42.9
+ACT/PAS,last tokens,5,trained s42,23.9,17.4,30.7
+ACT/PAS,last tokens,5,random 21,5.4,0.1,10.3
+ACT/PAS,last tokens,5,whole,67.1,59.9,75.4
+ACT/PAS,last tokens,6,trained s42,47.4,40.5,54.6
+ACT/PAS,last tokens,6,random 21,17.5,12.5,21.9
+ACT/PAS,last tokens,6,whole,98.1,90.5,107.2
+ACT/PAS,last tokens,7,trained s42,61.3,52.5,70.2
+ACT/PAS,last tokens,7,random 21,27.6,19.6,35.2
+ACT/PAS,last tokens,7,whole,110.2,101.4,120.0
+ACT/PAS,first tokens,1,trained s42,1.0,-1.4,3.5
+ACT/PAS,first tokens,1,random 21,1.4,-1.2,4.2
+ACT/PAS,first tokens,1,whole,7.7,1.7,14.2
+ACT/PAS,first tokens,2,trained s42,10.9,8.0,14.0
+ACT/PAS,first tokens,2,random 21,6.7,2.7,10.6
+ACT/PAS,first tokens,2,whole,35.9,27.4,45.5
+ACT/PAS,first tokens,3,trained s42,34.1,28.2,41.0
+ACT/PAS,first tokens,3,random 21,14.4,9.0,19.5
+ACT/PAS,first tokens,3,whole,74.2,61.3,88.8
+ACT/PAS,first tokens,4,trained s42,50.5,42.7,60.3
+ACT/PAS,first tokens,4,random 21,20.5,14.7,26.4
+ACT/PAS,first tokens,4,whole,92.8,82.9,104.0
+ACT/PAS,first tokens,5,trained s42,57.2,48.9,66.4
+ACT/PAS,first tokens,5,random 21,23.8,17.0,30.5
+ACT/PAS,first tokens,5,whole,96.6,85.0,109.1
+ACT/PAS,first tokens,6,trained s42,53.5,46.9,61.1
+ACT/PAS,first tokens,6,random 21,23.7,17.4,30.2
+ACT/PAS,first tokens,6,whole,104.8,95.2,115.7
+ACT/PAS,first tokens,7,trained s42,55.8,50.0,62.6
+ACT/PAS,first tokens,7,random 21,25.1,19.1,30.9
+ACT/PAS,first tokens,7,whole,106.1,96.7,116.6
+ACT/PAS,first tokens,8,trained s42,65.0,56.9,73.4
+ACT/PAS,first tokens,8,random 21,31.1,23.4,38.0
+ACT/PAS,first tokens,8,whole,111.5,102.3,120.7
+DO/PO,"donor effect, part",all,trained s42,59.9,55.1,65.1
+DO/PO,"donor effect, part",all,random 21,36.1,32.4,39.9
+DO/PO,"donor effect, part",all,random 22,49.9,45.4,54.8
+DO/PO,"donor effect, part",all,random 23,33.9,29.9,37.6
+DO/PO,"donor effect, part",all,whole,126.2,115.4,139.5
+DO/PO,"donor effect, part",only_marker,trained s42,12.3,10.6,14.1
+DO/PO,"donor effect, part",only_marker,random 21,7.8,6.6,9.1
+DO/PO,"donor effect, part",only_marker,random 22,17.0,15.1,19.0
+DO/PO,"donor effect, part",only_marker,random 23,8.8,7.3,10.2
+DO/PO,"donor effect, part",only_marker,whole,69.1,64.6,74.0
+DO/PO,"donor effect, part",only_verb,trained s42,0.4,0.1,0.8
+DO/PO,"donor effect, part",only_verb,random 21,0.1,-0.1,0.3
+DO/PO,"donor effect, part",only_verb,random 22,0.0,-0.1,0.2
+DO/PO,"donor effect, part",only_verb,random 23,0.1,-0.0,0.2
+DO/PO,"donor effect, part",only_verb,whole,1.3,0.4,2.5
+DO/PO,"donor effect, part",only_rest,trained s42,29.1,25.4,32.8
+DO/PO,"donor effect, part",only_rest,random 21,22.0,18.6,25.4
+DO/PO,"donor effect, part",only_rest,random 22,26.4,23.0,30.0
+DO/PO,"donor effect, part",only_rest,random 23,21.8,18.2,25.3
+DO/PO,"donor effect, part",only_rest,whole,104.2,94.8,114.7
+DO/PO,"donor effect, part",only_period,trained s42,1.7,1.2,2.2
+DO/PO,"donor effect, part",only_period,random 21,-1.4,-1.9,-1.0
+DO/PO,"donor effect, part",only_period,random 22,0.7,0.2,1.2
+DO/PO,"donor effect, part",only_period,random 23,-1.8,-2.2,-1.4
+DO/PO,"donor effect, part",only_period,whole,9.7,7.9,11.8
+DO/PO,"donor effect, part",drop_marker,trained s42,33.1,29.3,36.9
+DO/PO,"donor effect, part",drop_marker,random 21,22.8,19.2,26.4
+DO/PO,"donor effect, part",drop_marker,random 22,29.2,25.6,33.1
+DO/PO,"donor effect, part",drop_marker,random 23,21.4,17.9,25.0
+DO/PO,"donor effect, part",drop_marker,whole,106.9,97.1,118.2
+DO/PO,"donor effect, part",no_marker_verb,trained s42,32.3,28.8,35.9
+DO/PO,"donor effect, part",no_marker_verb,random 21,21.9,18.4,25.5
+DO/PO,"donor effect, part",no_marker_verb,random 22,27.9,24.5,31.4
+DO/PO,"donor effect, part",no_marker_verb,random 23,20.4,16.9,24.0
+DO/PO,"donor effect, part",no_marker_verb,whole,104.9,95.7,115.6
+DO/PO,"donor effect, part",shuffle,trained s42,23.5,20.0,27.3
+DO/PO,"donor effect, part",shuffle,random 21,14.1,11.3,17.1
+DO/PO,"donor effect, part",shuffle,random 22,22.7,19.5,26.4
+DO/PO,"donor effect, part",shuffle,random 23,9.4,6.3,12.4
+DO/PO,"donor effect, part",shuffle,whole,126.2,115.4,139.5
+DO/PO,"donor effect, part",mean,trained s42,6.7,5.4,8.0
+DO/PO,"donor effect, part",mean,random 21,8.1,6.7,9.4
+DO/PO,"donor effect, part",mean,random 22,13.1,11.2,15.1
+DO/PO,"donor effect, part",mean,random 23,2.3,0.9,3.6
+DO/PO,"donor effect, part",mean,whole,22.8,19.3,26.6
+DO/PO,"donor effect, part",shift+1,trained s42,34.1,31.1,37.3
+DO/PO,"donor effect, part",shift+1,random 21,20.8,17.7,24.0
+DO/PO,"donor effect, part",shift+1,random 22,35.0,31.0,39.3
+DO/PO,"donor effect, part",shift+1,random 23,13.1,10.2,15.9
+DO/PO,"donor effect, part",shift+1,whole,120.7,110.0,133.4
+DO/PO,"donor effect, part",shift-1,trained s42,72.5,66.1,79.2
+DO/PO,"donor effect, part",shift-1,random 21,20.8,17.7,24.2
+DO/PO,"donor effect, part",shift-1,random 22,45.7,41.3,50.3
+DO/PO,"donor effect, part",shift-1,random 23,30.7,27.1,34.4
+DO/PO,"donor effect, part",shift-1,whole,124.0,111.9,136.6
+DO/PO,part,all,trained s42,47.5,45.2,49.9
+DO/PO,part,all,random 21,28.6,26.4,30.8
+DO/PO,part,all,random 22,43.4,40.7,46.0
+DO/PO,part,all,random 23,28.1,25.7,30.3
+DO/PO,part,all,whole,113.1,107.7,119.8
+DO/PO,part,only_marker,trained s42,12.0,10.3,13.7
+DO/PO,part,only_marker,random 21,8.3,7.3,9.3
+DO/PO,part,only_marker,random 22,17.6,15.7,19.5
+DO/PO,part,only_marker,random 23,9.2,8.1,10.5
+DO/PO,part,only_marker,whole,66.3,62.4,70.3
+DO/PO,part,only_verb,trained s42,-4.0,-5.8,-2.4
+DO/PO,part,only_verb,random 21,-4.0,-5.5,-2.6
+DO/PO,part,only_verb,random 22,-3.2,-4.6,-2.0
+DO/PO,part,only_verb,random 23,-2.4,-3.7,-1.1
+DO/PO,part,only_verb,whole,-8.2,-13.2,-3.9
+DO/PO,part,only_rest,trained s42,21.0,18.3,23.5
+DO/PO,part,only_rest,random 21,16.8,14.3,19.1
+DO/PO,part,only_rest,random 22,21.1,18.4,23.7
+DO/PO,part,only_rest,random 23,17.2,14.7,19.5
+DO/PO,part,only_rest,whole,94.3,89.8,99.4
+DO/PO,part,only_period,trained s42,1.3,0.7,1.9
+DO/PO,part,only_period,random 21,-1.7,-2.1,-1.3
+DO/PO,part,only_period,random 22,0.8,0.3,1.2
+DO/PO,part,only_period,random 23,-2.1,-2.5,-1.7
+DO/PO,part,only_period,whole,8.7,7.2,10.4
+DO/PO,part,drop_marker,trained s42,20.7,17.7,23.5
+DO/PO,part,drop_marker,random 21,14.5,11.5,17.3
+DO/PO,part,drop_marker,random 22,21.8,19.0,24.4
+DO/PO,part,drop_marker,random 23,15.1,12.5,17.6
+DO/PO,part,drop_marker,whole,94.9,90.4,100.0
+DO/PO,part,no_marker_verb,trained s42,24.0,21.6,26.3
+DO/PO,part,no_marker_verb,random 21,16.7,14.2,19.1
+DO/PO,part,no_marker_verb,random 22,22.7,20.2,25.2
+DO/PO,part,no_marker_verb,random 23,15.9,13.4,18.2
+DO/PO,part,no_marker_verb,whole,95.2,90.8,100.2
+DO/PO,part,shuffle,trained s42,47.8,45.3,50.1
+DO/PO,part,shuffle,random 21,34.6,32.1,36.9
+DO/PO,part,shuffle,random 22,41.3,38.7,43.9
+DO/PO,part,shuffle,random 23,29.9,27.6,32.2
+DO/PO,part,shuffle,whole,113.1,107.7,119.8
+DO/PO,part,mean,trained s42,18.8,16.5,21.0
+DO/PO,part,mean,random 21,20.7,18.8,22.6
+DO/PO,part,mean,random 22,21.4,19.2,23.6
+DO/PO,part,mean,random 23,15.2,12.9,17.6
+DO/PO,part,mean,whole,61.4,59.7,63.3
+DO/PO,part,shift+1,trained s42,47.1,45.3,48.8
+DO/PO,part,shift+1,random 21,28.3,25.8,30.7
+DO/PO,part,shift+1,random 22,43.0,40.8,45.4
+DO/PO,part,shift+1,random 23,28.8,26.4,31.1
+DO/PO,part,shift+1,whole,110.3,105.0,116.7
+DO/PO,part,shift-1,trained s42,71.3,68.1,74.6
+DO/PO,part,shift-1,random 21,41.0,39.0,42.7
+DO/PO,part,shift-1,random 22,47.7,45.5,49.9
+DO/PO,part,shift-1,random 23,37.4,35.1,39.7
+DO/PO,part,shift-1,whole,112.0,106.0,118.3
+DO/PO,same-structure control,all,trained s42,24.7,16.5,34.3
+DO/PO,same-structure control,all,random 21,14.9,7.2,22.9
+DO/PO,same-structure control,all,random 22,13.0,5.7,20.6
+DO/PO,same-structure control,all,random 23,11.6,4.3,18.6
+DO/PO,same-structure control,all,whole,26.2,15.4,39.5
+DO/PO,same-structure control,only_marker,trained s42,0.7,-0.8,2.2
+DO/PO,same-structure control,only_marker,random 21,-0.8,-2.5,0.6
+DO/PO,same-structure control,only_marker,random 22,-1.2,-2.8,0.3
+DO/PO,same-structure control,only_marker,random 23,-0.9,-2.7,0.7
+DO/PO,same-structure control,only_marker,whole,5.8,2.7,9.1
+DO/PO,same-structure control,only_verb,trained s42,8.9,5.4,12.5
+DO/PO,same-structure control,only_verb,random 21,8.3,5.3,11.3
+DO/PO,same-structure control,only_verb,random 22,6.5,4.0,9.2
+DO/PO,same-structure control,only_verb,random 23,5.0,2.4,7.4
+DO/PO,same-structure control,only_verb,whole,19.2,10.1,28.8
+DO/PO,same-structure control,only_rest,trained s42,16.2,9.9,22.7
+DO/PO,same-structure control,only_rest,random 21,10.4,4.0,16.8
+DO/PO,same-structure control,only_rest,random 22,10.6,4.3,17.0
+DO/PO,same-structure control,only_rest,random 23,9.2,3.1,15.1
+DO/PO,same-structure control,only_rest,whole,19.8,9.2,31.5
+DO/PO,same-structure control,only_period,trained s42,0.7,-0.0,1.4
+DO/PO,same-structure control,only_period,random 21,0.5,0.0,1.0
+DO/PO,same-structure control,only_period,random 22,-0.1,-0.6,0.4
+DO/PO,same-structure control,only_period,random 23,0.6,0.1,1.1
+DO/PO,same-structure control,only_period,whole,2.1,0.2,4.0
+DO/PO,same-structure control,drop_marker,trained s42,24.7,16.6,34.0
+DO/PO,same-structure control,drop_marker,random 21,16.5,8.9,24.3
+DO/PO,same-structure control,drop_marker,random 22,14.9,7.5,22.6
+DO/PO,same-structure control,drop_marker,random 23,12.6,5.7,19.3
+DO/PO,same-structure control,drop_marker,whole,24.0,12.8,37.3
+DO/PO,same-structure control,no_marker_verb,trained s42,16.5,10.3,23.0
+DO/PO,same-structure control,no_marker_verb,random 21,10.4,3.9,16.9
+DO/PO,same-structure control,no_marker_verb,random 22,10.4,3.9,16.9
+DO/PO,same-structure control,no_marker_verb,random 23,9.1,2.8,15.0
+DO/PO,same-structure control,no_marker_verb,whole,19.4,8.9,31.1
+DO/PO,same-structure control,shuffle,trained s42,-48.5,-55.0,-41.5
+DO/PO,same-structure control,shuffle,random 21,-40.9,-46.7,-34.9
+DO/PO,same-structure control,shuffle,random 22,-37.2,-42.4,-31.7
+DO/PO,same-structure control,shuffle,random 23,-41.1,-46.6,-35.3
+DO/PO,same-structure control,shuffle,whole,26.2,15.4,39.5
+DO/PO,same-structure control,mean,trained s42,-24.1,-29.4,-19.1
+DO/PO,same-structure control,mean,random 21,-25.4,-29.7,-21.1
+DO/PO,same-structure control,mean,random 22,-16.7,-20.8,-12.3
+DO/PO,same-structure control,mean,random 23,-25.8,-30.4,-21.6
+DO/PO,same-structure control,mean,whole,-77.2,-80.7,-73.4
+DO/PO,same-structure control,shift+1,trained s42,-25.9,-31.7,-20.1
+DO/PO,same-structure control,shift+1,random 21,-15.0,-22.0,-7.7
+DO/PO,same-structure control,shift+1,random 22,-16.0,-23.1,-9.2
+DO/PO,same-structure control,shift+1,random 23,-31.3,-36.8,-25.8
+DO/PO,same-structure control,shift+1,whole,20.7,10.0,33.4
+DO/PO,same-structure control,shift-1,trained s42,2.4,-5.4,10.6
+DO/PO,same-structure control,shift-1,random 21,-40.3,-46.1,-34.0
+DO/PO,same-structure control,shift-1,random 22,-4.0,-11.0,3.3
+DO/PO,same-structure control,shift-1,random 23,-13.4,-20.3,-6.0
+DO/PO,same-structure control,shift-1,whole,24.0,11.9,36.6
+DO/PO,"donor effect, one token from end",0,trained s42,1.7,1.2,2.2
+DO/PO,"donor effect, one token from end",0,random 21,-1.4,-1.9,-1.0
+DO/PO,"donor effect, one token from end",0,random 22,0.7,0.2,1.2
+DO/PO,"donor effect, one token from end",0,random 23,-1.8,-2.2,-1.4
+DO/PO,"donor effect, one token from end",0,whole,9.7,7.9,11.8
+DO/PO,"donor effect, one token from end",1,trained s42,1.7,-1.0,4.1
+DO/PO,"donor effect, one token from end",1,random 21,-4.7,-8.4,-1.5
+DO/PO,"donor effect, one token from end",1,random 22,-2.4,-5.7,0.6
+DO/PO,"donor effect, one token from end",1,random 23,-5.1,-8.5,-2.0
+DO/PO,"donor effect, one token from end",1,whole,10.1,4.2,16.1
+DO/PO,"donor effect, one token from end",2,trained s42,-0.5,-1.5,0.4
+DO/PO,"donor effect, one token from end",2,random 21,1.4,0.6,2.1
+DO/PO,"donor effect, one token from end",2,random 22,1.3,0.4,2.2
+DO/PO,"donor effect, one token from end",2,random 23,-0.0,-0.8,0.9
+DO/PO,"donor effect, one token from end",2,whole,10.3,7.8,12.8
+DO/PO,"donor effect, one token from end",3,trained s42,11.6,9.9,13.4
+DO/PO,"donor effect, one token from end",3,random 21,8.6,7.5,9.8
+DO/PO,"donor effect, one token from end",3,random 22,17.6,15.8,19.6
+DO/PO,"donor effect, one token from end",3,random 23,9.2,8.0,10.5
+DO/PO,"donor effect, one token from end",3,whole,65.1,59.5,70.8
+DO/PO,"donor effect, one token from end",4,trained s42,11.1,7.5,14.9
+DO/PO,"donor effect, one token from end",4,random 21,12.2,8.3,16.6
+DO/PO,"donor effect, one token from end",4,random 22,16.3,12.4,20.5
+DO/PO,"donor effect, one token from end",4,random 23,14.3,10.1,18.7
+DO/PO,"donor effect, one token from end",4,whole,57.5,51.1,64.9
+DO/PO,"donor effect, one token from end",5,trained s42,7.1,5.6,8.8
+DO/PO,"donor effect, one token from end",5,random 21,4.7,3.3,6.2
+DO/PO,"donor effect, one token from end",5,random 22,6.2,4.5,8.0
+DO/PO,"donor effect, one token from end",5,random 23,5.6,4.0,7.2
+DO/PO,"donor effect, one token from end",5,whole,26.0,21.4,31.2
+DO/PO,"donor effect, one token from end",6,trained s42,4.8,3.9,5.8
+DO/PO,"donor effect, one token from end",6,random 21,2.5,1.8,3.2
+DO/PO,"donor effect, one token from end",6,random 22,3.1,2.4,3.8
+DO/PO,"donor effect, one token from end",6,random 23,3.5,2.8,4.2
+DO/PO,"donor effect, one token from end",6,whole,22.2,18.6,26.1
+DO/PO,"donor effect, one token from end",7,trained s42,0.8,0.4,1.3
+DO/PO,"donor effect, one token from end",7,random 21,0.4,0.1,0.7
+DO/PO,"donor effect, one token from end",7,random 22,0.3,0.1,0.7
+DO/PO,"donor effect, one token from end",7,random 23,0.6,0.3,0.9
+DO/PO,"donor effect, one token from end",7,whole,4.7,2.5,7.2
+DO/PO,"one token, from end",0,trained s42,1.3,0.7,1.9
+DO/PO,"one token, from end",0,random 21,-1.7,-2.1,-1.3
+DO/PO,"one token, from end",0,random 22,0.8,0.3,1.2
+DO/PO,"one token, from end",0,random 23,-2.1,-2.5,-1.7
+DO/PO,"one token, from end",0,whole,8.7,7.2,10.4
+DO/PO,"one token, from end",1,trained s42,-4.0,-6.8,-1.4
+DO/PO,"one token, from end",1,random 21,-8.5,-12.0,-5.3
+DO/PO,"one token, from end",1,random 22,-7.6,-10.7,-4.7
+DO/PO,"one token, from end",1,random 23,-9.7,-13.1,-6.5
+DO/PO,"one token, from end",1,whole,11.8,7.0,16.5
+DO/PO,"one token, from end",2,trained s42,-1.0,-1.9,-0.1
+DO/PO,"one token, from end",2,random 21,0.8,-0.0,1.5
+DO/PO,"one token, from end",2,random 22,0.8,-0.1,1.8
+DO/PO,"one token, from end",2,random 23,-0.8,-1.6,0.0
+DO/PO,"one token, from end",2,whole,9.8,7.7,12.0
+DO/PO,"one token, from end",3,trained s42,9.7,8.2,11.2
+DO/PO,"one token, from end",3,random 21,7.4,6.4,8.5
+DO/PO,"one token, from end",3,random 22,16.7,15.0,18.4
+DO/PO,"one token, from end",3,random 23,8.0,6.9,9.2
+DO/PO,"one token, from end",3,whole,60.9,56.5,65.5
+DO/PO,"one token, from end",4,trained s42,12.6,9.3,15.7
+DO/PO,"one token, from end",4,random 21,13.4,9.7,17.1
+DO/PO,"one token, from end",4,random 22,18.7,15.3,22.0
+DO/PO,"one token, from end",4,random 23,17.0,13.3,20.6
+DO/PO,"one token, from end",4,whole,50.1,45.3,55.2
+DO/PO,"one token, from end",5,trained s42,6.3,4.9,8.0
+DO/PO,"one token, from end",5,random 21,4.4,3.1,6.0
+DO/PO,"one token, from end",5,random 22,6.5,5.1,8.2
+DO/PO,"one token, from end",5,random 23,5.5,4.1,7.1
+DO/PO,"one token, from end",5,whole,21.4,17.7,25.5
+DO/PO,"one token, from end",6,trained s42,2.6,1.2,3.8
+DO/PO,"one token, from end",6,random 21,0.4,-0.6,1.4
+DO/PO,"one token, from end",6,random 22,1.3,0.1,2.3
+DO/PO,"one token, from end",6,random 23,1.9,1.0,2.8
+DO/PO,"one token, from end",6,whole,14.7,10.6,18.7
+DO/PO,"one token, from end",7,trained s42,-1.6,-3.1,0.0
+DO/PO,"one token, from end",7,random 21,-1.8,-3.1,-0.6
+DO/PO,"one token, from end",7,random 22,-1.5,-2.8,-0.1
+DO/PO,"one token, from end",7,random 23,-0.2,-1.4,1.1
+DO/PO,"one token, from end",7,whole,-1.9,-5.4,1.4
+DO/PO,last tokens,1,trained s42,1.3,0.7,1.9
+DO/PO,last tokens,1,random 21,-1.7,-2.1,-1.3
+DO/PO,last tokens,1,whole,8.7,7.2,10.4
+DO/PO,last tokens,2,trained s42,-1.7,-4.6,0.9
+DO/PO,last tokens,2,random 21,-8.8,-12.2,-5.6
+DO/PO,last tokens,2,whole,18.0,12.9,22.8
+DO/PO,last tokens,3,trained s42,-0.6,-3.6,2.2
+DO/PO,last tokens,3,random 21,-6.1,-9.6,-2.7
+DO/PO,last tokens,3,whole,29.9,24.7,35.0
+DO/PO,last tokens,4,trained s42,13.2,9.9,16.3
+DO/PO,last tokens,4,random 21,2.7,-0.7,6.0
+DO/PO,last tokens,4,whole,66.8,61.5,72.1
+DO/PO,last tokens,5,trained s42,30.3,27.4,33.2
+DO/PO,last tokens,5,random 21,16.5,14.3,18.8
+DO/PO,last tokens,5,whole,89.4,85.0,94.2
+DO/PO,last tokens,6,trained s42,40.2,37.8,42.7
+DO/PO,last tokens,6,random 21,25.1,23.1,27.0
+DO/PO,last tokens,6,whole,103.4,98.9,108.5
+DO/PO,last tokens,7,trained s42,47.5,45.2,49.7
+DO/PO,last tokens,7,random 21,28.9,26.9,30.7
+DO/PO,last tokens,7,whole,111.3,106.2,117.4
+DO/PO,last tokens,8,trained s42,46.2,43.1,49.5
+DO/PO,last tokens,8,random 21,28.9,25.7,32.2
+DO/PO,last tokens,8,whole,112.1,105.4,120.3
+DO/PO,first tokens,1,trained s42,0.6,-0.7,1.9
+DO/PO,first tokens,1,random 21,1.1,-0.2,2.5
+DO/PO,first tokens,1,whole,-0.1,-2.2,2.0
+DO/PO,first tokens,2,trained s42,-3.4,-5.6,-1.3
+DO/PO,first tokens,2,random 21,-2.7,-4.6,-0.9
+DO/PO,first tokens,2,whole,-9.7,-14.5,-5.2
+DO/PO,first tokens,3,trained s42,3.8,1.5,6.1
+DO/PO,first tokens,3,random 21,2.2,0.3,4.0
+DO/PO,first tokens,3,whole,26.7,22.8,30.7
+DO/PO,first tokens,4,trained s42,16.4,13.1,19.9
+DO/PO,first tokens,4,random 21,13.7,10.2,17.2
+DO/PO,first tokens,4,whole,62.0,56.2,68.3
+DO/PO,first tokens,5,trained s42,32.1,27.7,36.4
+DO/PO,first tokens,5,random 21,27.8,23.2,32.5
+DO/PO,first tokens,5,whole,94.3,87.4,101.0
+DO/PO,first tokens,6,trained s42,45.9,41.8,50.0
+DO/PO,first tokens,6,random 21,36.1,31.4,40.7
+DO/PO,first tokens,6,whole,113.4,107.4,120.0
+DO/PO,first tokens,7,trained s42,46.7,43.4,50.0
+DO/PO,first tokens,7,random 21,33.9,30.4,37.4
+DO/PO,first tokens,7,whole,115.8,109.5,122.9
+DO/PO,first tokens,8,trained s42,45.6,43.2,48.0
+DO/PO,first tokens,8,random 21,29.7,27.4,31.9
+DO/PO,first tokens,8,whole,113.5,107.7,120.2
+DO/PO,first tokens,9,trained s42,44.2,40.9,47.7
+DO/PO,first tokens,9,random 21,28.2,25.0,31.5
+DO/PO,first tokens,9,whole,112.4,105.5,120.7
+'s/of,"donor effect, part",all,trained s42,71.9,66.5,78.6
+'s/of,"donor effect, part",all,random 21,51.1,46.0,57.0
+'s/of,"donor effect, part",all,random 22,50.9,45.5,56.8
+'s/of,"donor effect, part",all,random 23,52.7,48.1,58.2
+'s/of,"donor effect, part",all,whole,107.2,94.8,121.2
+'s/of,"donor effect, part",only_marker,trained s42,21.1,18.1,24.6
+'s/of,"donor effect, part",only_marker,random 21,17.3,14.9,20.1
+'s/of,"donor effect, part",only_marker,random 22,17.3,14.8,19.9
+'s/of,"donor effect, part",only_marker,random 23,12.8,10.9,15.2
+'s/of,"donor effect, part",only_marker,whole,58.9,53.6,65.6
+'s/of,"donor effect, part",only_verb,trained s42,nan,nan,nan
+'s/of,"donor effect, part",only_verb,random 21,nan,nan,nan
+'s/of,"donor effect, part",only_verb,random 22,nan,nan,nan
+'s/of,"donor effect, part",only_verb,random 23,nan,nan,nan
+'s/of,"donor effect, part",only_verb,whole,nan,nan,nan
+'s/of,"donor effect, part",only_rest,trained s42,42.6,37.7,48.3
+'s/of,"donor effect, part",only_rest,random 21,28.2,23.9,33.4
+'s/of,"donor effect, part",only_rest,random 22,27.6,23.2,32.4
+'s/of,"donor effect, part",only_rest,random 23,29.3,25.1,34.2
+'s/of,"donor effect, part",only_rest,whole,66.0,57.8,75.0
+'s/of,"donor effect, part",only_period,trained s42,0.6,0.4,0.8
+'s/of,"donor effect, part",only_period,random 21,0.2,0.1,0.4
+'s/of,"donor effect, part",only_period,random 22,0.6,0.4,0.8
+'s/of,"donor effect, part",only_period,random 23,0.6,0.5,0.8
+'s/of,"donor effect, part",only_period,whole,2.6,2.0,3.2
+'s/of,"donor effect, part",drop_marker,trained s42,43.1,38.3,48.8
+'s/of,"donor effect, part",drop_marker,random 21,28.6,24.2,33.8
+'s/of,"donor effect, part",drop_marker,random 22,28.2,23.7,33.1
+'s/of,"donor effect, part",drop_marker,random 23,29.8,25.4,34.8
+'s/of,"donor effect, part",drop_marker,whole,67.0,58.8,76.1
+'s/of,"donor effect, part",no_marker_verb,trained s42,43.1,38.3,48.8
+'s/of,"donor effect, part",no_marker_verb,random 21,28.6,24.2,33.8
+'s/of,"donor effect, part",no_marker_verb,random 22,28.2,23.7,33.1
+'s/of,"donor effect, part",no_marker_verb,random 23,29.8,25.4,34.8
+'s/of,"donor effect, part",no_marker_verb,whole,67.0,58.8,76.1
+'s/of,"donor effect, part",shuffle,trained s42,21.1,17.7,24.6
+'s/of,"donor effect, part",shuffle,random 21,18.6,15.5,21.8
+'s/of,"donor effect, part",shuffle,random 22,18.1,14.9,21.4
+'s/of,"donor effect, part",shuffle,random 23,19.8,16.7,23.1
+'s/of,"donor effect, part",shuffle,whole,107.2,94.8,121.2
+'s/of,"donor effect, part",mean,trained s42,19.0,16.7,21.9
+'s/of,"donor effect, part",mean,random 21,16.0,14.4,18.0
+'s/of,"donor effect, part",mean,random 22,11.0,9.2,13.0
+'s/of,"donor effect, part",mean,random 23,15.9,14.4,17.6
+'s/of,"donor effect, part",mean,whole,7.6,5.4,10.2
+'s/of,"donor effect, part",shift+1,trained s42,28.5,24.8,32.3
+'s/of,"donor effect, part",shift+1,random 21,26.4,23.7,29.4
+'s/of,"donor effect, part",shift+1,random 22,20.7,17.8,23.9
+'s/of,"donor effect, part",shift+1,random 23,31.3,27.9,35.6
+'s/of,"donor effect, part",shift+1,whole,97.0,85.9,109.6
+'s/of,"donor effect, part",shift-1,trained s42,35.1,29.9,40.5
+'s/of,"donor effect, part",shift-1,random 21,27.2,23.0,32.2
+'s/of,"donor effect, part",shift-1,random 22,38.5,34.1,43.3
+'s/of,"donor effect, part",shift-1,random 23,35.0,30.5,39.9
+'s/of,"donor effect, part",shift-1,whole,119.2,105.5,135.8
+'s/of,part,all,trained s42,56.7,54.7,58.9
+'s/of,part,all,random 21,37.7,35.1,40.2
+'s/of,part,all,random 22,36.0,32.8,39.1
+'s/of,part,all,random 23,38.8,36.5,41.1
+'s/of,part,all,whole,103.6,97.4,110.6
+'s/of,part,only_marker,trained s42,18.9,15.9,22.3
+'s/of,part,only_marker,random 21,15.4,13.2,17.9
+'s/of,part,only_marker,random 22,14.7,12.6,17.0
+'s/of,part,only_marker,random 23,11.0,9.3,12.9
+'s/of,part,only_marker,whole,54.2,50.8,57.7
+'s/of,part,only_verb,trained s42,nan,nan,nan
+'s/of,part,only_verb,random 21,nan,nan,nan
+'s/of,part,only_verb,random 22,nan,nan,nan
+'s/of,part,only_verb,random 23,nan,nan,nan
+'s/of,part,only_verb,whole,nan,nan,nan
+'s/of,part,only_rest,trained s42,28.3,24.3,32.2
+'s/of,part,only_rest,random 21,15.6,11.6,19.6
+'s/of,part,only_rest,random 22,14.1,9.5,18.4
+'s/of,part,only_rest,random 23,15.6,11.2,19.6
+'s/of,part,only_rest,whole,62.4,59.8,65.2
+'s/of,part,only_period,trained s42,0.6,0.3,1.0
+'s/of,part,only_period,random 21,0.1,-0.1,0.4
+'s/of,part,only_period,random 22,0.7,0.4,1.1
+'s/of,part,only_period,random 23,0.9,0.6,1.3
+'s/of,part,only_period,whole,2.7,1.7,3.7
+'s/of,part,drop_marker,trained s42,29.0,25.0,32.8
+'s/of,part,drop_marker,random 21,15.9,11.9,19.9
+'s/of,part,drop_marker,random 22,14.8,10.1,19.2
+'s/of,part,drop_marker,random 23,16.1,11.6,20.1
+'s/of,part,drop_marker,whole,63.4,60.7,66.3
+'s/of,part,no_marker_verb,trained s42,29.0,25.0,32.8
+'s/of,part,no_marker_verb,random 21,15.9,11.9,19.9
+'s/of,part,no_marker_verb,random 22,14.8,10.1,19.2
+'s/of,part,no_marker_verb,random 23,16.1,11.6,20.1
+'s/of,part,no_marker_verb,whole,63.4,60.7,66.3
+'s/of,part,shuffle,trained s42,47.7,46.7,48.7
+'s/of,part,shuffle,random 21,39.3,36.7,41.6
+'s/of,part,shuffle,random 22,36.2,33.0,39.1
+'s/of,part,shuffle,random 23,40.9,38.8,43.0
+'s/of,part,shuffle,whole,103.6,97.4,110.6
+'s/of,part,mean,trained s42,22.0,18.9,25.3
+'s/of,part,mean,random 21,23.8,20.3,27.2
+'s/of,part,mean,random 22,17.4,14.1,20.7
+'s/of,part,mean,random 23,21.4,18.9,23.9
+'s/of,part,mean,whole,53.8,52.7,55.1
+'s/of,part,shift+1,trained s42,50.0,49.5,50.6
+'s/of,part,shift+1,random 21,41.7,39.5,43.7
+'s/of,part,shift+1,random 22,41.6,39.1,43.8
+'s/of,part,shift+1,random 23,42.3,40.5,44.1
+'s/of,part,shift+1,whole,98.5,92.9,104.8
+'s/of,part,shift-1,trained s42,54.5,53.0,56.2
+'s/of,part,shift-1,random 21,44.2,42.2,46.0
+'s/of,part,shift-1,random 22,42.1,39.3,44.4
+'s/of,part,shift-1,random 23,46.0,44.5,47.5
+'s/of,part,shift-1,whole,109.6,102.8,117.9
+'s/of,same-structure control,all,trained s42,30.6,21.6,41.5
+'s/of,same-structure control,all,random 21,26.8,17.9,37.8
+'s/of,same-structure control,all,random 22,29.8,21.1,40.0
+'s/of,same-structure control,all,random 23,27.7,19.3,38.2
+'s/of,same-structure control,all,whole,7.2,-5.2,21.2
+'s/of,same-structure control,only_marker,trained s42,4.4,2.4,6.9
+'s/of,same-structure control,only_marker,random 21,3.7,1.9,5.7
+'s/of,same-structure control,only_marker,random 22,5.2,3.2,7.5
+'s/of,same-structure control,only_marker,random 23,3.7,1.4,6.4
+'s/of,same-structure control,only_marker,whole,9.6,2.9,17.9
+'s/of,same-structure control,only_verb,trained s42,0.0,0.0,0.0
+'s/of,same-structure control,only_verb,random 21,0.0,0.0,0.0
+'s/of,same-structure control,only_verb,random 22,0.0,0.0,0.0
+'s/of,same-structure control,only_verb,random 23,0.0,0.0,0.0
+'s/of,same-structure control,only_verb,whole,0.0,0.0,0.0
+'s/of,same-structure control,only_rest,trained s42,28.5,21.2,37.5
+'s/of,same-structure control,only_rest,random 21,25.3,17.3,35.1
+'s/of,same-structure control,only_rest,random 22,26.9,19.7,35.2
+'s/of,same-structure control,only_rest,random 23,27.4,20.3,36.7
+'s/of,same-structure control,only_rest,whole,7.2,-5.2,21.2
+'s/of,same-structure control,only_period,trained s42,-0.1,-1.0,0.7
+'s/of,same-structure control,only_period,random 21,0.1,-0.4,0.7
+'s/of,same-structure control,only_period,random 22,-0.3,-0.9,0.2
+'s/of,same-structure control,only_period,random 23,-0.5,-1.1,-0.0
+'s/of,same-structure control,only_period,whole,-0.2,-1.8,1.3
+'s/of,same-structure control,drop_marker,trained s42,28.3,21.1,37.3
+'s/of,same-structure control,drop_marker,random 21,25.3,17.4,35.1
+'s/of,same-structure control,drop_marker,random 22,26.7,19.6,35.0
+'s/of,same-structure control,drop_marker,random 23,27.4,20.3,36.8
+'s/of,same-structure control,drop_marker,whole,7.2,-5.2,21.2
+'s/of,same-structure control,no_marker_verb,trained s42,28.3,21.1,37.3
+'s/of,same-structure control,no_marker_verb,random 21,25.3,17.4,35.1
+'s/of,same-structure control,no_marker_verb,random 22,26.7,19.6,35.0
+'s/of,same-structure control,no_marker_verb,random 23,27.4,20.3,36.8
+'s/of,same-structure control,no_marker_verb,whole,7.2,-5.2,21.2
+'s/of,same-structure control,shuffle,trained s42,-53.3,-60.5,-45.0
+'s/of,same-structure control,shuffle,random 21,-41.4,-50.0,-32.3
+'s/of,same-structure control,shuffle,random 22,-36.2,-45.0,-27.3
+'s/of,same-structure control,shuffle,random 23,-42.3,-50.2,-33.9
+'s/of,same-structure control,shuffle,whole,7.2,-5.2,21.2
+'s/of,same-structure control,mean,trained s42,-5.9,-12.3,0.7
+'s/of,same-structure control,mean,random 21,-15.4,-22.2,-8.4
+'s/of,same-structure control,mean,random 22,-12.8,-20.9,-4.1
+'s/of,same-structure control,mean,random 23,-11.0,-16.7,-5.0
+'s/of,same-structure control,mean,whole,-92.4,-94.6,-89.8
+'s/of,same-structure control,shift+1,trained s42,-43.0,-50.2,-35.9
+'s/of,same-structure control,shift+1,random 21,-30.7,-37.7,-22.9
+'s/of,same-structure control,shift+1,random 22,-41.7,-49.4,-33.5
+'s/of,same-structure control,shift+1,random 23,-22.0,-30.0,-13.0
+'s/of,same-structure control,shift+1,whole,-3.0,-14.1,9.6
+'s/of,same-structure control,shift-1,trained s42,-38.8,-46.9,-30.4
+'s/of,same-structure control,shift-1,random 21,-34.0,-43.0,-23.7
+'s/of,same-structure control,shift-1,random 22,-7.2,-15.6,1.9
+'s/of,same-structure control,shift-1,random 23,-21.9,-30.6,-12.3
+'s/of,same-structure control,shift-1,whole,19.2,5.5,35.8
+'s/of,"donor effect, one token from end",0,trained s42,0.6,0.4,0.8
+'s/of,"donor effect, one token from end",0,random 21,0.2,0.1,0.4
+'s/of,"donor effect, one token from end",0,random 22,0.6,0.4,0.8
+'s/of,"donor effect, one token from end",0,random 23,0.6,0.5,0.8
+'s/of,"donor effect, one token from end",0,whole,2.6,2.0,3.2
+'s/of,"donor effect, one token from end",1,trained s42,0.1,-0.2,0.4
+'s/of,"donor effect, one token from end",1,random 21,0.1,-0.2,0.3
+'s/of,"donor effect, one token from end",1,random 22,0.3,0.1,0.5
+'s/of,"donor effect, one token from end",1,random 23,0.1,-0.1,0.5
+'s/of,"donor effect, one token from end",1,whole,0.3,-0.6,1.2
+'s/of,"donor effect, one token from end",2,trained s42,0.2,-0.4,0.8
+'s/of,"donor effect, one token from end",2,random 21,1.6,1.0,2.2
+'s/of,"donor effect, one token from end",2,random 22,3.3,2.6,4.1
+'s/of,"donor effect, one token from end",2,random 23,1.4,1.0,1.9
+'s/of,"donor effect, one token from end",2,whole,9.3,7.3,11.5
+'s/of,"donor effect, one token from end",3,trained s42,18.1,14.7,21.5
+'s/of,"donor effect, one token from end",3,random 21,7.1,4.0,10.2
+'s/of,"donor effect, one token from end",3,random 22,12.1,8.9,15.2
+'s/of,"donor effect, one token from end",3,random 23,8.7,5.7,11.6
+'s/of,"donor effect, one token from end",3,whole,33.4,29.0,38.2
+'s/of,"donor effect, one token from end",4,trained s42,7.5,5.8,9.4
+'s/of,"donor effect, one token from end",4,random 21,4.1,3.0,5.2
+'s/of,"donor effect, one token from end",4,random 22,1.5,0.1,2.8
+'s/of,"donor effect, one token from end",4,random 23,7.1,5.5,8.9
+'s/of,"donor effect, one token from end",4,whole,27.5,22.7,32.4
+'s/of,"donor effect, one token from end",5,trained s42,18.5,15.7,21.8
+'s/of,"donor effect, one token from end",5,random 21,16.2,14.1,18.9
+'s/of,"donor effect, one token from end",5,random 22,16.5,14.3,19.1
+'s/of,"donor effect, one token from end",5,random 23,12.3,10.4,14.6
+'s/of,"donor effect, one token from end",5,whole,57.1,52.0,63.6
+'s/of,"donor effect, one token from end",6,trained s42,5.3,2.7,8.2
+'s/of,"donor effect, one token from end",6,random 21,5.9,3.8,8.3
+'s/of,"donor effect, one token from end",6,random 22,3.9,2.0,6.0
+'s/of,"donor effect, one token from end",6,random 23,3.3,1.4,5.4
+'s/of,"donor effect, one token from end",6,whole,23.8,17.6,29.9
+'s/of,"one token, from end",0,trained s42,0.6,0.3,1.0
+'s/of,"one token, from end",0,random 21,0.1,-0.1,0.4
+'s/of,"one token, from end",0,random 22,0.7,0.4,1.1
+'s/of,"one token, from end",0,random 23,0.9,0.6,1.3
+'s/of,"one token, from end",0,whole,2.7,1.7,3.7
+'s/of,"one token, from end",1,trained s42,-2.2,-3.6,-1.0
+'s/of,"one token, from end",1,random 21,-4.1,-6.0,-2.7
+'s/of,"one token, from end",1,random 22,-2.7,-4.1,-1.4
+'s/of,"one token, from end",1,random 23,-3.0,-4.4,-1.8
+'s/of,"one token, from end",1,whole,0.7,-1.4,2.5
+'s/of,"one token, from end",2,trained s42,0.2,-0.4,0.8
+'s/of,"one token, from end",2,random 21,1.1,0.6,1.7
+'s/of,"one token, from end",2,random 22,3.1,2.4,4.0
+'s/of,"one token, from end",2,random 23,1.3,0.8,1.7
+'s/of,"one token, from end",2,whole,8.9,6.9,10.9
+'s/of,"one token, from end",3,trained s42,12.0,8.1,15.4
+'s/of,"one token, from end",3,random 21,3.9,0.2,7.0
+'s/of,"one token, from end",3,random 22,7.2,3.5,10.6
+'s/of,"one token, from end",3,random 23,3.9,0.7,6.8
+'s/of,"one token, from end",3,whole,33.3,29.6,36.9
+'s/of,"one token, from end",4,trained s42,6.5,5.0,8.2
+'s/of,"one token, from end",4,random 21,3.5,2.4,4.6
+'s/of,"one token, from end",4,random 22,0.5,-1.1,2.0
+'s/of,"one token, from end",4,random 23,6.3,4.8,8.0
+'s/of,"one token, from end",4,whole,25.1,20.7,29.1
+'s/of,"one token, from end",5,trained s42,16.2,13.4,19.4
+'s/of,"one token, from end",5,random 21,14.3,12.3,16.7
+'s/of,"one token, from end",5,random 22,13.9,11.9,16.1
+'s/of,"one token, from end",5,random 23,10.2,8.7,12.0
+'s/of,"one token, from end",5,whole,52.3,49.3,55.4
+'s/of,"one token, from end",6,trained s42,0.9,-1.7,3.4
+'s/of,"one token, from end",6,random 21,2.8,0.7,5.0
+'s/of,"one token, from end",6,random 22,-0.1,-2.5,2.2
+'s/of,"one token, from end",6,random 23,-0.2,-2.4,1.7
+'s/of,"one token, from end",6,whole,22.8,18.1,26.9
+'s/of,last tokens,1,trained s42,0.6,0.3,1.0
+'s/of,last tokens,1,random 21,0.1,-0.1,0.4
+'s/of,last tokens,1,whole,2.7,1.7,3.7
+'s/of,last tokens,2,trained s42,-1.6,-3.0,-0.4
+'s/of,last tokens,2,random 21,-3.9,-5.9,-2.4
+'s/of,last tokens,2,whole,2.8,0.8,4.7
+'s/of,last tokens,3,trained s42,-1.5,-3.1,-0.1
+'s/of,last tokens,3,random 21,-2.5,-4.4,-1.0
+'s/of,last tokens,3,whole,10.5,7.6,13.5
+'s/of,last tokens,4,trained s42,11.3,7.6,14.8
+'s/of,last tokens,4,random 21,3.0,-1.5,6.8
+'s/of,last tokens,4,whole,39.5,36.3,42.7
+'s/of,last tokens,5,trained s42,23.7,19.3,27.7
+'s/of,last tokens,5,random 21,10.4,5.9,14.7
+'s/of,last tokens,5,whole,52.8,49.1,56.4
+'s/of,last tokens,6,trained s42,45.5,43.6,47.2
+'s/of,last tokens,6,random 21,28.9,25.6,32.3
+'s/of,last tokens,6,whole,98.3,92.8,104.9
+'s/of,last tokens,7,trained s42,46.5,40.7,51.6
+'s/of,last tokens,7,random 21,33.6,28.3,38.6
+'s/of,last tokens,7,whole,87.2,77.6,96.7
+'s/of,first tokens,1,trained s42,-0.2,-2.4,1.8
+'s/of,first tokens,1,random 21,0.8,-1.0,2.5
+'s/of,first tokens,1,whole,13.1,9.3,16.8
+'s/of,first tokens,2,trained s42,17.6,12.9,22.5
+'s/of,first tokens,2,random 21,15.0,11.8,18.4
+'s/of,first tokens,2,whole,44.0,39.5,48.4
+'s/of,first tokens,3,trained s42,38.2,34.4,42.0
+'s/of,first tokens,3,random 21,26.2,23.4,29.6
+'s/of,first tokens,3,whole,67.8,63.4,72.3
+'s/of,first tokens,4,trained s42,50.6,47.8,53.3
+'s/of,first tokens,4,random 21,33.6,30.9,36.3
+'s/of,first tokens,4,whole,88.0,82.4,94.3
+'s/of,first tokens,5,trained s42,56.1,54.0,58.5
+'s/of,first tokens,5,random 21,37.3,34.7,39.8
+'s/of,first tokens,5,whole,100.5,94.4,107.3
+'s/of,first tokens,6,trained s42,56.6,54.7,58.9
+'s/of,first tokens,6,random 21,37.7,35.2,40.2
+'s/of,first tokens,6,whole,103.4,97.2,110.4
+'s/of,first tokens,7,trained s42,56.5,54.6,58.7
+'s/of,first tokens,7,random 21,37.6,34.9,40.1
+'s/of,first tokens,7,whole,103.3,97.1,110.2
+'s/of,first tokens,8,trained s42,49.0,43.2,54.3
+'s/of,first tokens,8,random 21,36.5,31.5,41.2
+'s/of,first tokens,8,whole,90.1,80.9,98.9
