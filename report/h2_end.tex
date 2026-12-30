@@ -4,7 +4,7 @@
 The direction of a structure is the mean of its sentences minus the mean of all structures, kept inside the subspace. We add it to unrelated contexts and measure 21 structures as next sentences.
 \fig{steer}{Row: the structure of the prime or direction (classic sentences). Column: the next sentence. A blue diagonal means that a structure raises itself. Every panel has its own colour scale.}
 \begin{center}\small\begin{tabular}{@{}lcc@{}}\toprule
-\textbf{Advantage of the own structure} (log odds) & From natural sentences & From classic sentences\\\midrule
+\textbf{Advantage of the own structure} (log odds) & Natural [95\% interval] & Classic [95\% interval]\\\midrule
 A real prime & 0.25 [0.16, 0.33] & 5.28 [5.09, 5.48]\\
 \textbf{Steering, trained subspace} & \textbf{\ifjoint 0.13 [0.11, 0.15]\else 0.21 [0.19, 0.23]\fi} & \textbf{\ifjoint 1.61 [1.48, 1.74]\else 1.63 [1.52, 1.75]\fi}\\
 Steering, random (3 draws) & 0.05--0.08 & 0.95--1.04\\\bottomrule
