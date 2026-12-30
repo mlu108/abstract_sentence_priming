@@ -1,5 +1,5 @@
-% H1, shared by both reports
-\section{H1: does an abstract representation exist?}
+% Step 1, shared by both reports
+\section{Step 1: does an abstract representation exist?}
 \subsection{Training: structure comes in, content words stay limited}
 \fig{loss}{Left: the two terms of the loss \ifjoint while all 12 layers are trained together\else for layer 7\fi. We keep the step with the lowest validation loss. Right: each layer swapped \emph{alone}, on validation data.}
 The structural term falls quickly. The content-word term starts low, because a random subspace changes little, and rises at first: bringing in structure brings in some content. The penalty then \ifjoint pushes it slowly down again\else keeps it small (below 0.04 for layer 7)\fi.
@@ -20,7 +20,7 @@ Random (3 draws) & 17--19\% & 23--26\% & 1--18\%\\\bottomrule
 \end{tabular}\tabnote{Markers have their own POS classes, so the structural term rewards them directly.}\end{center}
 \concl{The swap makes the model expect the \emph{structure} that follows $B$ (\ifjoint 79\else 76\fi\%) and passes on most of its grammatical words (\ifjoint 90--94\else 86--93\fi\%), but few of its content words (23\%). This is what we mean by an abstract representation. It is not perfectly abstract: the lexical effect is a little larger than in random subspaces.}
 
-\subsection{Specificity: does the swap bring in the donor's \emph{own} structure?}
+\subsection{Specificity: does the swap bring in the donor's \emph{own} structure?}\label{sec:spec}
 The swap is applied to contexts of other structures. For each donor structure, we compare the resulting change in POS predictions with the change that \emph{real} sentences of each of the 12 structures cause. The similarity is a correlation $r$ over all POS and word positions: 1 = the same effect, 0 = unrelated.
 \begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lcccc@{}}\toprule
  & \textbf{Own structure} & \textbf{Other structures} & \textbf{Own is the} & \textbf{Mean rank of own}\\

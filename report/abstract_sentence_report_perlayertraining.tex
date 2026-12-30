@@ -6,18 +6,7 @@
 {\LARGE\bfseries\color{ink} An abstract sentence representation\\[2pt] for structural priming: per-layer training\par}
 \smallskip{\color{gray} GPT-2 small, 30 December 2026. Rank 64 in each of the 12 layers, $\lambda=3$, lexical penalty on content words only. Square brackets are 95\% intervals.}
 
-\claim{\textbf{Short answer.} \textbf{Partly.} When every layer is trained alone, the subspaces also carry structure (76\% of the effect of another sentence) and few content words (23\%). They explain \textbf{active/passive priming}, and \textbf{natural priming in all three constructions}, significantly better than random subspaces. But they do \textbf{not} explain classic DO/PO and classic genitive priming, where they are significantly \emph{worse} than random.}
-\begin{center}\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}X l@{}}\toprule
-\textbf{Question} & \textbf{Result} & \textbf{Verdict}\\\midrule
-\multicolumn{3}{@{}l}{\textbf{H1. An abstract sentence representation exists}}\\
-Structural effect & 76\% of the real sentence's effect; random 48\%. The same for unseen structures & Yes\\
-Lexical effect & 23\% copying of content words; random 17\%, whole representation 99\% & Small, not zero\\
-Where in the network? & Layers 6--8 are strongest: layer 7 alone gives 44\%, with only 4\% copying & Middle layers\\
-Specific to the structure & Similar to its own structure ($r=0.31$), not to others ($-0.02$); but rarely the single best match & Partly\\\midrule
-\multicolumn{3}{@{}l}{\textbf{H2. It explains priming}}\\
-Classic primes & ACT/PAS: 57\% moved, above all 20 random subspaces. DO/PO (25\%) and 's/of (26\%): below random & ACT/PAS only\\
-Natural primes & 106\%, 65\% and 67\% moved; above all 20 random subspaces & Yes\\\bottomrule
-\end{tabularx}\end{center}
+\input{opening}
 
 \input{method}
 \input{h1}
@@ -43,7 +32,7 @@ Whole layer 7 & 65 & 67 & 16.7 & 15.6 & 29.2 & 34.4 & 1.5 & 1.7 & 1.4\\\bottomru
 
 \IfFileExists{sweep_perlayer.tex}{\input{sweep_perlayer}}{}
 
-\section{H2: does the subspace explain priming?}
+\section{Step 2: does the subspace explain priming?}
 \subsection{Priming moved, against lexical leakage}
 \fig{main}{All 12 layers swapped together. A, B: how far the choice of the next structure follows the swap. C, D: how much content the swap passes on. Black lines: 95\% intervals; for random, the range of 20 subspaces.}
 \begin{center}\footnotesize\setlength{\tabcolsep}{2.3pt}\begin{tabular}{@{}llcccccc@{}}\toprule
@@ -99,8 +88,9 @@ of genitive & \ex{of} & $+1.64$ & 3\% & 31--41\% & $\mathbf{+0.23}$ & $\mathbf{+
 
 \section{Overall conclusion}
 \begin{enumerate}
-\item \textbf{H1 is supported, with two limits.} Every layer has a subspace that carries some sentence structure and few content words, most clearly in layers 6--8. It is graded rather than one code per construction, and slightly more lexical than a random subspace.
-\item \textbf{H2 is supported only in part.} The subspace explains active/passive priming and natural priming, but not classic DO/PO and genitives.
+\item \textbf{Step 1 is supported, with two limits.} Every layer has a subspace that carries some sentence structure and few content words, most clearly in layers 6--8. It is graded rather than one code per construction, and slightly more lexical than a random subspace.
+\item \textbf{Step 2 is supported only in part.} The subspace explains active/passive priming and natural priming, but not classic DO/PO and genitives.
+\item \textbf{Step 3 is supported for the passive, not for DO/PO.} The subspace carries broad syntax, most clearly verb form, and not one code per construction.
 \item \textbf{Comparison with joint training.} The jointly trained subspace has about the same leakage (copying 23\% in both) but is above random in all six priming tests. So the missing part of classic priming can be reached without more copying; layers trained alone do not find it.
 \end{enumerate}
 \textbf{Limits.} (1) $\lambda$ and the rank were chosen after seeing priming results (Section~\ref{sec:choice}). (2) Natural primes of the two structures are different sentences, so they may also differ in topic and style. (3) Only one model was tested.

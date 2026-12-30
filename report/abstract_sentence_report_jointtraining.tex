@@ -6,17 +6,7 @@
 {\LARGE\bfseries\color{ink} An abstract sentence representation\\[2pt] for structural priming: joint training\par}
 \smallskip{\color{gray} GPT-2 small, 30 December 2026. Rank 64 in each of the 12 layers, $\lambda=0.5$, lexical penalty on content words only. Square brackets are 95\% intervals.}
 
-\claim{\textbf{Short answer.} \textbf{Yes, for a large part of priming.} One subspace, trained jointly over all layers on natural text only, moves significantly more priming than random subspaces in \textbf{all six tests}: three constructions, with classic and with natural primes. It brings in 79\% of the structure expected after another sentence, but only 23\% of its content words. It is not perfectly free of content, and it is not one sharp code per construction.}
-\begin{center}\small\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}X l@{}}\toprule
-\textbf{Question} & \textbf{Result} & \textbf{Verdict}\\\midrule
-\multicolumn{3}{@{}l}{\textbf{H1. An abstract sentence representation exists}}\\
-Structural effect & 79\% of the real sentence's effect; random 48\%. The same for unseen structures & Yes\\
-Lexical effect & 23\% copying of content words; random 17\%, whole representation 99\% & Small, not zero\\
-Specific to the structure & Similar to its own structure ($r=0.30$), not to others ($-0.02$); but rarely the single best match & Partly\\\midrule
-\multicolumn{3}{@{}l}{\textbf{H2. It explains priming}}\\
-Classic primes & 59\%, 47\% and 57\% of priming moved (ACT/PAS, DO/PO, 's/of); above all 20 random subspaces & Yes, about half\\
-Natural primes & 96\%, 77\% and 67\% moved; above all 20 random subspaces & Yes\\\bottomrule
-\end{tabularx}\end{center}
+\input{opening}
 
 \input{method}
 \input{h1}
@@ -27,7 +17,7 @@ Swapped alone, no layer of this model brings in more than 21\% of the structure 
 
 \IfFileExists{sweep_joint.tex}{\input{sweep_joint}}{}
 
-\section{H2: does the subspace explain priming?}
+\section{Step 2: does the subspace explain priming?}
 \subsection{Priming moved, against lexical leakage}
 \fig{main}{A, B: how far the choice of the next structure follows the swap. C, D: how much content the swap passes on. Black lines: 95\% intervals; for random, the range of 20 subspaces.}
 \begin{center}\footnotesize\setlength{\tabcolsep}{2.3pt}\begin{tabular}{@{}llcccccc@{}}\toprule
@@ -83,9 +73,9 @@ of genitive & \ex{of} & $+1.64$ & \textbf{53\%} & 31--41\% & $\mathbf{+0.23}$ & 
 
 \section{Overall conclusion}
 \begin{enumerate}
-\item \textbf{H1 is supported, with two limits.} Natural text is enough to find a subspace that carries the structure of a sentence and few of its content words. It is graded rather than one code per construction, and slightly more lexical than a random subspace.
-\item \textbf{H2 is supported.} The same subspace moves priming in all three constructions, for classic and natural primes, always beyond 20 random subspaces.
-\item \textbf{So one shared, abstract representation is a plausible mechanism for a large part of structural priming in GPT-2 small,} but not for all of it.
+\item \textbf{Step 1 is supported, with two limits.} Natural text is enough to find a subspace that carries the structure of a sentence and few of its content words. It is slightly more lexical than a random subspace.
+\item \textbf{Step 2 is supported for real sentences, partly for the classic ones.} All six tests are above 20 random subspaces, but about half of classic priming lies outside the subspace.
+\item \textbf{Step 3 is supported for the passive, not for DO/PO.} The subspace carries broad syntax, not one code per construction.
 \end{enumerate}
 \textbf{Limits.} (1) $\lambda$ and the rank were chosen after seeing priming results (Section~\ref{sec:choice}). (2) Natural primes of the two structures are different sentences, so they may also differ in topic and style. (3) Only one model was tested.
 

@@ -1,0 +1,37 @@
+% Opening of both reports: hypothesis, the argument in three steps, current results
+\claim{\textbf{Hypothesis.} From natural text we can find a subspace that holds an abstract syntactic representation of a sentence. The structure of the previous sentence primes the next one through this subspace. The same mechanism explains standard priming across three constructions: active/passive, DO/PO and \ex{'s}/\ex{of}.}
+
+{\large\bfseries\color{main} The argument in three steps\par}
+\begin{enumerate}[itemsep=5pt]
+\item \textbf{The representation exists.} Swapping only this subspace between two unseen natural sentences changes the syntax the model expects next. It explains \ifjoint 79\else 76\fi\% of the change. \textbf{Supported.}
+  \begin{itemize}
+  \item \textbf{Structural effect:} \ifjoint 79\else 76\fi\%, against 48\% for random subspaces. It is \ifjoint 78\else 76\fi\% for 46 structures that were never trained.
+  \item \textbf{Lexical effect:} the swap copies 23\% of the content words, against 17\% for random subspaces and 99\% for the whole representation. So it is small, but not zero.
+  \ifjoint
+  \item \textbf{Layers:} no single layer brings in more than 21\%. The 12 layers work as a team.
+  \else
+  \item \textbf{Layers:} the middle layers (6--8) are strongest. Layer 7 alone brings in 44\% of the structure and copies 4\% of the content words.
+  \fi
+  \end{itemize}
+\item \textbf{It explains priming.} The same subspace, with no further training, \ifjoint moves 67--96\% of priming by real sentences and 47--59\% of priming by the classic stimuli. \textbf{Supported for real sentences, partly for the classic ones.}\else moves 65--106\% of priming by real sentences, but only 25--57\% of priming by the classic stimuli. \textbf{Supported for real sentences; for the classic ones, only for active/passive.}\fi
+  \begin{itemize}
+  \ifjoint
+  \item \textbf{Real sentences:} 96\% (active/passive), 77\% (DO/PO) and 67\% (\ex{'s}/\ex{of}).
+  \item \textbf{Classic stimuli:} 59\%, 47\% and 57\%. About half of classic priming lies outside the subspace.
+  \item \textbf{Against chance:} all six results are significantly above random, and above each of 20 random subspaces.
+  \item \textbf{New training seeds:} two more trainings give the same result in all six tests.
+  \else
+  \item \textbf{Real sentences:} 106\% (active/passive), 65\% (DO/PO) and 67\% (\ex{'s}/\ex{of}), all above each of 20 random subspaces.
+  \item \textbf{Classic stimuli:} 57\% for active/passive, also above all 20. DO/PO (25\%) and \ex{'s}/\ex{of} (26\%) are significantly \emph{below} random.
+  \item \textbf{New training seeds:} two more trainings show the same successes and the same failures.
+  \item \textbf{Joint training} (companion report) is above random in all six tests, with the same amount of copying.
+  \fi
+  \end{itemize}
+\item \textbf{So the model represents sentence structure implicitly.} \textbf{Supported for the passive, not for DO/PO.} The subspace holds broad syntax, with verb form as its clearest part, and not one vector per construction (Section~\ref{sec:spec}).
+  \begin{itemize}
+  \item \textbf{Specific on average:} the swap resembles the donor's own structure ($r=\ifjoint 0.30\else 0.31\fi$; random 0.20), not the others ($-0.02$). But the own structure is the single best match for only \ifjoint 3\else 2\fi{} of 12.
+  \item \textbf{Clearest:} modals (\ifjoint 0.67\else 0.71\fi), commands (0.67), \ex{'s} (\ifjoint 0.60\else 0.61\fi) and the passive (\ifjoint 0.44\else 0.46\fi). \textbf{Not found:} DO (\ifjoint $-0.16$\else $-0.15$\fi) and active (\ifjoint $-0.20$\else $-0.19$\fi).
+  \item \textbf{Steering:} the passive direction raises written passives from 13\% to \ifjoint 30\else 31\fi\%. The DO and PO directions give no reliable rise (Section~\ref{sec:steer}).
+  \item \textbf{No clusters:} sentences do not group by structure inside the subspace (Appendix).
+  \end{itemize}
+\end{enumerate}

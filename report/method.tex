@@ -1,7 +1,5 @@
 % Shared by both reports: hypothesis, intuition, data, loss, measures
-\section{The hypothesis and the intuition}
-\claim{\textbf{Hypothesis.} From natural text we can find a subspace of GPT-2 small that holds an \emph{abstract} representation of a sentence: its structure, but not its content words. The structure of one sentence primes the next one through this subspace. The same subspace therefore explains standard priming in three constructions: active/passive, DO/PO and \ex{'s}/\ex{of}.}
-
+\section{The intuition}
 \textbf{Structural priming.} After \ex{The bird is hurt by the boy}, GPT-2 finds another passive more likely, even with entirely different words. So something about the first sentence, other than its words, reaches the second one.
 
 \textbf{The intuition: read one sentence, continue as if you had read another.} Suppose a subspace holds the structure of a sentence. If we give sentence $A$ the subspace values of sentence $B$, the model should continue as if it had read a sentence \emph{built like} $B$. It should not start to talk \emph{about} what $B$ was about. So a good subspace has to do two things at once:
@@ -10,12 +8,6 @@
 \item \textbf{Leave $B$'s content behind:} which nouns, verbs and adjectives are likely stays as it was.
 \end{enumerate}
 These two demands become the two terms of the loss.
-
-\textbf{The argument has two steps.}
-\begin{enumerate}
-\item[\textbf{H1}] \textbf{The representation exists.} A subspace trained on natural text alone brings in the structure of unseen sentences, with few content words.
-\item[\textbf{H2}] \textbf{It explains priming.} The same subspace, without further training, moves the priming effect in the three constructions, more than random subspaces of the same size.
-\end{enumerate}
 
 \section{How the subspace is trained}
 \subsection{The training data: pairs of sentences with equal token length}
