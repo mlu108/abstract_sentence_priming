@@ -9,7 +9,7 @@
 
 A layer's subspace is read and written at the residual stream BEFORE the layer (blocks.{l}.hook_resid_pre), at every token except the first.
 Context and donor need the same number of tokens: token t of the context gets the values of token t of the donor.
-Use TransformerLens with its default weight processing, as load_model() does: the probes were trained on that residual stream, not on the one of the Hugging Face model."""
+The probes belong to the plain GPT-2 residual stream (the same as hidden_states[l] in Hugging Face). TransformerLens changes this stream by default (center_writing_weights, fold_ln), so load the model with load_model(), which switches that off."""
 from pathlib import Path
 import torch
 PROBES = Path(__file__).resolve().parent / "probes"
@@ -25,7 +25,7 @@ def load_probe(name="joint", seed=42, folder=PROBES):
 
 def load_model(device=None):
     from transformer_lens import HookedTransformer
-    m = HookedTransformer.from_pretrained("gpt2-small", device=device or ("cuda" if torch.cuda.is_available() else "cpu")).eval(); [p.requires_grad_(False) for p in m.parameters()]; return m
+    m = HookedTransformer.from_pretrained("gpt2-small", fold_ln=False, center_writing_weights=False, center_unembed=False, device=device or ("cuda" if torch.cuda.is_available() else "cpu")).eval(); [p.requires_grad_(False) for p in m.parameters()]; return m
 
 
 def ids(model, text): return model.tokenizer(text, add_special_tokens=False)["input_ids"] if isinstance(text, str) else list(text)        # no start-of-text token, as in training
@@ -67,12 +67,19 @@ def next_words(model, context, following="", donor=None, U=None, k=8, layers=ran
     p = torch.softmax(logits(model, context, following, donor, U, layers)[-1], -1).topk(k); return [(model.tokenizer.decode([int(i)]), round(float(v), 3)) for v, i in zip(*p)]
 
 
-if __name__ == "__main__":
-    import math
-    m = load_model(); A, B = "The monk gives the very old sailor a hat.", "The clown shows a small cake to the teacher."                       # DO and PO primes with the same number of tokens
-    DO, PO = " The doctor hands the boxer an apple.", " The doctor hands an apple to the boxer."
-    def p_po(ctx, **k): d = logprob(m, PO, ctx, **k) - logprob(m, DO, ctx, **k); return 1 / (1 + math.exp(-d))
-    print(f"tokens: {len(ids(m, A))} and {len(ids(m, B))}\nP(PO instead of DO as the next sentence)\n  after the DO prime  {A!r}: {p_po(A):.3f}\n  after the PO prime  {B!r}: {p_po(B):.3f}\n  after the DO prime, with the values of the PO prime inside ...")
-    for n in ("joint", "perlayer"): U = load_probe(n); print(f"    the {n} subspace: {p_po(A, donor=B, U=U):.3f}")
-    r = [p_po(A, donor=B, U=torch.linalg.qr(torch.randn(12, 768, 64, generator=torch.Generator().manual_seed(g)))[0]) for g in range(21, 26)]; print(f"    5 random subspaces: {sum(r) / 5:.3f} ({min(r):.3f} to {max(r):.3f})\n    the whole representation: {p_po(A, donor=B, U=None):.3f}")
-    print("One example only. The averages over all items are in the reports.")
+def demo(n=60):
+    """classic DO/PO priming: P(PO instead of DO) for the next sentence, after a DO prime, a PO prime, and a DO prime with the PO prime's values inside a subspace (and the reverse)"""
+    import csv, math
+    m = load_model(); X = [(r["DO"] + ".", r["PO"] + ".") for r in csv.DictReader(open(PROBES.parent / "patching_priming_data/schoonbaert_english_do_po_stims.csv"))]
+    longer = lambda do: do.replace(" the ", " the old ", 1) if do.startswith("The") else do; J = []                                   # one more word, so that DO and PO have the same number of tokens
+    for i in range(len(X)):
+        a, b, y = longer(X[i][0]), X[(i + 7) % len(X)][1], X[(i + 13) % len(X)]
+        if len(ids(m, a)) == len(ids(m, b)): J.append((a, b, [" " + t for t in y]))
+    J = J[:n]; p = lambda c, y, **k: 1 / (1 + math.exp(logprob(m, y[0], c, **k) - logprob(m, y[1], c, **k))); mean = lambda v: 100 * sum(v) / len(v)
+    A, B = [p(a, y) for a, b, y in J], [p(b, y) for a, b, y in J]; print(f"{len(J)} prime pairs, for example\n  A {J[0][0]}\n  B {J[0][1]}\n  next sentence {J[0][2][1].strip()}\nP(PO next) after the DO prime A {mean(A):.1f}%, after the PO prime B {mean(B):.1f}%: priming = {mean(B) - mean(A):.1f} points\npoints moved when A gets B's values, and B gets A's, inside ...")
+    for name, U in [("joint probe", load_probe("joint")), ("per-layer probe", load_probe("perlayer")), *[(f"random subspace {g}", torch.linalg.qr(torch.randn(12, 768, 64, generator=torch.Generator().manual_seed(g)))[0]) for g in (21, 22, 23)], ("the whole representation", None)]:
+        print(f"  {name:26} {mean([(p(a, y, donor=b, U=U) - x + z - p(b, y, donor=a, U=U)) / 2 for (a, b, y), x, z in zip(J, A, B)]):5.1f}", flush=True)
+    print("A small demo; the full tests are in the reports.")
+
+
+if __name__ == "__main__": demo()

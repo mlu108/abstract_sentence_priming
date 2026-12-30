@@ -25,7 +25,7 @@ These two demands become the two terms of the loss.
 \node[b,draw=gray!60,text width=4.2cm,right=9mm of a] (y) {\textbf{Next sentence $Y_B$}\\\ex{The museum officially opened on May 21.}\\[2pt]{\footnotesize \texttt{NP V PREP NP}, like $B$}};
 \node[b,draw=gray!60,text width=4.2cm] (q) at (y |- d) {\textbf{Goal}\\GPT-2's own POS prediction on $Y_B$ after the real $B$};
 \draw[->,main,very thick] (d) -- node[right,font=\footnotesize] {only the subspace, token by token} (a); \draw[->] (a) -- (y); \draw[->] (d) -- (q); \draw[<->,main,thick,densely dashed] (y) -- node[right,font=\footnotesize] {match} (q);
-\end{tikzpicture}\end{center}
+\end{tikzpicture}\par\smallskip{\small \figno One training pair and what the swap has to achieve.}\end{center}
 \begin{enumerate}
 \item \textbf{Natural sentences only.} There are 8000 training swaps with 262 different structures. No priming stimuli and no sentences written for this purpose are used.
 \item \textbf{$A$ and $B$ have the same number of tokens but different structures.} So token $t$ of $A$ simply receives the value of token $t$ of $B$. Nothing is averaged, repeated, cut or padded.

@@ -11,5 +11,6 @@
 \newcommand{\claim}[1]{\par\smallskip\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\smallskip #1\smallskip}}\par}
 \newcommand{\concl}[1]{\claim{\textbf{Conclusion.} #1}}
 \newcommand{\ex}[1]{\textit{#1}}
-\newcommand{\fig}[2]{\begin{center}\includegraphics[width=\linewidth]{#1}\par\smallskip{\small #2}\end{center}}
+\newcounter{fg}\newcommand{\figno}{\refstepcounter{fg}\textbf{Figure \thefg.} }
+\newcommand{\fig}[2]{\begin{center}\includegraphics[width=\linewidth]{#1}\par\smallskip{\small \figno #2}\end{center}}
 \newcommand{\tabnote}[1]{\par\smallskip{\small #1}}

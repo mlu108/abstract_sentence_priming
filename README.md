@@ -42,7 +42,7 @@ Three things to know:
 
 1. **Context and donor must have the same number of tokens.** Token *t* gets the values of token *t*; the first token is never changed.
 2. **Use all 12 layers of the joint probe together.** They were trained as a team. A single layer of the per-layer probe can be used alone (`layers=[7]`).
-3. **Use TransformerLens with its default settings**, as `load_model()` does. The subspaces belong to that residual stream (`blocks.{l}.hook_resid_pre`), which is not identical to the one of the Hugging Face model.
+3. **Load the model with `load_model()`.** The subspaces belong to the plain GPT-2 residual stream before each layer, which equals `hidden_states[l]` of the Hugging Face model. TransformerLens changes this stream by default (`center_writing_weights`, `fold_ln`); then the swaps are slightly wrong, without any error.
 
 `probes/` also has every other setting we trained: `joint_r{rank}_l{λ}`, `perlayer_r{rank}_l{λ}`, and two more training seeds (43, 44) of the two main models, e.g. `load_probe("perlayer", seed=43)` or `load_probe("joint_r64_l2")`. The two `allwords` probes also penalise function words. They are only used as part of the statistical correction.
 
@@ -91,7 +91,7 @@ To run an experiment again, start its group. `python code/jobs.py list` shows ev
 | 4.1 Priming and leakage against 20 random subspaces | `stats` | 20 |
 | 4.2 Three training seeds | `train_seeds`, then `seeds` | 10 + 5 |
 | 4.3–4.5 Frames, tokens, steering; Appendix: clusters | `joint`, `perlayer` | 12 + 28 |
-| Sweep of λ | `train_sweep`, then `sweep` | 21 + 16 |
+| Sweep of λ (results follow; until then the last job of `report` fails) | `train_sweep`, then `sweep` | 21 + 16 |
 | Numbers and figures | `report` (then `generated`, which needs spaCy) | 9 + 2 |
 
 - **Time:** most jobs take 1 to 8 minutes, training jobs 5 to 20. `python code/jobs.py run stats` runs a group one by one; `run stats 3` runs only job 3. On a Slurm cluster use [`slurm_example.sh`](slurm_example.sh).
