@@ -69,7 +69,7 @@ def next_words(model, context, following="", donor=None, U=None, k=8, layers=ran
 
 if __name__ == "__main__":
     import math
-    m = load_model(); A, B = "The monk gives the very old sailor a hat.", "The clown shows a cake to the teacher."                       # DO and PO primes with the same number of tokens
+    m = load_model(); A, B = "The monk gives the very old sailor a hat.", "The clown shows a small cake to the teacher."                       # DO and PO primes with the same number of tokens
     DO, PO = " The doctor hands the boxer an apple.", " The doctor hands an apple to the boxer."
     def p_po(ctx, **k): d = logprob(m, PO, ctx, **k) - logprob(m, DO, ctx, **k); return 1 / (1 + math.exp(-d))
     print(f"tokens: {len(ids(m, A))} and {len(ids(m, B))}\nP(PO instead of DO as the next sentence)\n  after the DO prime  {A!r}: {p_po(A):.3f}\n  after the PO prime  {B!r}: {p_po(B):.3f}\n  after the DO prime, with the values of the PO prime inside ...")
