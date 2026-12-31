@@ -1,0 +1,300 @@
+
+
+================ ACT/PAS: 156 prime-target pairs, 26 target items; priming 26.8 points
+   e.g. prime The tank hits the very small car. | The car is hit by the tank.    next sentence The swatter kills the fly. | The fly is killed by the swatter.
+
+-- DONOR EFFECT when a part of the prime is swapped, or the donor's tokens are moved: % of priming [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      67 [58, 77]         32 [24, 40]         44 [38, 51]         44 [37, 51]       115 [98, 134]
+   only_marker              18 [13, 23]           3 [-2, 8]         18 [15, 21]           8 [5, 11]         73 [64, 82]
+   only_verb                21 [14, 27]           8 [4, 13]          10 [6, 14]          12 [8, 17]         45 [34, 58]
+   only_rest                  1 [-5, 5]           1 [-5, 5]           3 [-1, 8]           7 [4, 11]         22 [15, 29]
+   only_period                8 [6, 10]            2 [1, 4]           1 [-0, 3]            4 [2, 5]         18 [13, 22]
+   drop_marker              31 [25, 39]          13 [7, 19]         16 [11, 21]         23 [18, 28]         74 [63, 86]
+   no_marker_verb            10 [4, 15]           3 [-2, 8]            4 [0, 9]          11 [7, 15]         35 [27, 43]
+   shuffle                  52 [43, 62]          16 [9, 23]         29 [24, 35]         29 [23, 34]       115 [98, 134]
+   mean                     28 [22, 35]          -1 [-7, 4]         20 [15, 25]          12 [7, 16]         25 [12, 37]
+   shift+1                  58 [48, 71]          16 [9, 24]         31 [24, 39]         30 [22, 38]        94 [79, 110]
+   shift-1                  75 [61, 93]         23 [13, 34]         49 [39, 60]         30 [24, 37]        93 [75, 111]
+
+-- The report's score for the same swaps: % of priming MOVED [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      59 [54, 65]         27 [21, 32]         38 [34, 42]         37 [33, 41]       108 [99, 117]
+   only_marker              20 [15, 25]           5 [-0, 9]         18 [15, 22]          10 [7, 13]         71 [63, 80]
+   only_verb                 15 [9, 20]           3 [-0, 6]           3 [-1, 6]           3 [-1, 6]         42 [34, 50]
+   only_rest                  1 [-4, 7]           0 [-5, 6]          4 [-2, 10]           7 [3, 12]         20 [13, 26]
+   only_period                 7 [6, 9]            1 [0, 3]           0 [-1, 2]            3 [2, 5]         13 [10, 17]
+   drop_marker              23 [16, 29]           6 [1, 12]           9 [3, 15]          14 [9, 20]         68 [62, 73]
+   no_marker_verb            10 [4, 15]           2 [-3, 8]          5 [-1, 10]          11 [6, 15]         32 [26, 38]
+   shuffle                  59 [55, 64]         27 [20, 32]         38 [34, 43]         39 [35, 42]       108 [99, 117]
+   mean                     33 [29, 37]           9 [4, 14]         25 [20, 29]         20 [16, 25]         62 [56, 69]
+   shift+1                  62 [57, 67]         23 [17, 29]         43 [40, 46]         36 [31, 41]        97 [89, 105]
+   shift-1                  67 [58, 77]         23 [17, 29]         41 [36, 46]         31 [26, 36]        96 [87, 106]
+   by direction, trained subspace (first number: prime of form 0 gets form 1's values; second: the reverse)
+   all                    42 /  76
+   only_marker             5 /  35
+   only_verb              24 /   6
+   only_rest             -10 /  13
+   only_period             8 /   7
+   drop_marker            20 /  26
+   no_marker_verb          0 /  19
+   shuffle                36 /  82
+   mean                   23 /  43
+   shift+1                37 /  87
+   shift-1                73 /  61
+
+-- Control, donor of the SAME structure: % by which priming changes (0 = clean)
+                            trained s42           random 21           random 22           random 23               whole
+   all                       15 [4, 27]          11 [1, 22]          12 [2, 23]          13 [2, 25]         15 [-2, 34]
+   only_marker              -5 [-8, -1]          -3 [-6, 1]          -1 [-4, 2]         -3 [-6, -1]          3 [-5, 13]
+   only_verb                 12 [5, 20]          11 [4, 19]          13 [7, 21]         18 [11, 27]         7 [-10, 26]
+   only_rest                 -1 [-9, 6]           0 [-8, 8]          -2 [-8, 4]           0 [-7, 8]          4 [-7, 16]
+   only_period                1 [-2, 4]            2 [0, 3]            2 [1, 3]           1 [-1, 2]           9 [4, 14]
+   drop_marker               16 [6, 28]          13 [3, 23]          14 [5, 24]          16 [5, 29]         12 [-3, 29]
+   no_marker_verb            1 [-8, 10]          2 [-7, 10]          -1 [-7, 6]          -0 [-7, 8]          5 [-5, 17]
+   shuffle                 -14 [-27, 2]      -21 [-34, -10]       -19 [-31, -6]       -21 [-32, -9]         15 [-2, 34]
+   mean                    -10 [-19, 1]      -20 [-30, -11]        -10 [-21, 1]       -17 [-27, -7]      -75 [-88, -63]
+   shift+1                 -7 [-22, 12]       -14 [-24, -2]      -25 [-38, -11]        -12 [-25, 1]        -6 [-21, 10]
+   shift-1                  15 [-1, 36]         0 [-14, 16]         15 [-1, 33]         -2 [-12, 9]        -7 [-25, 11]
+
+-- DONOR EFFECT when only ONE token of the prime is swapped, counted from the end (0 = the period): % of priming
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                8 [6, 10]            2 [1, 4]           1 [-0, 3]            4 [2, 5]         18 [13, 22]
+   1        patient/agent                      0 [-4, 4]           0 [-4, 4]         -5 [-10, 0]           4 [-0, 8]          10 [1, 18]
+   2        adj/the                            1 [-1, 2]          -2 [-4, 0]            5 [3, 7]           1 [-0, 3]         15 [11, 19]
+   3        very/by                            2 [-0, 5]          -2 [-4, 1]           9 [7, 12]          -0 [-2, 1]         25 [18, 33]
+   4        the/participle                   15 [10, 22]           5 [1, 10]           7 [3, 11]           8 [4, 12]         38 [28, 50]
+   5        verb/is                          18 [14, 25]           6 [2, 11]          10 [7, 14]          11 [8, 15]         51 [40, 65]
+   6        agent/patient                      1 [-3, 4]            4 [0, 7]            5 [2, 9]            5 [3, 8]          13 [5, 21]
+   sum of the single tokens                    46                  14                  34                  32                 170       
+
+-- Only ONE token of the prime swapped, counted from the end (0 = the period): % of priming moved
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                 7 [6, 9]            1 [0, 3]           0 [-1, 2]            3 [2, 5]         13 [10, 17]
+   1        patient/agent                     -4 [-8, 1]          -3 [-7, 1]        -8 [-13, -3]          -0 [-6, 4]          3 [-5, 11]
+   2        adj/the                           -0 [-3, 2]         -2 [-4, -0]            4 [2, 6]           1 [-1, 3]         15 [12, 19]
+   3        very/by                             2 [0, 4]          -2 [-5, 0]           8 [7, 10]          -0 [-2, 1]         22 [16, 28]
+   4        the/participle                    12 [8, 17]           2 [-1, 6]           2 [-2, 6]           2 [-2, 5]         36 [28, 45]
+   5        verb/is                          17 [12, 24]           6 [2, 10]           9 [6, 13]           9 [6, 12]         50 [41, 62]
+   6        agent/patient                       4 [1, 7]            4 [1, 7]           7 [3, 10]           7 [4, 10]          16 [9, 23]
+   sum of the single tokens                    39                   7                  23                  21                 157       
+
+-- The LAST tokens of the prime swapped (suffix), and the FIRST tokens (prefix): % of priming moved
+                                             trained s42           random 21               whole
+   last 1  from ./.                              7 [6, 9]            1 [0, 3]         13 [10, 17]
+   last 2  from patient/agent                    5 [0, 9]          -1 [-5, 3]          17 [9, 24]
+   last 3  from adj/the                         4 [-1, 9]          -2 [-7, 2]         23 [14, 31]
+   last 4  from very/by                         7 [1, 13]          -3 [-9, 2]         34 [25, 43]
+   last 5  from the/participle                24 [17, 31]           5 [0, 10]         67 [60, 75]
+   last 6  from verb/is                       47 [40, 55]         17 [13, 22]        98 [91, 107]
+   last 7  from agent/patient                 61 [52, 70]         28 [20, 35]      110 [101, 120]
+   first 1  up to agent/patient                 1 [-1, 3]           1 [-1, 4]           8 [2, 14]
+   first 2  up to verb/patient                 11 [8, 14]           7 [3, 11]         36 [27, 46]
+   first 3  up to verb/participle             34 [28, 41]          14 [9, 19]         74 [61, 89]
+   first 4  up to very/participle             51 [43, 60]         20 [15, 26]        93 [83, 104]
+   first 5  up to adj/the                     57 [49, 66]         24 [17, 31]        97 [85, 109]
+   first 6  up to patient/agent               54 [47, 61]         24 [17, 30]       105 [95, 116]
+   first 7  up to patient/agent               56 [50, 63]         25 [19, 31]       106 [97, 117]
+   first 8  up to ./.                         65 [57, 73]         31 [23, 38]      111 [102, 121]
+
+
+================ DO/PO: 200 prime-target pairs, 100 target items; priming 42.0 points
+   e.g. prime The cowboy offers the young swimmer a small banana. | The cowboy offers a small banana to the swimmer.    next sentence The monk throws the sailor a hat. | The monk throws a hat to the sailor.
+
+-- DONOR EFFECT when a part of the prime is swapped, or the donor's tokens are moved: % of priming [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      60 [55, 65]         36 [32, 40]         50 [45, 55]         34 [30, 38]      126 [115, 140]
+   only_marker              12 [11, 14]            8 [7, 9]         17 [15, 19]           9 [7, 10]         69 [65, 74]
+   only_verb                   0 [0, 1]           0 [-0, 0]           0 [-0, 0]           0 [-0, 0]            1 [0, 3]
+   only_rest                29 [25, 33]         22 [19, 25]         26 [23, 30]         22 [18, 25]       104 [95, 115]
+   only_period                 2 [1, 2]         -1 [-2, -1]            1 [0, 1]         -2 [-2, -1]          10 [8, 12]
+   drop_marker              33 [29, 37]         23 [19, 26]         29 [26, 33]         21 [18, 25]       107 [97, 118]
+   no_marker_verb           32 [29, 36]         22 [18, 25]         28 [24, 31]         20 [17, 24]       105 [96, 116]
+   shuffle                  23 [20, 27]         14 [11, 17]         23 [19, 26]           9 [6, 12]      126 [115, 140]
+   mean                        7 [5, 8]            8 [7, 9]         13 [11, 15]            2 [1, 4]         23 [19, 27]
+   shift+1                  34 [31, 37]         21 [18, 24]         35 [31, 39]         13 [10, 16]      121 [110, 133]
+   shift-1                  73 [66, 79]         21 [18, 24]         46 [41, 50]         31 [27, 34]      124 [112, 137]
+
+-- The report's score for the same swaps: % of priming MOVED [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      48 [45, 50]         29 [26, 31]         43 [41, 46]         28 [26, 30]      113 [108, 120]
+   only_marker              12 [10, 14]            8 [7, 9]         18 [16, 19]           9 [8, 10]         66 [62, 70]
+   only_verb                -4 [-6, -2]         -4 [-6, -3]         -3 [-5, -2]         -2 [-4, -1]        -8 [-13, -4]
+   only_rest                21 [18, 23]         17 [14, 19]         21 [18, 24]         17 [15, 19]         94 [90, 99]
+   only_period                 1 [1, 2]         -2 [-2, -1]            1 [0, 1]         -2 [-3, -2]           9 [7, 10]
+   drop_marker              21 [18, 24]         15 [12, 17]         22 [19, 24]         15 [12, 18]        95 [90, 100]
+   no_marker_verb           24 [22, 26]         17 [14, 19]         23 [20, 25]         16 [13, 18]        95 [91, 100]
+   shuffle                  48 [45, 50]         35 [32, 37]         41 [39, 44]         30 [28, 32]      113 [108, 120]
+   mean                     19 [16, 21]         21 [19, 23]         21 [19, 24]         15 [13, 18]         61 [60, 63]
+   shift+1                  47 [45, 49]         28 [26, 31]         43 [41, 45]         29 [26, 31]      110 [105, 117]
+   shift-1                  71 [68, 75]         41 [39, 43]         48 [45, 50]         37 [35, 40]      112 [106, 118]
+   by direction, trained subspace (first number: prime of form 0 gets form 1's values; second: the reverse)
+   all                    44 /  51
+   only_marker            10 /  14
+   only_verb              -3 /  -5
+   only_rest              16 /  26
+   only_period             1 /   2
+   drop_marker            18 /  24
+   no_marker_verb         19 /  30
+   shuffle                27 /  68
+   mean                    4 /  33
+   shift+1                18 /  76
+   shift-1                61 /  82
+
+-- Control, donor of the SAME structure: % by which priming changes (0 = clean)
+                            trained s42           random 21           random 22           random 23               whole
+   all                      25 [17, 34]          15 [7, 23]          13 [6, 21]          12 [4, 19]         26 [15, 40]
+   only_marker                1 [-1, 2]          -1 [-2, 1]          -1 [-3, 0]          -1 [-3, 1]            6 [3, 9]
+   only_verb                  9 [5, 13]           8 [5, 11]            6 [4, 9]            5 [2, 7]         19 [10, 29]
+   only_rest                16 [10, 23]          10 [4, 17]          11 [4, 17]           9 [3, 15]          20 [9, 32]
+   only_period                1 [-0, 1]            1 [0, 1]          -0 [-1, 0]            1 [0, 1]            2 [0, 4]
+   drop_marker              25 [17, 34]          16 [9, 24]          15 [7, 23]          13 [6, 19]         24 [13, 37]
+   no_marker_verb           16 [10, 23]          10 [4, 17]          10 [4, 17]           9 [3, 15]          19 [9, 31]
+   shuffle               -49 [-55, -41]      -41 [-47, -35]      -37 [-42, -32]      -41 [-47, -35]         26 [15, 40]
+   mean                  -24 [-29, -19]      -25 [-30, -21]      -17 [-21, -12]      -26 [-30, -22]      -77 [-81, -73]
+   shift+1               -26 [-32, -20]       -15 [-22, -8]       -16 [-23, -9]      -31 [-37, -26]         21 [10, 33]
+   shift-1                   2 [-5, 11]      -40 [-46, -34]         -4 [-11, 3]       -13 [-20, -6]         24 [12, 37]
+
+-- DONOR EFFECT when only ONE token of the prime is swapped, counted from the end (0 = the period): % of priming
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                 2 [1, 2]         -1 [-2, -1]            1 [0, 1]         -2 [-2, -1]          10 [8, 12]
+   1        theme/recipient                    2 [-1, 4]         -5 [-8, -1]          -2 [-6, 1]         -5 [-9, -2]          10 [4, 16]
+   2        adj/the                           -0 [-1, 0]            1 [1, 2]            1 [0, 2]          -0 [-1, 1]          10 [8, 13]
+   3        a/to                             12 [10, 13]           9 [7, 10]         18 [16, 20]           9 [8, 11]         65 [59, 71]
+   4        recipient/theme                   11 [7, 15]          12 [8, 17]         16 [12, 20]         14 [10, 19]         57 [51, 65]
+   5        adj/adj                             7 [6, 9]            5 [3, 6]            6 [5, 8]            6 [4, 7]         26 [21, 31]
+   6        the/a                               5 [4, 6]            2 [2, 3]            3 [2, 4]            3 [3, 4]         22 [19, 26]
+   7        verb/verb                           1 [0, 1]            0 [0, 1]            0 [0, 1]            1 [0, 1]            5 [3, 7]
+   sum of the single tokens                    38                  24                  43                  26                 206       
+
+-- Only ONE token of the prime swapped, counted from the end (0 = the period): % of priming moved
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                 1 [1, 2]         -2 [-2, -1]            1 [0, 1]         -2 [-3, -2]           9 [7, 10]
+   1        theme/recipient                  -4 [-7, -1]        -9 [-12, -5]        -8 [-11, -5]       -10 [-13, -7]          12 [7, 16]
+   2        adj/the                          -1 [-2, -0]           1 [-0, 2]           1 [-0, 2]          -1 [-2, 0]          10 [8, 12]
+   3        a/to                              10 [8, 11]            7 [6, 9]         17 [15, 18]            8 [7, 9]         61 [56, 66]
+   4        recipient/theme                   13 [9, 16]         13 [10, 17]         19 [15, 22]         17 [13, 21]         50 [45, 55]
+   5        adj/adj                             6 [5, 8]            4 [3, 6]            6 [5, 8]            6 [4, 7]         21 [18, 26]
+   6        the/a                               3 [1, 4]           0 [-1, 1]            1 [0, 2]            2 [1, 3]         15 [11, 19]
+   7        verb/verb                         -2 [-3, 0]         -2 [-3, -1]         -1 [-3, -0]          -0 [-1, 1]          -2 [-5, 1]
+   sum of the single tokens                    26                  14                  36                  20                 176       
+
+-- The LAST tokens of the prime swapped (suffix), and the FIRST tokens (prefix): % of priming moved
+                                             trained s42           random 21               whole
+   last 1  from ./.                              1 [1, 2]         -2 [-2, -1]           9 [7, 10]
+   last 2  from theme/recipient                -2 [-5, 1]        -9 [-12, -6]         18 [13, 23]
+   last 3  from adj/the                        -1 [-4, 2]        -6 [-10, -3]         30 [25, 35]
+   last 4  from a/to                          13 [10, 16]           3 [-1, 6]         67 [61, 72]
+   last 5  from recipient/theme               30 [27, 33]         17 [14, 19]         89 [85, 94]
+   last 6  from adj/adj                       40 [38, 43]         25 [23, 27]       103 [99, 109]
+   last 7  from the/a                         48 [45, 50]         29 [27, 31]      111 [106, 117]
+   last 8  from verb/verb                     46 [43, 49]         29 [26, 32]      112 [105, 120]
+   first 1  up to subject/subject               1 [-1, 2]           1 [-0, 2]          -0 [-2, 2]
+   first 2  up to verb/verb                   -3 [-6, -1]         -3 [-5, -1]       -10 [-15, -5]
+   first 3  up to the/a                          4 [2, 6]            2 [0, 4]         27 [23, 31]
+   first 4  up to adj/adj                     16 [13, 20]         14 [10, 17]         62 [56, 68]
+   first 5  up to recipient/theme             32 [28, 36]         28 [23, 32]        94 [87, 101]
+   first 6  up to a/to                        46 [42, 50]         36 [31, 41]      113 [107, 120]
+   first 7  up to adj/the                     47 [43, 50]         34 [30, 37]      116 [110, 123]
+   first 8  up to theme/recipient             46 [43, 48]         30 [27, 32]      113 [108, 120]
+   first 9  up to ./.                         44 [41, 48]         28 [25, 31]      112 [106, 121]
+
+
+================ 's/of: 200 prime-target pairs, 68 target items; priming 48.4 points
+   e.g. prime The poor prisoner's nice ball is old. | The nice ball of the prisoner is old.    next sentence The monk's hat is blue. | The hat of the monk is blue.
+
+-- DONOR EFFECT when a part of the prime is swapped, or the donor's tokens are moved: % of priming [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      72 [67, 79]         51 [46, 57]         51 [46, 57]         53 [48, 58]       107 [95, 121]
+   only_marker              21 [18, 25]         17 [15, 20]         17 [15, 20]         13 [11, 15]         59 [54, 66]
+   only_verb             nan [nan, nan]      nan [nan, nan]      nan [nan, nan]      nan [nan, nan]      nan [nan, nan]
+   only_rest                43 [38, 48]         28 [24, 33]         28 [23, 32]         29 [25, 34]         66 [58, 75]
+   only_period                 1 [0, 1]            0 [0, 0]            1 [0, 1]            1 [0, 1]            3 [2, 3]
+   drop_marker              43 [38, 49]         29 [24, 34]         28 [24, 33]         30 [25, 35]         67 [59, 76]
+   no_marker_verb           43 [38, 49]         29 [24, 34]         28 [24, 33]         30 [25, 35]         67 [59, 76]
+   shuffle                  21 [18, 25]         19 [16, 22]         18 [15, 21]         20 [17, 23]       107 [95, 121]
+   mean                     19 [17, 22]         16 [14, 18]          11 [9, 13]         16 [14, 18]           8 [5, 10]
+   shift+1                  29 [25, 32]         26 [24, 29]         21 [18, 24]         31 [28, 36]        97 [86, 110]
+   shift-1                  35 [30, 40]         27 [23, 32]         38 [34, 43]         35 [31, 40]      119 [106, 136]
+
+-- The report's score for the same swaps: % of priming MOVED [95% interval]
+                            trained s42           random 21           random 22           random 23               whole
+   all                      57 [55, 59]         38 [35, 40]         36 [33, 39]         39 [37, 41]       104 [97, 111]
+   only_marker              19 [16, 22]         15 [13, 18]         15 [13, 17]          11 [9, 13]         54 [51, 58]
+   only_verb             nan [nan, nan]      nan [nan, nan]      nan [nan, nan]      nan [nan, nan]      nan [nan, nan]
+   only_rest                28 [24, 32]         16 [12, 20]          14 [9, 18]         16 [11, 20]         62 [60, 65]
+   only_period                 1 [0, 1]           0 [-0, 0]            1 [0, 1]            1 [1, 1]            3 [2, 4]
+   drop_marker              29 [25, 33]         16 [12, 20]         15 [10, 19]         16 [12, 20]         63 [61, 66]
+   no_marker_verb           29 [25, 33]         16 [12, 20]         15 [10, 19]         16 [12, 20]         63 [61, 66]
+   shuffle                  48 [47, 49]         39 [37, 42]         36 [33, 39]         41 [39, 43]       104 [97, 111]
+   mean                     22 [19, 25]         24 [20, 27]         17 [14, 21]         21 [19, 24]         54 [53, 55]
+   shift+1                  50 [49, 51]         42 [40, 44]         42 [39, 44]         42 [40, 44]        98 [93, 105]
+   shift-1                  54 [53, 56]         44 [42, 46]         42 [39, 44]         46 [44, 47]      110 [103, 118]
+   by direction, trained subspace (first number: prime of form 0 gets form 1's values; second: the reverse)
+   all                    20 /  93
+   only_marker             5 /  32
+   only_verb             nan / nan
+   only_rest               1 /  56
+   only_period             0 /   1
+   drop_marker             1 /  57
+   no_marker_verb          1 /  57
+   shuffle                 6 /  90
+   mean                    1 /  43
+   shift+1                 4 /  96
+   shift-1                11 /  98
+
+-- Control, donor of the SAME structure: % by which priming changes (0 = clean)
+                            trained s42           random 21           random 22           random 23               whole
+   all                      31 [22, 41]         27 [18, 38]         30 [21, 40]         28 [19, 38]          7 [-5, 21]
+   only_marker                 4 [2, 7]            4 [2, 6]            5 [3, 7]            4 [1, 6]          10 [3, 18]
+   only_verb                   0 [0, 0]            0 [0, 0]            0 [0, 0]            0 [0, 0]            0 [0, 0]
+   only_rest                29 [21, 37]         25 [17, 35]         27 [20, 35]         27 [20, 37]          7 [-5, 21]
+   only_period               -0 [-1, 1]           0 [-0, 1]          -0 [-1, 0]         -1 [-1, -0]          -0 [-2, 1]
+   drop_marker              28 [21, 37]         25 [17, 35]         27 [20, 35]         27 [20, 37]          7 [-5, 21]
+   no_marker_verb           28 [21, 37]         25 [17, 35]         27 [20, 35]         27 [20, 37]          7 [-5, 21]
+   shuffle               -53 [-60, -45]      -41 [-50, -32]      -36 [-45, -27]      -42 [-50, -34]          7 [-5, 21]
+   mean                     -6 [-12, 1]       -15 [-22, -8]       -13 [-21, -4]       -11 [-17, -5]      -92 [-95, -90]
+   shift+1               -43 [-50, -36]      -31 [-38, -23]      -42 [-49, -34]      -22 [-30, -13]        -3 [-14, 10]
+   shift-1               -39 [-47, -30]      -34 [-43, -24]         -7 [-16, 2]      -22 [-31, -12]          19 [6, 36]
+
+-- DONOR EFFECT when only ONE token of the prime is swapped, counted from the end (0 = the period): % of priming
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                 1 [0, 1]            0 [0, 0]            1 [0, 1]            1 [0, 1]            3 [2, 3]
+   1        pred/pred                          0 [-0, 0]           0 [-0, 0]            0 [0, 0]           0 [-0, 0]           0 [-1, 1]
+   2        is/is                              0 [-0, 1]            2 [1, 2]            3 [3, 4]            1 [1, 2]           9 [7, 11]
+   3        thing/owner                      18 [15, 22]           7 [4, 10]          12 [9, 15]           9 [6, 12]         33 [29, 38]
+   4        adj/the                             7 [6, 9]            4 [3, 5]            1 [0, 3]            7 [6, 9]         28 [23, 32]
+   5        's/of                            19 [16, 22]         16 [14, 19]         17 [14, 19]         12 [10, 15]         57 [52, 64]
+   6        owner/thing                         5 [3, 8]            6 [4, 8]            4 [2, 6]            3 [1, 5]         24 [18, 30]
+   sum of the single tokens                    50                  35                  38                  34                 154       
+
+-- Only ONE token of the prime swapped, counted from the end (0 = the period): % of priming moved
+   from end prime has (form 0/1)             trained s42           random 21           random 22           random 23               whole
+   0        ./.                                 1 [0, 1]           0 [-0, 0]            1 [0, 1]            1 [1, 1]            3 [2, 4]
+   1        pred/pred                        -2 [-4, -1]         -4 [-6, -3]         -3 [-4, -1]         -3 [-4, -2]           1 [-1, 3]
+   2        is/is                              0 [-0, 1]            1 [1, 2]            3 [2, 4]            1 [1, 2]           9 [7, 11]
+   3        thing/owner                       12 [8, 15]            4 [0, 7]           7 [4, 11]            4 [1, 7]         33 [30, 37]
+   4        adj/the                             7 [5, 8]            3 [2, 5]           0 [-1, 2]            6 [5, 8]         25 [21, 29]
+   5        's/of                            16 [13, 19]         14 [12, 17]         14 [12, 16]          10 [9, 12]         52 [49, 55]
+   6        owner/thing                        1 [-2, 3]            3 [1, 5]          -0 [-3, 2]          -0 [-2, 2]         23 [18, 27]
+   sum of the single tokens                    34                  22                  23                  19                 146       
+
+-- The LAST tokens of the prime swapped (suffix), and the FIRST tokens (prefix): % of priming moved
+                                             trained s42           random 21               whole
+   last 1  from ./.                              1 [0, 1]           0 [-0, 0]            3 [2, 4]
+   last 2  from pred/pred                     -2 [-3, -0]         -4 [-6, -2]            3 [1, 5]
+   last 3  from is/is                         -2 [-3, -0]         -3 [-4, -1]          10 [8, 13]
+   last 4  from thing/owner                    11 [8, 15]           3 [-1, 7]         39 [36, 43]
+   last 5  from adj/the                       24 [19, 28]          10 [6, 15]         53 [49, 56]
+   last 6  from 's/of                         45 [44, 47]         29 [26, 32]        98 [93, 105]
+   last 7  from owner/thing                   47 [41, 52]         34 [28, 39]         87 [78, 97]
+   first 1  up to owner/thing                  -0 [-2, 2]           1 [-1, 3]          13 [9, 17]
+   first 2  up to owner/of                    18 [13, 22]         15 [12, 18]         44 [39, 48]
+   first 3  up to 's/the                      38 [34, 42]         26 [23, 30]         68 [63, 72]
+   first 4  up to adj/owner                   51 [48, 53]         34 [31, 36]         88 [82, 94]
+   first 5  up to thing/owner                 56 [54, 59]         37 [35, 40]       100 [94, 107]
+   first 6  up to is/is                       57 [55, 59]         38 [35, 40]       103 [97, 110]
+   first 7  up to pred/pred                   57 [55, 59]         38 [35, 40]       103 [97, 110]
+   first 8  up to ./.                         49 [43, 54]         36 [32, 41]         90 [81, 99]
+
+saved results/sec44/prime_positions_cap200.csv

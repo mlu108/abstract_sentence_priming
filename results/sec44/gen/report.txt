@@ -1,0 +1,101 @@
+5474 labels for 5474 sentences; 0 missing
+labeller check, ACT/PAS: 120 of 121 known sentences right; errors: {('passive', 'other'): 1}
+labeller check, DO/PO: 114 of 114 known sentences right; errors: {}
+
+
+================ ACT/PAS: 2640 written sentences, 60 prime pairs; e.g. "The house blocks away in what looks like utter darkness."
+
+-- What GPT-2 writes, % of sentences [95% interval]
+   condition                                              passive            active       grammatical     n
+   no prime                                         17.9 [12, 24]     25.4 [21, 30]     92.9 [90, 96]   240
+   real active prime                                  8.8 [5, 13]     32.9 [27, 39]     95.8 [93, 98]   240
+   real passive prime                               27.9 [22, 35]     21.7 [16, 29]     97.1 [95, 99]   240
+   active prime + active donor, trained              12.1 [8, 17]     34.2 [27, 42]     96.2 [93, 98]   240
+   active prime + passive donor, trained            25.0 [18, 32]     23.3 [18, 30]     95.8 [93, 98]   240
+   passive prime + active donor, trained            13.3 [10, 17]     30.4 [25, 37]     95.0 [92, 98]   240
+   passive prime + passive donor, trained           22.1 [17, 28]     21.7 [17, 27]     95.8 [93, 98]   240
+   active prime + active donor, random               10.8 [7, 15]     30.4 [24, 37]     96.2 [94, 98]   240
+   active prime + passive donor, random               9.6 [5, 14]     33.8 [28, 40]     96.2 [94, 98]   240
+   passive prime + active donor, random             15.0 [10, 21]     29.2 [24, 36]     95.8 [93, 98]   240
+   passive prime + passive donor, random            17.5 [12, 22]     25.0 [20, 31]     94.6 [92, 98]   240
+
+-- Priming and donor effect, measured as: share of passive among all sentences
+   priming by a real prime:  19.2 [13, 26] points
+   donor effect, trained   10.8 [5, 17] points  =  56.5 [24, 103] % of priming
+   donor effect, random     0.6 [-4, 5] points  =   3.3 [-21, 28] % of priming
+
+-- Priming and donor effect, measured as: share of passive among active + passive sentences
+   priming by a real prime:  35.3 [22, 49] points
+   donor effect, trained   22.8 [12, 34] points  =  64.6 [30, 118] % of priming
+   donor effect, random     1.5 [-7, 11] points  =   4.3 [-21, 35] % of priming
+
+-- Variety among the sentences that have the structure (first number: sentences; then different verbs; then the most frequent)
+   real passive prime                         67 sentences,   51 different; in a random 30: 26.5 different; top: used 3, hit 3, blown 3, struck 2, killed 2
+   active prime + passive donor, trained      60 sentences,   51 different; in a random 30: 27.7 different; top: held 3, reduced 3, used 2, thrown 2, stuck 2
+   active prime + passive donor, random       23 sentences,   23 different; in a random 30: 23.0 different; top: hauled 1, picked 1, pulled 1, thrown 1, lifted 1
+   real active prime                          79 sentences,   62 different; in a random 30: 26.5 different; top: has 6, takes 4, holds 4, hits 3, breaks 2
+   passive prime + active donor, trained      73 sentences,   58 different; in a random 30: 26.5 different; top: takes 5, has 5, contains 3, have 3, keeps 2
+   passive prime + active donor, random       70 sentences,   58 different; in a random 30: 27.6 different; top: has 3, hits 3, reach 2, fills 2, contains 2
+   no prime, passive                          43 sentences,   38 different; in a random 30: 27.4 different; top: found 3, parked 2, born 2, reflected 2, catered 1
+   no prime, active                           61 sentences,   49 different; in a random 30: 26.0 different; top: had 6, have 3, has 3, takes 2, put 2
+
+-- Copied words: % of written sentences that contain a content word of the prime / of the donor (after the given start)
+   real active prime                            prime  14.6   donor   0.0
+   real passive prime                           prime  18.3   donor   0.0
+   active prime + active donor, trained         prime   6.2   donor   5.0
+   active prime + passive donor, trained        prime   4.2   donor   4.2
+   passive prime + active donor, trained        prime   5.4   donor   3.8
+   passive prime + passive donor, trained       prime   5.8   donor   4.6
+   active prime + active donor, random          prime   3.8   donor   7.5
+   active prime + passive donor, random         prime   2.9   donor   8.8
+   passive prime + active donor, random         prime   3.3   donor   6.2
+   passive prime + passive donor, random        prime   5.4   donor   7.5
+
+
+================ DO/PO: 2640 written sentences, 60 prime pairs; e.g. "The burglar sells it and realizes he's been stabbed and that he thinks it's a love confession."
+
+-- What GPT-2 writes, % of sentences [95% interval]
+   condition                                                   PO                DO       grammatical     n
+   no prime                                           9.6 [6, 14]     20.0 [14, 27]     95.8 [93, 98]   240
+   real DO prime                                    15.0 [10, 21]     39.6 [31, 48]    99.6 [99, 100]   240
+   real PO prime                                    22.9 [17, 30]     26.2 [20, 33]    97.9 [95, 100]   240
+   DO prime + DO donor, trained                      12.9 [8, 18]     43.3 [35, 52]    98.8 [97, 100]   240
+   DO prime + PO donor, trained                     23.8 [18, 30]     28.7 [21, 37]    98.3 [97, 100]   240
+   PO prime + DO donor, trained                     19.6 [14, 25]     34.2 [27, 41]     97.9 [96, 99]   240
+   PO prime + PO donor, trained                     18.3 [12, 25]     30.0 [22, 38]    98.3 [97, 100]   240
+   DO prime + DO donor, random                      15.4 [11, 20]     38.3 [30, 47]    98.8 [98, 100]   240
+   DO prime + PO donor, random                      15.8 [10, 21]     32.9 [25, 41]    97.1 [94, 100]   240
+   PO prime + DO donor, random                      21.2 [15, 28]     26.7 [20, 33]    99.6 [99, 100]   240
+   PO prime + PO donor, random                      21.7 [16, 28]     29.2 [23, 36]    99.6 [99, 100]   240
+
+-- Priming and donor effect, measured as: share of PO among all sentences
+   priming by a real prime:   7.9 [1, 15] points
+   donor effect, trained    4.8 [-1, 10] points  =  60.5 [35, 159] % of priming
+   donor effect, random     0.4 [-4, 5] points  =   5.3 [-31, 45] % of priming
+
+-- Priming and donor effect, measured as: share of PO among DO + PO sentences
+   priming by a real prime:  19.1 [7, 31] points
+   donor effect, trained   11.9 [2, 22] points  =  62.1 [33, 197] % of priming
+   donor effect, random     1.0 [-7, 10] points  =   5.4 [-23, 60] % of priming
+
+-- Variety among the sentences that have the structure (first number: sentences; then different things, receivers; then the most frequent)
+   real PO prime                              55 sentences,   30 different; 34 receivers; in a random 30: 19.1 different; top: it 16, pie 3, book 3, jug 2, banana 2
+   DO prime + PO donor, trained               57 sentences,   25 different; 46 receivers; in a random 30: 14.0 different; top: it 32, gun 2, letter 1, piece 1, jar 1
+   DO prime + PO donor, random                38 sentences,   21 different; 34 receivers; in a random 30: 17.2 different; top: it 16, bit 2, gun 2, tool 1, hat 1
+   real DO prime                              95 sentences,   78 different; 24 receivers; in a random 30: 28.1 different; top: pie 3, piece 3, something 3, envelope 2, glass 2
+   PO prime + DO donor, trained               82 sentences,   66 different; 31 receivers; in a random 30: 27.7 different; top: bottle 4, cup 3, packet 2, hat 2, gun 2
+   PO prime + DO donor, random                64 sentences,   56 different; 21 receivers; in a random 30: 28.2 different; top: box 3, bottle 2, piece 2, ration 2, knife 2
+   no prime, PO                               23 sentences,   22 different; 21 receivers; in a random 30: 22.0 different; top: advice 2, cards 1, orders 1, names 1, photos 1
+   no prime, DO                               48 sentences,   45 different; 19 receivers; in a random 30: 28.7 different; top: bag 3, one 2, what 1, card 1, chocolate 1
+
+-- Copied words: % of written sentences that contain a content word of the prime / of the donor (after the given start)
+   real DO prime                                prime  33.8   donor   0.0
+   real PO prime                                prime  30.4   donor   0.0
+   DO prime + DO donor, trained                 prime   8.8   donor   9.2
+   DO prime + PO donor, trained                 prime   5.0   donor  10.8
+   PO prime + DO donor, trained                 prime   8.8   donor   7.9
+   PO prime + PO donor, trained                 prime   9.6   donor   7.1
+   DO prime + DO donor, random                  prime   3.8   donor  13.8
+   DO prime + PO donor, random                  prime   3.8   donor  12.9
+   PO prime + DO donor, random                  prime   6.7   donor  12.1
+   PO prime + PO donor, random                  prime   6.7   donor  16.7
