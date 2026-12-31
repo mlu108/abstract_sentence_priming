@@ -47,6 +47,43 @@ def start_of(f, y, j):
     return " ".join(y["DO"][:3])                                                         # "The monk throws"
 
 
+def write(G, S, jobs, steps, batch, gen, done_cb=None):
+    """jobs: [(meta dict, prime text or None, donor text or None, subspace name or None, start)] -> rows with the written sentence.
+    The donor's values go to every token of the prime but the first; if the two differ in length, a token takes the donor's token at the nearest relative position (the last one takes the last)."""
+    dev, tok, rows = G.dev, G.m.tokenizer, []
+    for b in range(0, len(jobs), batch):
+        B = jobs[b:b + batch]; pre = [(G.ids(p) if p else []) for _, p, *_ in B]; seqs = [q + G.ids((" " if p else "") + st) for q, (_, p, _, _, st) in zip(pre, B)]; n0 = [len(s) for s in seqs]; T = max(n0) + steps
+        V = torch.zeros(len(B), 12, T, 768, device=dev); M = torch.zeros(len(B), T, 1, device=dev); done = [False] * len(B)
+        for i, (_, p, d, sub, _) in enumerate(B):
+            if d:
+                A = G.acts(d); n, nd = len(pre[i]), A.shape[1]; src = list(range(n)) if n == nd else [0] + [1 + round((t - 1) * (nd - 2) / max(1, n - 2)) for t in range(1, n)]
+                V[i, :, :n] = A[:, src]; M[i, 1:n, 0] = 1
+        groups = {sub: [i for i, j in enumerate(B) if j[3] == sub] for sub in {j[3] for j in B}}
+        for _ in range(steps):
+            x = torch.zeros(len(B), T, dtype=torch.long, device=dev)
+            for i, s in enumerate(seqs): x[i, :len(s)] = torch.tensor(s, device=dev)
+            last = torch.zeros(len(B), G.m.cfg.d_vocab)
+            for sub, ix in groups.items():                                            # one forward pass per subspace
+                hooks = []
+                if sub is not None:
+                    def hook_for(l, u=S[sub], ix=ix):
+                        def fn(h, hook): e = V[ix, l, :h.shape[1]] - h; return h + M[ix, :h.shape[1]] * (e @ u[l] @ u[l].T)
+                        return fn
+                    hooks = [(HOOK(l), hook_for(l)) for l in range(12)]
+                h = G.m.run_with_hooks(x[ix], return_type=None, stop_at_layer=12, fwd_hooks=hooks); pos = torch.tensor([len(seqs[i]) - 1 for i in ix], device=dev)
+                last[ix] = G.m.unembed(G.m.ln_final(h[torch.arange(len(ix), device=dev), pos][:, None]))[:, 0].float().cpu()
+            p = torch.softmax(last, -1); v, order = p.sort(-1, descending=True); v[v.cumsum(-1) - v > .9] = 0; nx = order.gather(1, torch.multinomial(v, 1, generator=gen))[:, 0].tolist()
+            for i, t in enumerate(nx):
+                if not done[i]: seqs[i].append(t); done[i] = any(e in tok.decode([t]) for e in END)
+            if all(done): break
+        for i, (m, p, d, sub, st) in enumerate(B):
+            w = tok.decode(seqs[i][n0[i]:]); cut = min([w.index(e) for e in END if e in w] or [len(w)]); sent = (st + w[:cut + 1]).replace("\n", "").strip()
+            rows.append(dict(m, prime=p, donor=d, subspace=sub, start=st, sentence=sent, complete=done[i] and "\n" not in w[:cut + 1]))
+        print(f"   {min(b + batch, len(jobs))} of {len(jobs)}", flush=True)
+        if done_cb: done_cb(rows)
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--device", default=""); ap.add_argument("--pairs", type=int, default=60); ap.add_argument("--samples", type=int, default=4); ap.add_argument("--steps", type=int, default=20)
     ap.add_argument("--families", default="AP,DP"); ap.add_argument("--batch", type=int, default=240); ap.add_argument("--seed", type=int, default=0); ap.add_argument("--out", default="results/sec44/gen/generated.jsonl"); a = ap.parse_args()
@@ -65,34 +102,9 @@ def main():
                         for kind in ("other", "same"): jobs.append((dict(cond=f"{sub}/{kind}", k=k), x["t"][k], z["t"][1 - k if kind == "other" else k], "trained" if sub == "trained" else f"random {21 + s % 2}", st))
             for m in jobs[-a.samples * 11:]: m[0].update(family=f, pair=j, item=i)
         print(f"[{f}] {len(J)} prime pairs, {len(jobs)} sentences to write; e.g. {J[0][1]['t'][0]} | {J[0][1]['t'][1]}  ->  {start_of(f, J[0][3], 0)} ...", flush=True)
-        for b in range(0, len(jobs), a.batch):
-            B = jobs[b:b + a.batch]; pre = [(G.ids(p) if p else []) for _, p, *_ in B]; seqs = [q + G.ids((" " if p else "") + st) for q, (_, p, _, _, st) in zip(pre, B)]; n0 = [len(s) for s in seqs]; T = max(n0) + a.steps
-            V = torch.zeros(len(B), 12, T, 768, device=dev); M = torch.zeros(len(B), T, 1, device=dev); done = [False] * len(B)
-            for i, (_, p, d, sub, _) in enumerate(B):
-                if d: V[i, :, :len(pre[i])] = G.acts(d); M[i, 1:len(pre[i]), 0] = 1
-            groups = {sub: [i for i, j in enumerate(B) if j[3] == sub] for sub in {j[3] for j in B}}
-            for _ in range(a.steps):
-                x = torch.zeros(len(B), T, dtype=torch.long, device=dev)
-                for i, s in enumerate(seqs): x[i, :len(s)] = torch.tensor(s, device=dev)
-                last = torch.zeros(len(B), G.m.cfg.d_vocab)
-                for sub, ix in groups.items():                                            # one forward pass per subspace
-                    hooks = []
-                    if sub is not None:
-                        def hook_for(l, u=S[sub], ix=ix):
-                            def fn(h, hook): e = V[ix, l, :h.shape[1]] - h; return h + M[ix, :h.shape[1]] * (e @ u[l] @ u[l].T)
-                            return fn
-                        hooks = [(HOOK(l), hook_for(l)) for l in range(12)]
-                    h = G.m.run_with_hooks(x[ix], return_type=None, stop_at_layer=12, fwd_hooks=hooks); pos = torch.tensor([len(seqs[i]) - 1 for i in ix], device=dev)
-                    last[ix] = G.m.unembed(G.m.ln_final(h[torch.arange(len(ix), device=dev), pos][:, None]))[:, 0].float().cpu()
-                p = torch.softmax(last, -1); v, order = p.sort(-1, descending=True); v[v.cumsum(-1) - v > .9] = 0; nx = order.gather(1, torch.multinomial(v, 1, generator=gen))[:, 0].tolist()
-                for i, t in enumerate(nx):
-                    if not done[i]: seqs[i].append(t); done[i] = any(e in tok.decode([t]) for e in END)
-                if all(done): break
-            for i, (m, p, d, sub, st) in enumerate(B):
-                w = tok.decode(seqs[i][n0[i]:]); cut = min([w.index(e) for e in END if e in w] or [len(w)]); sent = (st + w[:cut + 1]).replace("\n", "").strip()
-                rows.append(dict(m, prime=p, donor=d, subspace=sub, start=st, sentence=sent, complete=done[i] and "\n" not in w[:cut + 1]))
-            print(f"   {min(b + a.batch, len(jobs))} of {len(jobs)}", flush=True)
-            with open(out, "w") as fh: [fh.write(json.dumps(r) + "\n") for r in rows]
+        def save(part):
+            with open(out, "w") as fh: [fh.write(json.dumps(r) + "\n") for r in rows + part]
+        rows += write(G, S, jobs, a.steps, a.batch, gen, save)
     print(f"saved {len(rows)} sentences to {out}")
 
 

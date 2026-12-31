@@ -1,0 +1,155 @@
+9084 labels for 9084 sentences; 0 missing
+labeller check, "be" family: 79 of 80 known sentences right; errors: {('get_passive', 'passive_by'): 1}
+labeller check, "give" family: 60 of 60 known sentences right; errors: {}
+
+
+================ "be" family: 5580 written sentences, 60 items, 10 donor kinds; no prime: active 29, pas+by 1, pas 12, get-pas 1, prog 2, perfect 8, be+adj 4, be+place 7, other 36
+
+-- REAL PRIME: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other     ok
+   active                 48*        0         1         1         1         0         3         2        44      98
+   passive                31        12*        9         1         2         0         3         2        42      97
+   short passive          28         3        17*        0         2         2         2         4        42      98
+   get-passive            35         3         4         9*        1         1         1         2        44      98
+   progressive            19         0         3         0        38*        2         2         3        33      96
+   perfect                22         1         4         0         8        26*        4         5        31      93
+   adjective              27         1         1         1         6         5        27*        8        25      97
+   is + place             13         1         4         0        16         4         8        27*       26      96
+   by-locative            16         1         2         0        38*        2         2         8        32      96
+   intransitive           26         0         3         0         4         4         8         4        50*     97
+
+-- REAL PRIME: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other
+   active                +24*       -2        -4        -1       -12        -5        -3        -5        +8    own +23.6 [+14, +33], rank 1 of 9
+   passive                +5       +11*       +4        -1       -11        -5        -4        -5        +5    own +10.7 [+6, +16], rank 1 of 9
+   short passive          +2        +1       +13*       -1       -10        -3        -4        -3        +6    own +13.0 [+8, +18], rank 1 of 9
+   get-passive            +9        +1        -1        +9*      -12        -4        -6        -5        +8    own  +8.7 [+5, +14], rank 2 of 9; largest: active +9
+   progressive            -8        -2        -2        -1       +29*       -3        -4        -4        -5    own +29.1 [+22, +37], rank 1 of 9
+   perfect                -5        -2        -1        -1        -4       +23*       -2        -2        -7    own +23.4 [+16, +30], rank 1 of 9
+   adjective              +0        -2        -4        -1        -6        +1       +23*       +1       -13    own +23.5 [+17, +29], rank 1 of 9
+   is + place            -15        -2        -1        -1        +4        -0        +2       +23*      -12    own +23.1 [+15, +30], rank 1 of 9
+   by-locative           -12        -2        -3        -1       +30*       -3        -5        +1        -5    own +29.7 [+22, +38], rank 1 of 9
+   intransitive           -0        -2        -2        -1        -8        -1        +2        -3       +15*   own +14.6 [+6, +23], rank 1 of 9
+   own structure has the largest lift for 9 of 10 donor kinds; mean lift of the own structure +19.9 points [+16.4, +22.5]
+
+-- SWAP, TRAINED subspace: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other     ok
+   active                 45*        0         1         0         3         1         4         3        42      96
+   passive                31         1*       11         0         2         1         9         6        41      95
+   short passive          32         2        11*        0         4         3        12         3        32      95
+   get-passive            41         1         6         1*        1         3         6         1        42      97
+   progressive            23         1         2         0        24*        3         8         5        33      94
+   perfect                27         1         2         0         6        13*        9         4        38      99
+   adjective              23         0         1         1         5         5        24*        6        36      95
+   is + place             19         0         4         0        14         5        12        10*       37      97
+   by-locative            18         1         2         1        19*        4         8        12        36      97
+   intransitive           31         0         2         0         4         4        11         4        43*     95
+
+-- SWAP, TRAINED subspace: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other
+   active                +18*       -1        -3        -0        -6        -3        -7        -3        +5    own +17.9 [+10, +25], rank 1 of 9
+   passive                +2        +0*       +7        -0        -7        -4        -1        +0        +3    own  +0.0 [-1, +1], rank 5 of 9; largest: pas +7
+   short passive          +4        +2        +7*       -0        -4        -2        +2        -2        -6    own  +7.2 [+2, +13], rank 1 of 9
+   get-passive           +13        +0        +2        +0*       -8        -2        -5        -5        +4    own  +0.4 [-0, +2], rank 4 of 9; largest: active +13
+   progressive            -7        +1        -3        -0       +18*       -1        -2        -0        -5    own +17.8 [+12, +24], rank 1 of 9
+   perfect                -2        +0        -2        -0        -3       +10*       -1        -1        -0    own +10.1 [+5, +16], rank 1 of 9
+   adjective              -6        -1        -4        +0        -4        +1       +15*       +0        -2    own +15.0 [+8, +22], rank 1 of 9
+   is + place            -11        -1        -0        -0        +6        +1        +1        +5*       -1    own  +5.1 [+1, +10], rank 2 of 9; largest: prog +6
+   by-locative           -12        +0        -3        +0       +12*       -0        -2        +8        -3    own +12.3 [+7, +18], rank 1 of 9
+   intransitive           +2        -1        -2        -0        -4        +0        +0        -2        +6*   own  +6.0 [-3, +15], rank 1 of 9
+   own structure has the largest lift for 7 of 10 donor kinds; mean lift of the own structure +9.2 points [+7.2, +11.3]
+
+-- SWAP, RANDOM subspaces: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other     ok
+   active                 39*        1         1         0         3         2         6         3        46      97
+   passive                28         1*        2         0         4         2        11        11        41      93
+   short passive          30         1         1*        0         7         3         8         6        45      97
+   get-passive            37         0         1         1*        2         1         7         3        50      96
+   progressive            26         2         2         0         5*        3        11         7        44      96
+   perfect                31         1         2         1         6         6*       12         7        36      97
+   adjective              27         1         2         0         1         3        18*        6        42      94
+   is + place             29         0         2         0         4         3         9         6*       48      93
+   by-locative            26         0         1         0        13*        2         8         8        43      96
+   intransitive           36         1         1         0         3         2        11         4        42*     96
+
+-- SWAP, RANDOM subspaces: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind          active    pas+by       pas   get-pas      prog   perfect    be+adj  be+place     other
+   active                 +9*       -0        -0        -0        -2        -1        -4        -4        +2    own  +9.0 [+2, +17], rank 1 of 9
+   passive                -3        -0*       +1        -0        -1        -0        +1        +6        -3    own  -0.1 [-1, +1], rank 4 of 9; largest: be+place +6
+   short passive          -1        -0        -1*       -0        +2        +1        -2        +0        +1    own  -1.0 [-2, +0], rank 8 of 9; largest: prog +2
+   get-passive            +7        -1        -1        +0*       -3        -2        -4        -3        +7    own  +0.5 [-0, +2], rank 3 of 9; largest: other +7
+   progressive            -6        +1        +1        -0        +0*       +1        +1        +1        +1    own  +0.3 [-3, +4], rank 7 of 9; largest: be+place +1
+   perfect                +0        +1        +1        +0        +1        +3*       +2        +1        -9    own  +3.3 [+0, +7], rank 1 of 9
+   adjective              -5        +1        +1        -0        -4        +1        +9*       -1        -2    own  +8.8 [+3, +15], rank 1 of 9
+   is + place             -2        -1        +1        -0        -1        +0        -1        -1*       +5    own  -0.6 [-4, +3], rank 5 of 9; largest: other +5
+   by-locative            -5        -1        -1        -0        +9*       -1        -2        +2        -0    own  +9.0 [+4, +15], rank 1 of 9
+   intransitive           +6        -0        -0        -0        -2        -1        +1        -2        -2*   own  -1.7 [-8, +5], rank 8 of 9; largest: active +6
+   own structure has the largest lift for 4 of 10 donor kinds; mean lift of the own structure +2.7 points [+1.3, +4.3]
+
+   similarity of the whole lift table to the real primes' table, trained: r = 0.85
+
+   similarity of the whole lift table to the real primes' table, random: r = 0.50
+
+
+================ "give" family: 3420 written sentences, 60 items, 6 donor kinds; no prime: DO 11, PO 9, to+place 5, for+pers 1, other PP 34, one obj 29, other 11
+
+-- REAL PRIME: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other     ok
+   DO                     23*        9         4         2        26        29         7      98
+   PO                     16        14*        8         1        26        25        10     100
+   for-dative             13        10         6         4*       27        27        14      99
+   goal                   12        12         7*        1        33        24        12      98
+   V NP PP (on)           10        11         2         1        32*       33        11      99
+   active                 14         7         7         1        25        33*       13      99
+
+-- REAL PRIME: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other
+   DO                    +10*       -2        -1        +0        -3        +1        -5    own  +9.8 [+4, +16], rank 1 of 7
+   PO                     +2        +5*       +3        -1        -3        -4        -1    own  +4.7 [-0, +10], rank 1 of 7
+   for-dative             -2        -1        -0        +3*       -2        -2        +3    own  +3.4 [+1, +7], rank 1 of 7
+   goal                   -4        +2        +1*       -1        +6        -5        +1    own  +1.2 [-2, +5], rank 3 of 7; largest: other PP +6
+   V NP PP (on)           -6        +1        -4        -1        +5*       +5        -0    own  +5.1 [-1, +12], rank 2 of 7; largest: one obj +5
+   active                 -0        -5        +2        -1        -4        +5*       +3    own  +5.2 [-1, +12], rank 1 of 7
+   own structure has the largest lift for 4 of 6 donor kinds; mean lift of the own structure +4.9 points [+2.6, +7.8]
+
+-- SWAP, TRAINED subspace: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other     ok
+   DO                     16*        4         6         1        21        41        10      99
+   PO                     13         9*        9         0        26        32        11      97
+   for-dative             17         9         5         1*       26        31        11      98
+   goal                   14         7         8*        0        29        28        13      98
+   V NP PP (on)           16         9         6         0        21*       34        13      97
+   active                 16         7         5         1        22        39*       10      99
+
+-- SWAP, TRAINED subspace: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other
+   DO                     +1*       -4        -1        +1        -4        +8        -2    own  +0.8 [-5, +6], rank 3 of 7; largest: one obj +8
+   PO                     -3        +1*       +3        -1        +2        -3        -0    own  +1.4 [-3, +6], rank 3 of 7; largest: to+place +3
+   for-dative             +2        +2        -2        +1*       +2        -4        -0    own  +0.8 [-1, +3], rank 4 of 7; largest: PO +2
+   goal                   -1        -1        +2*       -1        +6        -7        +2    own  +2.1 [-2, +6], rank 2 of 7; largest: other PP +6
+   V NP PP (on)           +1        +2        -1        -1        -4*       +0        +2    own  -3.7 [-9, +2], rank 7 of 7; largest: other +2
+   active                 +1        -1        -2        +0        -2        +6*       -2    own  +6.2 [+0, +13], rank 1 of 7
+   own structure has the largest lift for 1 of 6 donor kinds; mean lift of the own structure +1.3 points [-1.0, +3.6]
+
+-- SWAP, RANDOM subspaces: % of written sentences with each structure (* = the donor's own structure); ok = % grammatical
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other     ok
+   DO                      9*        8         5         0        22        42        14      97
+   PO                     10         4*        7         1        24        39        14      96
+   for-dative             11         6         8         1*       26        34        16      99
+   goal                   12         6         4*        1        26        41        11      99
+   V NP PP (on)           16         6         8         0        17*       46         8      98
+   active                 16         3         7         0        24        36*       14      97
+
+-- SWAP, RANDOM subspaces: LIFT = % minus the mean of the other donor kinds, in points. Own structure [95% interval]; the structure with the largest lift in the row
+   donor kind              DO        PO  to+place  for+pers  other PP   one obj     other
+   DO                     -4*       +4        -2        -1        -2        +3        +2    own  -3.9 [-8, +0], rank 7 of 7; largest: PO +4
+   PO                     -3        -1*       +1        +1        +2        -1        +1    own  -1.1 [-4, +2], rank 6 of 7; largest: other PP +2
+   for-dative             -2        +0        +1        +0*       +4        -7        +3    own  +0.1 [-1, +1], rank 5 of 7; largest: other PP +4
+   goal                   -1        +0        -3*       +1        +3        +1        -2    own  -2.6 [-5, +0], rank 7 of 7; largest: other PP +3
+   V NP PP (on)           +5        +0        +1        -1        -8*       +8        -6    own  -7.8 [-13, -3], rank 7 of 7; largest: one obj +8
+   active                 +4        -3        +1        -1        +2        -5*       +2    own  -4.7 [-12, +3], rank 7 of 7; largest: DO +4
+   own structure has the largest lift for 0 of 6 donor kinds; mean lift of the own structure -3.3 points [-5.1, -1.4]
+
+   similarity of the whole lift table to the real primes' table, trained: r = 0.40
+
+   similarity of the whole lift table to the real primes' table, random: r = -0.14

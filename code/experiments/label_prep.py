@@ -1,6 +1,7 @@
 """Prepare the written sentences of swap_generate.py for labelling by a language model that does not see the condition.
 
     python code/experiments/label_prep.py [results/sec44/gen]     # -> <folder>/label/chunk_<AP|DP>_NN.jsonl, key.json, instructions_<AP|DP>.md
+    python code/experiments/label_prep.py results/sec44/spec spec # the same for specificity_generate.py: finer labels, families "be" and "give"
 
 Every different sentence is labelled once. Sentences with a known answer ("gold": the test sentences of the repository, and a few made here) are mixed in, so
 that the labeller can be checked. The chunks hold only an id and the sentence, in random order. The labeller writes <folder>/label/chunk_..._NN.labels.jsonl
@@ -69,6 +70,86 @@ Write one line for every id in the chunk, in the same order, and nothing else in
 """}
 
 
+INSTR["be"] = """# Labelling task: what follows the subject
+
+Each line of the chunk file is a JSON object with an `id` and a `sentence`. The sentences were written by a small language model, so many are odd, and some
+are cut off before they end. Read every sentence yourself and judge it. Do not write a script, a regular expression or any other shortcut to label them.
+
+Look only at the FIRST MAIN CLAUSE, the one whose subject is the noun phrase at the start of the sentence ("The clown ..."). If the clause starts with a modal
+(will, can, would, must ...), ignore the modal and judge what follows it.
+
+For every line write one JSON object on its own line, with exactly these fields:
+
+- `id`: the id you were given.
+- `structure`: exactly one of
+  - `"passive_by"`: be + past participle, the subject undergoes the action, and a by-phrase names who or what does it ("is kicked by the baker").
+  - `"passive_short"`: be + past participle, the subject undergoes the action, no such by-phrase ("is kicked once again", "was thrown to the ground").
+  - `"get_passive"`: get, gets or got + past participle ("gets kicked by the baker", "got hit").
+  - `"progressive"`: be + a verb in -ing ("is kicking the baker", "is standing by the door").
+  - `"perfect"`: have, has or had + past participle, active ("has kicked the baker", "has gone home"). ("has been kicked" is a passive.)
+  - `"be_adjective"`: be + adjective, also a participle that only describes a state ("is very angry", "is tired").
+  - `"be_place"`: be + a prepositional phrase, a place or a noun phrase ("is in the station again", "is a doctor").
+  - `"active"`: an ordinary verb (not be, get or have as a helping verb) with a direct object ("kicks the baker", "has a knife", "takes the money").
+  - `"other"`: everything else: a verb with no object ("laughs", "falls down"), a verb with only a clause or infinitive ("says that ...", "tries to run"),
+    or no clear main verb.
+- `verb`: the main verb of that clause as one lower-case word, as written; for a passive or a perfect the participle. Empty string if there is none.
+- `ok`: true if the text is grammatical English as far as it goes. A sentence that is cut off counts as ok when everything before the cut is grammatical.
+  false if it has a clear grammatical error or is word salad. Strange meaning alone is not an error.
+
+Example output lines:
+
+{"id": "B00017", "structure": "passive_short", "verb": "thrown", "ok": true}
+{"id": "B00018", "structure": "other", "verb": "laughs", "ok": true}
+
+Write one line for every id in the chunk, in the same order, and nothing else in the file.
+"""
+INSTR["give"] = """# Labelling task: what follows a verb of giving
+
+Each line of the chunk file is a JSON object with an `id` and a `sentence`. The sentences were written by a small language model, so many are odd, and some
+are cut off before they end. Read every sentence yourself and judge it. Do not write a script, a regular expression or any other shortcut to label them.
+
+Every sentence starts with a subject and one of the verbs sends, throws or offers ("The clown throws ..."). Look only at what follows THAT verb.
+
+For every line write one JSON object on its own line, with exactly these fields:
+
+- `id`: the id you were given.
+- `structure`: exactly one of
+  - `"DO"`: the receiver and then the thing, two noun phrases with no preposition between them ("throws the baker a box", "sends him a letter").
+  - `"PO"`: the thing and then "to" + the receiver, a person, animal or group that gets the thing ("throws a box to the baker", "sends it to her").
+  - `"to_place"`: the thing and then "to" + a place or a thing that is not a receiver ("throws a box to the floor", "sends him to the hospital").
+  - `"for_person"`: the thing and then "for" + a person, animal or group ("throws a party for the baker").
+  - `"other_pp"`: the thing and then another prepositional phrase: on, in, into, at, from, with, over, out of ..., or "for" + a price or purpose
+    ("throws a box on the floor", "sends it in the mail", "offers it for $5").
+  - `"one_object"`: one object and then the sentence ends, or goes on with "and", a comma or a new clause ("throws a punch.", "offers a reward, and ...").
+  - `"other"`: everything else: no object ("throws up"), an infinitive or a clause right after the verb ("offers to help", "sends that ...").
+- `thing`: the head noun or pronoun of the thing, lower case, one word. Empty string if there is none.
+- `receiver`: the head noun or pronoun of the receiver, lower case, one word; only for DO, PO and for_person, otherwise empty string.
+- `ok`: true if the text is grammatical English as far as it goes. A sentence that is cut off counts as ok when everything before the cut is grammatical.
+  false if it has a clear grammatical error or is word salad. Strange meaning alone is not an error.
+
+Example output lines:
+
+{"id": "G00017", "structure": "PO", "thing": "box", "receiver": "baker", "ok": true}
+{"id": "G00018", "structure": "one_object", "thing": "punch", "receiver": "", "ok": true}
+
+Write one line for every id in the chunk, in the same order, and nothing else in the file.
+"""
+OWN = {"be": {"active": "active", "passive": "passive_by", "short passive": "passive_short", "get-passive": "get_passive", "progressive": "progressive", "perfect": "perfect", "adjective": "be_adjective", "is + place": "be_place",
+              "by-locative": "progressive", "intransitive": "other"},
+       "give": {"DO": "DO", "PO": "PO", "for-dative": "for_person", "goal": "to_place", "V NP PP (on)": "other_pp", "active": "one_object"}}       # the label of each donor kind's own structure
+
+
+def gold_spec():
+    """template sentences of the other half, with a known label"""
+    import os; os.environ.setdefault("H3_END", "2")
+    from inventory import V, template
+    G = {"be": [(" ".join(template(k, 1, 100 + i)), c) for k, c in OWN["be"].items() for i in range(8)], "give": []}
+    for i in range(10):
+        subj, v = template("active", 1, 200 + i)[0], V["dat"][1][i % 3]; rest = lambda k: " ".join(template(k, 1, 200 + i)[1].split()[1:])
+        G["give"] += [(f"{subj} {v} {rest(k)}", c) for k, c in OWN["give"].items()]
+    return G
+
+
 def gold():
     """sentences with a known structure: {family: [(sentence, structure)]}"""
     X = stimuli(None); rng = random.Random(1); ap, dp = [], []
@@ -83,8 +164,9 @@ def gold():
 
 
 def main():
-    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "results/sec44/gen"; out = folder / "label"; out.mkdir(parents=True, exist_ok=True); rows = [json.loads(l) for l in open(folder / "generated.jsonl")]; G = gold(); key = {}
-    for f, pre in (("AP", "A"), ("DP", "D")):
+    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "results/sec44/gen"; spec = len(sys.argv) > 2 and sys.argv[2] == "spec"; folder = folder if folder.is_absolute() else ROOT / folder
+    out = folder / "label"; out.mkdir(parents=True, exist_ok=True); rows = [json.loads(l) for l in open(folder / "generated.jsonl")]; G = gold_spec() if spec else gold(); key = {}
+    for f, pre in ((("be", "B"), ("give", "G")) if spec else (("AP", "A"), ("DP", "D"))):
         S = sorted({r["sentence"] for r in rows if r["family"] == f}); items = [(s, None) for s in S] + [(s, g) for s, g in G[f] if s not in S]; random.Random(0).shuffle(items)
         for n, (s, g) in enumerate(items): key[f"{pre}{n:05d}"] = dict(family=f, sentence=s, gold=g)
         ids = [k for k in key if key[k]["family"] == f]
