@@ -28,15 +28,35 @@ Random subspaces, strength 8 & 23.6 & 31.6 & 15.4 & 29.9 & 11.8 & 2.8 & 1.6 & 9.
 }
 \newcommand{\clusterappendix}{
 \ifjoint\else\clearpage\fi\appendix
-\section{Appendix: sentences do not cluster by structure}
-33 held-out sentences for each of 11 structures; the effect of sentence length is removed.
-\begin{center}\footnotesize\begin{tabular}{@{}lccc|cc@{}}\toprule
- & \multicolumn{3}{c|}{\textbf{The sentence itself}} & \multicolumn{2}{c}{\textbf{After the swap, closest to \ldots}}\\
- & nearest mean (\%) & silhouette & ARI & donor's structure (\%) & own structure (\%)\\\midrule
-\textbf{Trained subspace} & \ifjoint 49\else 43\fi & 0.00 & 0.06 & \textbf{\ifjoint 16\else 23\fi} & \textbf{\ifjoint 30\else 16\fi}\\
-Random (3 draws) & 47--53 & 0.00--0.01 & 0.04--0.06 & 9--10 & 38--39\\
-Whole representation & 52 & 0.01 & 0.05 & 32 & 8\\\bottomrule
-\end{tabular}\tabnote{Nearest mean: the structure is found by the closest class average; chance is 9\%. Silhouette and ARI (adjusted Rand index): 0 = no clusters, 1 = perfect.}\end{center}
-\fig{cluster}{Map of the subspace (t-SNE). Every panel of a row shows the same sentences, with one structure in colour (after the swap: the donor's).}
-\concl{There are no clusters, and the trained subspace is not better than a random one. After the swap, however, sentences do move towards the donor's structure (\ifjoint 16\else 23\fi\% against 9--10\% with random subspaces). So structure shows in what the subspace \emph{does}, not in how sentences are arranged in it.}
+\section{Appendix: do sentences cluster by structure? A test of every layer}\label{sec:cluster}
+\textbf{What we changed.} An earlier test found no clusters. It joined all 12 layers and grouped natural sentences only by structure. Here we test every layer alone, compare several groupings, and always let the \emph{same} next sentence follow (4 of them, one at a time).
+\begin{itemize}
+\item \textbf{Natural sentences} (held out): grouped by the same structure, content word, three-word phrase or first two words.
+\item \textbf{Invented sentences:} 512 sentences of exactly 11 tokens. All 8 structures occur equally often with all 8 sets of nouns, so the same sentences can be grouped by structure or by nouns.
+\item \textbf{Invented, no shared word:} 480 sentences of 6 structures. We compare only sentences without a single word in common, not even \ex{the}. Word overlap cannot help here.
+\item \textbf{Score:} how often two sentences of one group are closer than two of different groups (50\% = no clusters, 100\% = perfect). For structure, we compare only sentences with different content words; for the other groupings, only sentences with different structures. Mean of 3 draws of sentences and 3 training seeds.
+\end{itemize}
+\fig{cluster_layers}{Clustering in every layer. Top: mean over the words of the sentence. Bottom: first word of the next sentence. Shaded: range of 20 random subspaces.}
+\fig{cluster_tsne}{Map of the trained subspace (t-SNE) for the invented sentences. Both rows show the same points: coloured by structure (top) and by nouns (bottom).}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabular}{@{}llccccccc@{}}\toprule
+\multicolumn{2}{@{}l}{\textbf{Clusters found without labels (ARI), by layer}} & 0 & 2 & 4 & 6 & 8 & 9 & 11\\\midrule
+\textbf{Natural} & structure & 0.03 & 0.04 & 0.08 & 0.06 & 0.06 & 0.06 & 0.06\\
+ & content word & 0.22 & 0.23 & 0.14 & 0.11 & 0.13 & 0.15 & 0.13\\
+ & first two words & 0.15 & 0.33 & 0.43 & 0.48 & 0.61 & 0.55 & 0.45\\
+ & three-word phrase & 0.42 & 0.50 & 0.70 & 0.70 & 0.64 & 0.69 & 0.59\\\midrule
+\textbf{Invented} & structure & $-0.01$ & 0.05 & \textbf{0.59} & \textbf{0.88} & \textbf{0.82} & \textbf{0.97} & \textbf{0.79}\\
+ & \quad random subspaces & 0.06 & 0.00 & 0.27 & 0.72 & 0.76 & 0.84 & 0.67\\
+ & nouns & \textbf{1.00} & \textbf{0.79} & 0.12 & 0.00 & 0.00 & $-0.01$ & 0.00\\
+ & \quad random subspaces & 0.81 & 0.93 & 0.39 & 0.04 & 0.02 & 0.00 & 0.02\\\bottomrule
+\end{tabular}\tabnote{k-means on the mean over the words, compared with the true groups: 0 = chance, 1 = perfect. Trained subspace, seed 42. Random: mean of 3 subspaces.}\end{center}
+\begin{itemize}
+\item \textbf{There is a trend over layers: first words, then structure.} In the invented sentences, layers 0--2 group by shared nouns, and layers 6--9 by structure.
+\item \textbf{The structure clusters are not only shared words.} Without any shared word, the score still rises from 70\% (layer 0) to 85\% (layer 8).
+\item \textbf{The state at the next sentence shows it too.} At its first word, structure peaks in layers 7--8 (92\%). In layer 11 the nouns come back (nouns 84\%, structure 82\%).
+\item \textbf{The next sentence must be the same.} If it differs, structure falls from 92\% to 64\% at most, because the next word itself then explains 66--95\% of the variance.
+\item \textbf{Natural sentences show only a weak version.} Structure scores 59--64\%, also without shared words. They group much more by shared phrases and first words.
+\item \textbf{Most of this belongs to GPT-2, not to our subspace.} Random subspaces and the whole representation show the same trend. But the trained subspace is more structural and less lexical: without shared words, all 3 seeds are above all 20 random subspaces in layers 5--8 and 11 (invented) and 1--4 and 7--10 (natural). It is also \emph{below} random for nouns or content words in several middle and late layers.
+\item \textbf{DO and PO lie next to each other} on the map. They also use the same verbs here (\ex{gave}, \ex{sent}, \ldots), so we cannot tell whether this is shared structure or shared verb type.
+\end{itemize}
+\concl{Sentences do cluster by structure, in the middle layers (about 5--9), when the content is controlled. Early layers cluster by words. In natural sentences the clusters are weak. The trained subspace makes the structural grouping clearer, but does not create it.}
 }

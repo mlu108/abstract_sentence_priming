@@ -11,3 +11,5 @@ slurm_*.out
 *.toc
 .DS_Store
 *.synctex.gz
+results/cluster_layers/*.pt
+!results/cluster_layers/synth_0.pt

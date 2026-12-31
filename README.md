@@ -92,11 +92,12 @@ To run an experiment again, start its group. `python code/jobs.py list` shows ev
 | 3.4 Single layers | `layer`; also `joint`, `perlayer` | 1 |
 | 4.1 Priming and leakage against 20 random subspaces | `stats` | 20 |
 | 4.2 Three training seeds | `train_seeds`, then `seeds` | 10 + 5 |
-| 4.3–4.5 Frames, tokens, steering; Appendix A: clusters | `joint`, `perlayer` | 12 + 28 |
+| 4.3–4.5 Frames, tokens, steering | `joint`, `perlayer` | 12 + 28 |
 | 3.5 Sweep of λ | `train_sweep`, then `sweep` | 21 + 16 |
+| Appendix A: clusters in every layer | `clusters` | 9 |
 | Appendix B: joint against per-layer training | no new jobs (`stats`, `effects`, `report`) | |
 | Appendix C: effect against steering strength | `curve` (30 minutes each), then `generated` | 4 + 4 |
-| Numbers and figures | `report` (`generated` needs spaCy) | 13 + 2 |
+| Numbers and figures | `report` (`generated` needs spaCy) | 14 + 2 |
 
 - **Time:** most jobs take 1 to 8 minutes, training jobs 5 to 20. `python code/jobs.py run stats` runs a group one by one; `run stats 3` runs only job 3. On a Slurm cluster use [`slurm_example.sh`](slurm_example.sh).
 - **Order:** `perlayer` before `joint` (they share the steering baselines), and `report` last.

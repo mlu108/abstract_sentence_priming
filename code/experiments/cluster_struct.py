@@ -1,4 +1,4 @@
-"""Appendix: do sentences cluster by structure inside the subspace? -> $H3_OUT/cluster.{pt,csv}
+"""Earlier cluster test, all layers joined (replaced in the report by cluster_layers.py) -> $H3_OUT/cluster.{pt,csv}
 
 Held-out sentences of 12 structures (sets2.KEYS), 9-13 tokens; the mean of every length is removed (length must not help).
 context   a real context sentence projected into the subspace: mean over its tokens and its last token, all 12 layers
