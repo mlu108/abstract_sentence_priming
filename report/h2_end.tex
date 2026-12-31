@@ -9,6 +9,26 @@ A real prime & 0.25 [0.16, 0.33] & 5.28 [5.09, 5.48]\\
 \textbf{Steering, trained subspace} & \textbf{\ifjoint 0.13 [0.11, 0.15]\else 0.21 [0.19, 0.23]\fi} & \textbf{\ifjoint 1.61 [1.48, 1.74]\else 1.63 [1.52, 1.75]\fi}\\
 Steering, random (3 draws) & 0.05--0.08 & 0.95--1.04\\\bottomrule
 \end{tabular}\end{center}
+\textbf{Does each direction raise its own structure the most?} The heat map shows one strength. Here we follow every structure over all strengths: does steering DO raise DO more than all other structures, or also similar ones?
+\fig{cross_natural}{Natural sentences. Panel: the steered structure. Line: change of $\log P$ (POS, per word) for next sentences of each structure; thick = the steered one. Names: the highest lines at strength 8. Every panel has its own scale; commands (not one of the six) often fall below the panel.}
+\fig{cross_classic}{Classic sentences, as in the heat map (change of $\log P$ of the whole sentence, 21 structures).}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}l|cll|cll@{}}\toprule
+ & \multicolumn{3}{c|}{\textbf{Natural} (12 structures)} & \multicolumn{3}{c}{\textbf{Classic} (21 structures)}\\
+\textbf{Steered} & Rank & Strongest other & Own $-$ partner & Rank & Strongest other & Own $-$ partner\\\midrule
+Active & 4 & V to V & $-0.00$ [$-0.14$, 0.13] & 2 & object control & \textbf{2.01} [1.55, 2.48]\\
+Passive & 2 & 's & 0.96 [$-0.15$, 2.05] & \textbf{1} & get-passive & \textbf{3.30} [2.99, 3.62]\\
+DO & \textbf{1} & V to V & 0.48 [$-0.43$, 1.37] & \textbf{1} & object control & \textbf{1.39} [0.86, 1.90]\\
+PO & 2 & V to V & \textbf{0.25} [0.02, 0.47] & \textbf{1} & for-dative & \textbf{0.77} [0.36, 1.19]\\
+'s & \textbf{1} & V to V & \textbf{0.84} [0.31, 1.39] & \textbf{1} & of & \textbf{1.11} [0.53, 1.67]\\
+of & 2 & V PP & 0.22 [$-0.15$, 0.63] & \textbf{1} & 's & \textbf{3.47} [3.02, 3.92]\\\bottomrule
+\end{tabular}\tabnote{Strength 4. Rank 1: the direction raises its own structure the most. Partner: active/passive, DO/PO, 's/of. [95\% interval] over contexts and test sentences; bold: rank 1, or interval above 0.}\end{center}
+\begin{itemize}
+\item \textbf{DO: yes.} Steering DO raises DO the most at strengths 2, 4 and 8, for natural and classic sentences. In the natural test, however, its lead is not significant (12 test sentences per structure).
+\item \textbf{PO: only just.} In the classic test, PO wins at strength 4, but similar structures follow closely: \ex{for}-dative (6.1 against 6.8) and DO (6.0). At strengths 2 and 8 it is not first. In the natural test, it raises V to V and the passive as much as PO.
+\item \textbf{All structures (strength 4):} the own structure is raised the most for 6 of 12 (natural) and 17 of 21 (classic). By chance, it would be 1.
+\item \textbf{Similar structures rise together:} passive with \textit{get}-passive, PO with \ex{for}-dative, 's with \textit{of}. So a direction carries a family of structures, with its own structure usually first.
+\item \textbf{Random subspaces give the same ranking} (on average 5.0 of 12 and 17.7 of 21). So the order comes from GPT-2. What our subspace adds is size: the lead over the partner is larger than in all three random subspaces for DO, PO, passive and \textit{of} in both tests (strength 4).
+\end{itemize}
 \textbf{Does steering also change what the model writes?} The model continues 48 unrelated contexts (768 sentences per direction and strength). We count the sentences that have the structure:
 \begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lccccccccc@{}}\toprule
 \textbf{Sentences with the structure (\%)} & Passive & Modal & Perfect & Command & Adjective & DO & PO & 's & of\\\midrule
@@ -55,8 +75,13 @@ Random subspaces, strength 8 & 23.6 & 31.6 & 15.4 & 29.9 & 11.8 & 2.8 & 1.6 & 9.
 \item \textbf{The state at the next sentence shows it too.} At its first word, structure peaks in layers 7--8 (92\%). In layer 11 the nouns come back (nouns 84\%, structure 82\%).
 \item \textbf{The next sentence must be the same.} If it differs, structure falls from 92\% to 64\% at most, because the next word itself then explains 66--95\% of the variance.
 \item \textbf{Natural sentences show only a weak version.} Structure scores 59--64\%, also without shared words. They group much more by shared phrases and first words.
-\item \textbf{Most of this belongs to GPT-2, not to our subspace.} Random subspaces and the whole representation show the same trend. But the trained subspace is more structural and less lexical: without shared words, all 3 seeds are above all 20 random subspaces in layers 5--8 and 11 (invented) and 1--4 and 7--10 (natural). It is also \emph{below} random for nouns or content words in several middle and late layers.
+\item \textbf{Most of this belongs to GPT-2, not to our subspace.} Random subspaces show the same trend, and the whole representation (768 dimensions instead of 64) groups sentences even better, by structure and by words. But compared with random subspaces of the same size, ours is more structural and less lexical (figure below).
 \item \textbf{DO and PO lie next to each other} on the map. They also use the same verbs here (\ex{gave}, \ex{sent}, \ldots), so we cannot tell whether this is shared structure or shared verb type.
+\end{itemize}
+\fig{cluster_random}{The trained subspace against 20 random subspaces, in every layer (mean over the words of the sentence). Orange: grouped by structure, higher is better for us. Blue: grouped by words, lower is better for us. Filled points: all 3 training seeds lie outside the range of the 20 random subspaces. Every panel has its own scale.}
+\begin{itemize}
+\item \textbf{More structural:} without any shared word, all 3 seeds are above all 20 random subspaces in layers 1--4 and 7--10 (natural, A) and in layers 5--8 and 11 (invented, C). In layer 8, the score is 62.9\% against 59.2\% (A) and 85.3\% against 79.2\% (C; random: mean).
+\item \textbf{Less lexical:} all 3 seeds are below all 20 random subspaces in layers 4--6 and 8--10 for content words (natural, B) and in layers 1, 6, 7 and 9 for nouns (invented, D). In layer 9, the score is 66.7\% against 69.1\% (B) and 74.0\% against 79.3\% (D).
 \end{itemize}
 \concl{Sentences do cluster by structure, in the middle layers (about 5--9), when the content is controlled. Early layers cluster by words. In natural sentences the clusters are weak. The trained subspace makes the structural grouping clearer, but does not create it.}
 }

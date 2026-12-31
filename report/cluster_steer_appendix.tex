@@ -1,0 +1,27 @@
+% Appendix: steering with clusters (steer_cluster.py, plot_steer_cluster.py)
+\section{Appendix: can we steer with the clusters?}\label{sec:clustersteer}
+\textbf{Question.} Appendix~\ref{sec:cluster} finds clusters by structure. Does the model also \emph{use} them? We steer towards a cluster and measure the same effects as in Section~\ref{sec:steer}, with the same contexts and test sentences.
+\begin{itemize}
+\item \textbf{Labelled directions} (as before): mean of the natural sentences of a structure minus the mean of all structures.
+\item \textbf{Cluster directions:} k-means finds 8 groups in the invented sentences, without labels (layer 9). They match the 8 structures almost perfectly (ARI 0.996). Direction: centre of the cluster minus the centre of all clusters. All structures use the same nouns, so the direction carries no nouns.
+\item \textbf{Natural clusters:} the same with 12 groups of natural sentences. They match the structures badly (ARI 0.08).
+\item \textbf{Noun clusters} (control): the groups of layer 0, which are the sets of nouns.
+\end{itemize}
+All directions have the length of the labelled ones, so strengths are comparable. The test sentences are always natural.
+\fig{steer_cluster}{A, B: steering all layers. C, D: steering only three layers, mean of the 8 structures. A, C: how much the own direction raises the structure more than the 7 other directions do. B, D: share of written sentences with the structure. Black lines: 95\% intervals; random: range.}
+\begin{center}\footnotesize\setlength{\tabcolsep}{4.5pt}\begin{tabular}{@{}lccccccccc@{}}\toprule
+\textbf{Written sentences (\%), strength 6} & Passive & DO & PO & 's & of & Modal & Perfect & V PP & Mean\\\midrule
+No steering & 12.9 & 0.9 & 0.8 & 5.3 & 22.1 & 16.4 & 4.6 & 3.1 & 8.3\\
+Labelled directions & \textbf{35.8} & \textbf{4.9} & \textbf{2.0} & \textbf{10.0} & \textbf{34.1} & \textbf{43.2} & \textbf{21.6} & \textbf{5.7} & \textbf{19.7}\\
+Cluster directions & \textbf{21.1} & \textbf{2.6} & 1.3 & 7.4 & 25.7 & \textbf{30.5} & \textbf{10.5} & 4.2 & \textbf{12.9}\\
+\quad in random subspaces (mean of 3) & 15.2 & 1.8 & 1.0 & 5.6 & 22.7 & 18.9 & 8.3 & 4.4 & 9.7\\\bottomrule
+\end{tabular}\tabnote{Bold: significantly more than without steering ($p<.05$, corrected for 8 structures; not tested for the mean of the random subspaces).}\end{center}
+\begin{itemize}
+\item \textbf{The clusters steer in the right direction.} At strength 4, the own cluster direction has an advantage of 0.22 [0.21, 0.24], against 0.06--0.07 in random subspaces. At strength 6, the model also writes more passives, modals and perfects, above all three random subspaces. DO rises too (2.6\%), but one random subspace almost reaches it (2.5\%).
+\item \textbf{But they are weaker:} the labelled directions reach 0.52, more than twice as much. The two kinds of direction are only slightly similar (cosine $-0.01$ to 0.33). So a large part of what steers natural text is missing in the invented sentences.
+\item \textbf{PO fails.} Its cluster is clear, but its direction makes PO sentences slightly \emph{less} likely than the other directions do ($-0.09$). For DO the effect is small (0.13).
+\item \textbf{The layers fit.} Layers 6--8 steer the most, for both kinds of direction. There the clusters by structure are also clear. In layers 0--2, where sentences group by nouns, the cluster directions do almost nothing (0.01).
+\item \textbf{Natural clusters are mixed.} On average they reach the same advantage (0.23), but they work for some structures (passive 1.20, \textit{of} 1.03) and in the wrong direction for others (V PP $-0.74$, perfect $-0.25$, PO $-0.20$).
+\item \textbf{Noun clusters bring in nouns, not a structure:} texts with a noun of the cluster rise from 0.3\% to 2.7\% (strength 6), while on average passives (14.2\%) and modals (16.1\%) stay close to no steering (strength 4).
+\end{itemize}
+\concl{The model does use the clusters by structure, most of all in layers 6--8. But a clear cluster is not enough: PO forms a clear cluster and still does not steer PO. Directions from labelled natural sentences work much better.}

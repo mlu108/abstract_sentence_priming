@@ -97,7 +97,9 @@ To run an experiment again, start its group. `python code/jobs.py list` shows ev
 | Appendix A: clusters in every layer | `clusters` | 9 |
 | Appendix B: joint against per-layer training | no new jobs (`stats`, `effects`, `report`) | |
 | Appendix C: effect against steering strength | `curve` (30 minutes each), then `generated` | 4 + 4 |
-| Numbers and figures | `report` (`generated` needs spaCy) | 14 + 2 |
+| Section 4.5: does steering a structure raise that structure the most? | `cross` | 4 |
+| Appendix D: steering with the clusters | `clusters`, then `cluster_steer` (10 minutes each), then `generated` | 9 + 9 + 9 |
+| Numbers and figures | `report` (`generated` needs spaCy) | 17 + 2 |
 
 - **Time:** most jobs take 1 to 8 minutes, training jobs 5 to 20. `python code/jobs.py run stats` runs a group one by one; `run stats 3` runs only job 3. On a Slurm cluster use [`slurm_example.sh`](slurm_example.sh).
 - **Order:** `perlayer` before `joint` (they share the steering baselines), and `report` last.
